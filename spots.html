@@ -208,33 +208,6 @@ main{padding:12px 0 calc(40px + env(safe-area-inset-bottom))}
 .basis a{color:#7FB0E8}
 .foot{margin:18px 2px 0;font-size:10.5px;color:#3F4C61;text-align:center;line-height:1.6}
 
-/* ===== 인천공항 대기 ===== */
-.apx{margin-top:12px}
-.apx-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 2px 8px}
-.apx-head h2{font-size:16px;font-weight:900;letter-spacing:-.02em}
-.apx-src{font-size:10.5px;color:var(--dim);font-weight:700}
-.apx-cards{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.apx-card{background:linear-gradient(180deg,#152036 0%,#101A2B 100%);border:1px solid var(--line);border-radius:18px;padding:12px 12px 10px;box-shadow:var(--shadow);min-width:0}
-.apx-card.t2{border-color:#2a3f63;background:linear-gradient(180deg,#16233c 0%,#101A2B 100%)}
-.apx-card .nm{display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:900;color:var(--muted)}
-.apx-card .nm b{background:var(--surface2);border:1px solid var(--line);border-radius:7px;padding:1px 5px;font-size:10px;color:var(--sky)}
-.apx-card .nm .op{margin-left:auto;font-size:9.5px;font-weight:800;color:var(--emerald-2);border:1px solid #14503c;background:#0a1f19;padding:1px 5px;border-radius:6px}
-.apx-lab{margin-top:9px;font-size:11px;font-weight:800;color:var(--amber-2);letter-spacing:-.01em}
-.apx-eta{margin-top:2px;font-size:25px;font-weight:900;letter-spacing:-.045em;line-height:1.12;color:#FFF;word-break:keep-all}
-.apx-eta.warn{font-size:17.5px;color:#FDBA74}
-.apx-eta.wait{font-size:17.5px;color:var(--muted);font-weight:800}
-.apx-note{margin-top:4px;font-size:10.5px;color:var(--dim);line-height:1.4;min-height:29px}
-.apx-counts{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
-.ac{font-size:10px;font-weight:800;color:var(--muted);background:#0E1728;border:1px solid var(--line-soft);padding:3px 6px;border-radius:8px;white-space:nowrap}
-.ac b{color:var(--text);font-size:12px;margin-right:2px}
-.ac.down{color:var(--emerald-2);border-color:#14503c;background:#0a1f19}
-.ac.down b{color:#EAFFF7}
-.ac.up{color:var(--rose);border-color:#5a2530;background:#220d12}
-.ac.up b{color:#FFF1F2}
-.apx-acts{display:flex;gap:6px;margin-top:9px}
-.apx-acts .apx-act{flex:1;text-align:center;font-size:11px;font-weight:800;padding:8px 5px;border-radius:10px;background:var(--surface2);border:1px solid var(--line);color:var(--text);cursor:pointer;text-decoration:none;line-height:1.2}
-.apx-acts .apx-act.go{background:#0e2a44;border-color:#28527f;color:#DCEBFF}
-.apx-upd{margin-top:7px;font-size:10px;color:#3F4C61;line-height:1.35}
 /* ===== 가까운 행사 ===== */
 .evnear{margin-top:10px;padding:12px 14px}
 .evnear .eh{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
@@ -247,7 +220,6 @@ main{padding:12px 0 calc(40px + env(safe-area-inset-bottom))}
 .evnear .et .v{font-size:11.5px;font-weight:800;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .evnear .et .t{font-size:10.5px;color:var(--muted);font-weight:700;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .evnear .et .t em{font-style:normal;color:var(--amber-2);font-weight:900}
-@media (max-width:430px){.apx-cards{grid-template-columns:1fr}}
 
 /* ===== modal ===== */
 .modal{position:fixed;inset:0;z-index:80;background:rgba(3,6,12,.72);display:none;align-items:flex-end;justify-content:center;padding:0}
@@ -290,15 +262,6 @@ main{padding:12px 0 calc(40px + env(safe-area-inset-bottom))}
 </div>
 
 <main class="wrap">
-
-  <!-- 인천공항 T1·T2 실시간 대기 -->
-  <section class="apx" aria-label="인천공항 택시 대기 현황">
-    <div class="apx-head">
-      <h2>✈️ 인천공항 탑승 대기</h2>
-      <span class="apx-src" id="apxSrc">불러오는 중…</span>
-    </div>
-    <div class="apx-cards" id="apxCards" aria-live="polite"></div>
-  </section>
 
   <!-- 내 위치 기준 가까운 행사 -->
   <section class="card evnear" id="evNearBox" aria-label="내 위치 기준 가까운 행사">
@@ -382,7 +345,7 @@ main{padding:12px 0 calc(40px + env(safe-area-inset-bottom))}
       <li><b>거리 페널티 (📍 가까운 순 기본)</b> — 집(기준 위치)에서 그 자리까지의 직선거리를 1.9×km<sup>1.5</sup>로 빼고, 8km를 넘으면 공차 손실을 한 번 더 깎습니다. 그래서 오류동 기준 5~7km 안쪽(구로디지털·가산·신도림·개봉·영등포 등)이 먼저 올라옵니다. 공항·장거리형은 먼 거리를 감수하는 편이 낫기 때문에 페널티를 줄였습니다.</li>
       <li><b>전체 고수익 모드 (💰)</b> — 같은 수요·날씨에 거리 페널티를 완만하게(3.2×km<sup>0.8</sup>) 적용해 서울 전체의 수익 잠재를 그대로 비교합니다. 카드의 <b>km·약 N분</b>이 공차 이동 부담이니 출발 전에 한 번 보세요.</li>
       <li><b>행사 자동 연동</b> — 매일 06시·18시에 주요 공연장 일정과 서울 구장 경기(KBO·K리그·KBL·V리그)를 모아 <code>events.json</code>으로 저장합니다. 서울은 올림픽공원 KSPO DOME·올림픽홀, 고척스카이돔, 잠실학생체육관, 장충체육관, 코엑스아티움, 세종문화회관, 예술의전당, 블루스퀘어, 예스24라이브홀·원더로크홀, 마포아트센터, 성암아트홀, KBS아레나, 무신사 개러지, KT&G 상상마당, 고려대 화정체육관, 연세대 백주년기념관이고, <b>인스파이어 아레나(영종도)</b>·킨텍스·고양어울림누리·고양종합운동장·성남아트센터까지 포함합니다. 행사 페이지에 회차(날짜별 시작 시각)가 있으면 그날 시각으로 보여 주고, 종료 시각은 공개되지 않은 경우 종목별 평균으로 추정한 값입니다.</li>
-      <li><b>인천공항 대기(실측)</b> — 공공데이터포털 <code>인천국제공항공사_택시출차 정보</code>를 서버(Cloudflare Worker)가 중계해 T1·T2 서울택시 대기 대수와 승차장을 1분 단위로 받아 옵니다. API의 대기 시간 항목은 <code>0000</code>으로만 내려오기 때문에, <b>최근 15분 대수 스냅샷의 감소 속도</b>로 예상 대기 시간을 계산합니다. 줄고 있지 않으면 짧게 말하지 않고 “대기 증가 중 · 최소 2~3시간+”로 보수적으로 표시합니다. 원본 호출은 3분 간격·하루 900회 예산으로 제한해 일일 한도(1,000건)를 지킵니다.</li>
+      <li><b>인천공항 대기(실측)</b> — 공항 대기 카드는 홈의 <b>✈️ 인천공항</b> 화면(<code>airport.html</code>)으로 옮겼습니다. 거기서 T1·T2 서울택시 대기 대수·승차장·예상 대기 시간과 영종도 행사 종료 시각을 같이 봅니다. (공공데이터포털 <code>인천국제공항공사_택시출차 정보</code>를 Cloudflare Worker가 중계)</li>
       <li><b>한계</b> — 이 화면은 실시간 호출량이 아니라 <b>패턴 기반 추정</b>입니다. KTX·공항 도착편, 갑작스러운 집회·사고, 비 예보가 빗나가는 경우는 반영되지 않습니다. 경쟁 차량이 몰리는 자리(역 출구 정면)는 한 블록 옆이 오히려 빠를 수 있습니다.</li>
       <li><b>참고</b> — <a href="https://news.seoul.go.kr/traffic/archives/507582" target="_blank" rel="noopener">서울시 올빼미버스 분석(심야 유동인구)</a> · <a href="https://report.kakaomobility.com/taxi-problem-with-big-data-demand" target="_blank" rel="noopener">카카오모빌리티 택시 수요 리포트</a> · <a href="https://www.airport.kr/ap_ko/987/subview.do" target="_blank" rel="noopener">인천공항 택시 이용안내</a></li>
     </ul>
@@ -775,17 +738,6 @@ function lsSet(k, v){ try{ localStorage.setItem(LS_KEY+k, JSON.stringify(v)); }c
 /* 자동 연동 행사 데이터 — 6시·18시에 갱신되는 events.json
    APK 안에서는 로컬 파일이 아니라 공개 주소에서 받아 와야 새 일정이 자동으로 반영된다. */
 var EVENTS_URL = "events.json";
-
-/* ===== 인천공항 T1·T2 실시간 대기 =====
-   공공데이터포털 `인천국제공항공사_택시출차 정보`(15095062)를 Cloudflare Worker
-   (airport-proxy)가 중계한다. 인증키는 Worker 시크릿에만 있고 이 페이지에는 없다.
-   Worker가 최근 15분 대수 스냅샷으로 증감·예상 대기 시간을 계산해 내려준다. */
-var AIRPORT_URL = "https://airport-proxy.love1004kl.workers.dev/status";
-var APX = {data:null, at:0, err:null, busy:false};
-var AIRPORT_TERMINALS = [
-  {key:"T1", lat:37.4491, ln:126.4508, link:"https://makka.co.kr/airport/icn/t1/arrivals"},
-  {key:"T2", lat:37.4606, ln:126.4410, link:"https://makka.co.kr/airport/icn/t2/arrivals"}
-];
 
 /* 공개 페이지에는 키를 넣지 않는다. AI 브리핑을 쓰려면 화면의 AI 설정에서
    무료 Groq/OpenRouter 키를 직접 넣어야 하고, 키는 그 브라우저(localStorage)에만 남는다. */
@@ -1282,83 +1234,6 @@ function loadEvents(){
     });
 }
 
-/* ===================== 렌더: 인천공항 ===================== */
-function apxAge(sec){
-  if(sec === null || sec === undefined) return "";
-  if(sec < 90) return "방금";
-  if(sec < 3600) return Math.round(sec/60) + "분 전";
-  return Math.round(sec/3600) + "시간 전";
-}
-function apxCard(t, i){
-  var meta = AIRPORT_TERMINALS[i] || {};
-  var c = t.counts || {};
-  var eta = t.eta || {};
-  var cls = eta.state === "falling" ? "" : (eta.state === "unknown" ? " wait" : " warn");
-  var dcls = (eta.delta || 0) < 0 ? "down" : ((eta.delta || 0) > 0 ? "up" : "");
-  var dmark = (eta.delta || 0) < 0 ? "▼" : ((eta.delta || 0) > 0 ? "▲" : "–");
-  var km = (typeof S.base.lat === "number" && meta.lat) ? haversine(S.base.lat, S.base.ln, meta.lat, meta.ln) : null;
-  var drv = km ? Math.max(15, Math.round(km / 0.8 / 5) * 5) : null;
-  var upd = t.updated ? t.updated.slice(11, 16) : "–";
-  var html = '<article class="apx-card ' + (t.key === "T2" ? "t2" : "t1") + '">'
-    + '<div class="nm">' + esc(t.short || t.key) + ' <b>' + esc(t.key) + '</b>'
-    +   (t.operating === "open" ? '<span class="op">운영중</span>' : (t.operating === "closed" ? '<span class="op" style="color:#FCA5A5;border-color:#5a2530;background:#220d12">마감</span>' : ''))
-    + '</div>'
-    + '<div class="apx-lab">⏱️ 지금 진입 시 예상 대기 시간</div>'
-    + '<div class="apx-eta' + cls + '">' + esc(eta.label || "계산 중") + '</div>'
-    + '<div class="apx-note">' + esc(eta.note || "") + '</div>'
-    + '<div class="apx-counts">'
-    +   '<span class="ac"><b>' + (c.seoul === undefined ? "–" : c.seoul) + '</b>서울대기</span>'
-    +   (eta.delta === undefined ? '' : '<span class="ac ' + dcls + '">' + dmark + Math.abs(eta.delta) + '대/' + (eta.window_min || 0) + '분</span>')
-    +   '<span class="ac"><b>' + (c.incheon === undefined ? "–" : c.incheon) + '</b>인천</span>'
-    +   '<span class="ac"><b>' + (c.gyeonggi === undefined ? "–" : c.gyeonggi) + '</b>경기</span>'
-    + '</div>'
-    + '<div class="apx-acts">'
-    +   '<button type="button" class="apx-act" data-apx-refresh="1">↻ 새로고침</button>'
-    +   '<a class="apx-act go" href="' + (meta.link || "#") + '" target="_blank" rel="noopener">막카 도착편 →</a>'
-    + '</div>'
-    + '<div class="apx-upd">갱신 ' + esc(upd) + (t.stands && t.stands.seoul ? ' · 승차장 ' + esc(t.stands.seoul) : '')
-    +   (km ? ' · ' + esc(S.base.name) + ' ' + fmtKm(km) + 'km·약 ' + drv + '분' : '') + '</div>'
-    + '</article>';
-  return html;
-}
-function renderAirport(){
-  var box = $("apxCards");
-  if(!box) return;
-  var src = $("apxSrc");
-  var d = APX.data;
-  if(!d || !d.terminals){
-    box.innerHTML = '<div class="apx-card"><div class="apx-lab">⏱️ 지금 진입 시 예상 대기 시간</div>'
-      + '<div class="apx-eta wait">' + (APX.err ? "중계 연결 실패" : "불러오는 중…") + '</div>'
-      + '<div class="apx-note">' + (APX.err ? "잠시 뒤 새로고침을 눌러 주세요" : "인천공항 택시출차 정보를 받아 오는 중입니다") + '</div></div>';
-    if(src) src.textContent = APX.err ? "연결 실패" : "불러오는 중…";
-    return;
-  }
-  var html = "";
-  for(var i=0;i<d.terminals.length;i++) html += apxCard(d.terminals[i], i);
-  box.innerHTML = html;
-  if(src){
-    src.textContent = "인천공항공사 실시간 · " + apxAge(d.data_age_sec) + (d.stale ? " (지연)" : "");
-  }
-}
-function loadAirport(force){
-  if(APX.busy) return;
-  APX.busy = true;
-  var ac = null, timer = null;
-  try{ ac = new AbortController(); timer = setTimeout(function(){ try{ ac.abort(); }catch(e){} }, 12000); }catch(e){}
-  fetch(AIRPORT_URL + (force ? "?refresh=1" : ""), {cache:"no-store", signal: ac ? ac.signal : undefined})
-    .then(function(r){ if(!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-    .then(function(d){
-      if(timer) clearTimeout(timer);
-      if(!d || !d.terminals) throw new Error("형식 오류");
-      APX.data = d; APX.at = Date.now(); APX.err = null; APX.busy = false;
-      renderAirport();
-    })
-    .catch(function(e){
-      if(timer) clearTimeout(timer);
-      APX.err = String(e && e.message ? e.message : e); APX.busy = false;
-      renderAirport();
-    });
-}
 /* 오늘 행사 중 기준 위치에서 가까운 순 */
 function todaysEvents(){
   var out = [], d = S.auto;
@@ -1702,13 +1577,6 @@ $("evAuto").addEventListener("click", function(e){
   if(!b) return;
   toggleAuto(b.getAttribute("data-auto"));
 });
-$("apxCards").addEventListener("click", function(e){
-  var b = e.target.closest ? e.target.closest("[data-apx-refresh]") : null;
-  if(!b) return;
-  b.textContent = "↻ 받는 중";
-  loadAirport(true);
-  setTimeout(function(){ if(b) b.textContent = "↻ 새로고침"; }, 1500);
-});
 $("evMeta").addEventListener("click", function(e){
   var b = e.target.closest ? e.target.closest("#btnEvReload") : null;
   if(!b) return;
@@ -1758,11 +1626,6 @@ if(btnSort){
 
 /* ===================== 시작 ===================== */
 renderClock(); renderBase(); renderEvents(); renderWx(); renderAll();
-renderAirport(); loadAirport();
-setInterval(function(){
-  if(document.visibilityState === "hidden") return;
-  loadAirport();
-}, 60 * 1000);
 loadWx();
 loadEvents();
 setInterval(loadEvents, 30 * 60 * 1000);

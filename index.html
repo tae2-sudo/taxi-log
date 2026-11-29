@@ -394,6 +394,7 @@ table.data td.blue{color:var(--sky)}
 .helper-btn .hb-ico{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:21px;flex:0 0 auto;line-height:1;
   background:rgba(96,165,250,.12);border:1px solid rgba(96,165,250,.26)}
 .helper-btn.spots .hb-ico{background:rgba(245,158,11,.13);border-color:rgba(245,158,11,.3)}
+.helper-btn.airport .hb-ico{background:rgba(96,165,250,.18);border-color:rgba(96,165,250,.38)}
 .helper-btn .hb-txt{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}
 .helper-btn .hb-txt b{font-size:14.5px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .helper-btn .hb-txt i{font-style:normal;font-size:11.5px;font-weight:600;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -2190,6 +2191,11 @@ views.home = function(){
   +     '<button class="helper-btn spots" data-act="openHelper" data-tool="spots">'
   +       '<span class="hb-ico" aria-hidden="true">💰</span>'
   +       '<span class="hb-txt"><b>돈 되는 자리 TOP 3</b><i>내 위치 콜 추천 · 날씨 반영</i></span>'
+  +       '<span class="hb-go" aria-hidden="true">›</span>'
+  +     '</button>'
+  +     '<button class="helper-btn airport" data-act="openHelper" data-tool="airport">'
+  +       '<span class="hb-ico" aria-hidden="true">✈️</span>'
+  +       '<span class="hb-txt"><b>인천공항 탑승 대기</b><i>T1·T2 예상 대기 · 영종도 행사</i></span>'
   +       '<span class="hb-go" aria-hidden="true">›</span>'
   +     '</button>'
   +   '</div>'
@@ -4839,7 +4845,8 @@ function closePhotoIfDocumentClick(ev, el){
 var APP_TITLE = 'taxi-log · 개인택시 운행관리';
 var HELPERS = {
   night: {file:'./night.html?v=20261127b', label:'🌙 심야 화장실·충전소', title:'심야 화장실·충전소 · taxi-log'},
-  spots: {file:'./spots.html', label:'💰 돈 되는 자리 TOP 3', title:'서울 돈 되는 자리 · taxi-log'}
+  spots: {file:'./spots.html', label:'💰 돈 되는 자리 TOP 3', title:'서울 돈 되는 자리 · taxi-log'},
+  airport: {file:'./airport.html', label:'✈️ 인천공항 탑승 대기', title:'인천공항 탑승 대기 · taxi-log'}
 };
 var helperTool = '', helperPushed = false;
 
