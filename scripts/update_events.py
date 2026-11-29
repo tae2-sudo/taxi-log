@@ -40,7 +40,30 @@ VENUES = [
     ("yes24-live-hall", "예스24라이브홀", "kondae"),
     ("mapo-art-center", "마포아트센터", "gongdeok"),
     ("sungam-art-hall", "성암아트홀", "seongsu"),
+    # 수도권 대형 공연장(2026-11-29 추가) — 서울 밖이라 spots.html 의 VENUE_SPOTS 좌표를 쓴다
+    ("inspire-arena", "인스파이어 아레나", "inspire"),
+    ("kintex", "킨텍스", "kintex"),
+    ("kbs-arena", "KBS아레나", "kbsarena"),
+    ("ticketlink-live-arena", "티켓링크 라이브 아레나", "ticketlink"),
+    ("goyang-oullim-nuri", "고양어울림누리", "goyang"),
+    ("goyang-stadium", "고양종합운동장", "goyang"),
+    ("seongnam-arts-center", "성남아트센터", "seongnam"),
+    ("korea-university-hwajeong-gym", "고려대 화정체육관", "hwajeong"),
+    ("yonsei-centennial-hall", "연세대 백주년기념관", "sinchon"),
+    ("yes24-wonderrock-hall", "예스24 원더로크홀", "hongdae"),
+    ("ktng-sangsang-madang-hongdae", "KT&G 상상마당 홍대", "hongdae"),
+    ("musinsa-garage", "무신사 개러지", "seongsu"),
+    ("xscala", "XSCALA", "seongsu"),
 ]
+
+# 서울 스팟이 없는 공연장의 대략 좌표(상세 페이지에 geo 가 없을 때 대체)
+VENUE_GEO = {
+    "inspire-arena": [37.46668, 126.39059],   # 인천 영종도 인스파이어 아레나
+    "kintex": [37.66880, 126.75160],
+    "seongnam-arts-center": [37.41340, 127.13350],
+    "goyang-oullim-nuri": [37.65790, 126.83120],
+    "goyang-stadium": [37.65780, 126.79350],
+}
 
 # 네이버 스포츠 경기장 이름 → 스팟 id
 STADIUMS = [
@@ -194,8 +217,54 @@ def duration_ok(st, en):
     return 75 <= d <= 300
 
 
-def enrich_spotts(events):
-    """행사별 상세 페이지에서 실제 공연 시각·장소·예매 링크를 채운다."""
+def parse_sessions(html):
+    """상세 페이지에 심긴 회차 정보(날짜별 시작 시각)를 뽑는다.
+
+    Spotts 는 회차 JSON 을 페이지에 여러 벌(원본·이스케이프 사본)로 넣어 두고,
+    공연에 따라 두 가지 모양을 쓴다.
+      A) {"session_date":"2026-12-05","starts_at":"...T09:00:00+00:00"}
+      B) {"starts_at":"...T10:00:00+00:00", ..., "program_date":"2026-11-27"}
+    starts_at 은 UTC 이므로 KST 로 바꿔 쓴다.
+    반환: {"2026-11-29": "16:00", ...}
+    """
+    out = {}
+
+    def kst(iso):
+        m = re.match(r"(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})", iso or "")
+        if not m:
+            return None
+        hh, mm = int(m.group(4)), int(m.group(5))
+        if iso.endswith("Z") or "+00:00" in iso:      # UTC → KST
+            total = hh * 60 + mm + 9 * 60
+            hh, mm = (total // 60) % 24, total % 60
+        if hh == 0 and mm == 0:
+            return None
+        return "%02d:%02d" % (hh, mm)
+
+    # A) session_date → starts_at
+    pat_a = re.compile(r'\\?"session_date\\?"\s*:\s*\\?"(\d{4}-\d{2}-\d{2})\\?"\s*,'
+                       r'\s*\\?"starts_at\\?"\s*:\s*\\?"([^"\\]+)')
+    for day, iso in pat_a.findall(html):
+        t = kst(iso)
+        if t:
+            out.setdefault(day, t)
+
+    # B) starts_at ... program_date (같은 객체 안, 순서가 뒤집혀 있음)
+    pat_b = re.compile(r'\\?"starts_at\\?"\s*:\s*\\?"([^"\\]+)')
+    pat_d = re.compile(r'\\?"program_date\\?"\s*:\s*\\?"(\d{4}-\d{2}-\d{2})')
+    for m in pat_b.finditer(html):
+        iso = m.group(1)
+        tail = html[m.end():m.end() + 800]
+        d = pat_d.search(tail)
+        if not d:
+            continue
+        t = kst(iso)
+        if t:
+            out.setdefault(d.group(1), t)
+    return out
+
+
+def enrich_spotts(events, slug=None):
     for e in events:
         try:
             html = fetch(e["url"])
@@ -213,6 +282,19 @@ def enrich_spotts(events):
                 e["geo"] = info["geo"]
             if info.get("ticket"):
                 e["ticket"] = info["ticket"]
+            sessions = {d: t for d, t in parse_sessions(html).items()
+                        if e["start_date"] <= d <= e["end_date"]}
+            if sessions:
+                # 날짜별 [시작, 종료 추정] — 종료는 공개된 값이 없으면 종목 기본 길이
+                e["times"] = {d: [t, guess_end(t, e.get("category"))]
+                              for d, t in sorted(sessions.items())}
+                first_day = sorted(sessions)[0]
+                st = sessions[first_day]
+                e["start_time"] = st
+                if not (e.get("end_est") and duration_ok(st, e["end_est"])):
+                    e["end_est"] = guess_end(st, e.get("category"))
+            if not e.get("geo") and slug and VENUE_GEO.get(slug):
+                e["geo"] = VENUE_GEO[slug]
         except Exception as ex:  # noqa: BLE001
             log("    상세 실패 %s: %s" % (e["title"][:24], ex))
         time.sleep(0.4)
@@ -228,7 +310,7 @@ def collect_spotts(today, horizon):
             items = parse_spotts_page(html, name, spot_id, slug)
             # 오늘~horizon 사이에 걸치는 것만 남긴다
             items = [e for e in items if e["start_date"] <= horizon.isoformat() and e["end_date"] >= today.isoformat()]
-            enrich_spotts(items)          # 실제 공연 시각·예매 링크
+            enrich_spotts(items, slug)    # 실제 공연 시각·예매 링크
             events.extend(items)
             ok += 1
             log("  %-28s %s → %d건" % (name, "OK", len(items)))
