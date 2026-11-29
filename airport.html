@@ -559,11 +559,24 @@ function etaLine(key){
   if(st === "warming") return out + " <small>감소 속도를 모으는 중 · " + esc(trend) + "</small>";
   return out + " <small>줄고 있지 않아 짧게 말하지 않습니다 · " + esc(trend) + "</small>";
 }
+function bestFall(){
+  var out = {key:"", minutes:null};
+  var keys = ["T1","T2"];
+  for(var i=0;i<keys.length;i++){
+    var t = findTerminal(keys[i]);
+    if(!t || t.operating === "closed" || capped(t)) continue;
+    if(!t.eta || t.eta.state !== "falling") continue;
+    if(typeof t.eta.minutes !== "number") continue;
+    if(out.minutes === null || t.eta.minutes < out.minutes){ out.minutes = t.eta.minutes; out.key = t.key; }
+  }
+  return out;
+}
 function renderJudge(){
   var body = $("judgeBody");
   if(!body) return;
   var today = dtStr(new Date());
   var list = eventsOn(today);
+  var eventsFailed = !!(EV.err && !EV.data);
   /* 영종도(인스파이어) 행사를 우선, 없으면 인천권 첫 행사 */
   var pick = null;
   for(var i=0;i<list.length;i++){ if(list[i].spot === "inspire"){ pick = list[i]; break; } }
@@ -573,7 +586,10 @@ function renderJudge(){
   html += '<div class="jr"><span class="k">T1</span><span class="v">' + etaLine("T1") + '</span></div>';
   html += '<div class="jr"><span class="k">T2</span><span class="v">' + etaLine("T2") + '</span></div>';
 
-  var evLine = "", sum = "", sumAlt = false;
+  var sum = "", sumAlt = false;
+  var now = new Date(), nowMin = now.getHours()*60 + now.getMinutes();
+  var best = bestFall();
+
   if(pick){
     var span = todaySpan(pick, today);
     var g = geoOf(pick);
@@ -581,54 +597,37 @@ function renderJudge(){
     var kmT1 = g ? haversine(TERMINALS[0].lat, TERMINALS[0].ln, g[0], g[1]) : null;
     var kmT2 = g ? haversine(TERMINALS[1].lat, TERMINALS[1].ln, g[0], g[1]) : null;
     var spanTxt = (span[0] && span[1]) ? (span[0] + "~" + span[1] + " 종료 예상") : whenTxt(span);
-    evLine = '<span class="k ev">🚩</span><span class="v"><em>' + esc(pick.venue) + '</em> · ' + esc(spanTxt)
-      + '<small>' + esc(st.txt) + (kmT1 !== null ? ' · 공항에서 T1 ' + fmtKm(kmT1) + 'km(약 ' + driveMin(kmT1) + '분) · T2 ' + fmtKm(kmT2) + 'km(약 ' + driveMin(kmT2) + '분)' : '') + '</small></span>';
-    html += '<div class="jr">' + evLine + '</div>';
+    html += '<div class="jr"><span class="k ev">🚩</span><span class="v"><em>' + esc(pick.venue) + '</em> · ' + esc(spanTxt)
+      + '<small>' + esc(st.txt) + (kmT1 !== null ? ' · 공항에서 T1 ' + fmtKm(kmT1) + 'km(약 ' + driveMin(kmT1) + '분) · T2 ' + fmtKm(kmT2) + 'km(약 ' + driveMin(kmT2) + '분)' : '') + '</small></span></div>';
 
     /* 지금 줄을 서면 대기가 끝나는 시각 vs 행사 종료 시각 */
-    var t1 = findTerminal("T1"), t2 = findTerminal("T2");
-    var now = new Date(), nowMin = now.getHours()*60 + now.getMinutes();
     var en = minsOf(span[1]);
-    var best = null, bestKey2 = "";
-    [t1, t2].forEach(function(t){
-      if(!t || t.operating === "closed" || capped(t)) return;
-      if(!t.eta || t.eta.state !== "falling") return;
-      var em = (typeof t.eta.minutes === "number") ? t.eta.minutes : null;
-      if(em === null) return;
-      if(best === null || em < best){ best = em; bestKey2 = t.key; }
-    });
-    if(en !== null && best !== null){
-      var done = nowMin + best;
+    if(en !== null && best.minutes !== null){
+      var done = nowMin + best.minutes;
       if(done > en){
         sumAlt = true;
-        sum = '지금 <b>' + bestKey2 + '</b>에 줄 서면 차례가 <b>' + clockOf(done) + '</b>쯤 — 공연 종료 예상(' + span[1] + ')보다 늦습니다. '
+        sum = '지금 <b>' + best.key + '</b>에 줄 서면 차례가 <b>' + clockOf(done) + '</b>쯤 — 공연 종료 예상(' + span[1] + ')보다 늦습니다. '
             + '공연 끝 무렵 영종도 회차를 노리는 쪽이 빠를 수 있어요.';
       } else {
-        sum = '지금 <b>' + bestKey2 + '</b>에 줄 서면 <b>' + clockOf(done) + '</b>쯤 차례 — 공연 종료 예상(' + span[1] + ') 전에 차를 뺄 수 있습니다. '
+        sum = '지금 <b>' + best.key + '</b>에 줄 서면 <b>' + clockOf(done) + '</b>쯤 차례 — 공연 종료 예상(' + span[1] + ') 전에 차를 뺄 수 있습니다. '
             + '종료 직후 영종도 콜도 같이 보세요.';
       }
     } else if(en !== null){
       if(nowMin < en) sum = '공연 종료 예상 <b>' + span[1] + '</b> · 종료까지 ' + durTxt(en - nowMin) + '. 지금 공항 대기와 견줘 보세요.';
       else sum = '공연이 <b>' + span[1] + '</b> 종료 예상입니다. 종료 직후 영종도 출발 콜이 몰립니다.';
     }
+  } else if(eventsFailed){
+    html += '<div class="jr"><span class="k ev">🚩</span><span class="v">행사 일정을 못 받았습니다<small>↻ 새로고침을 누르면 다시 받아 봅니다</small></span></div>';
+    if(best.minutes !== null) sum = '지금은 <b>' + best.key + '</b> 쪽 대기가 가장 짧습니다(' + durTxt(best.minutes) + '). 행사 일정은 새로고침으로 다시 받아 보세요.';
   } else {
     html += '<div class="jr"><span class="k ev">🚩</span><span class="v">오늘 영종도·인천권 대형 행사가 없습니다<small>공항 대기만 보고 판단하면 됩니다</small></span></div>';
-    var tA = findTerminal("T1"), tB = findTerminal("T2");
-    var best3 = null, key3 = "";
-    [tA, tB].forEach(function(t){
-      if(!t || t.operating === "closed" || capped(t)) return;
-      if(!t.eta || t.eta.state !== "falling") return;
-      var em = (typeof t.eta.minutes === "number") ? t.eta.minutes : null;
-      if(em === null) return;
-      if(best3 === null || em < best3){ best3 = em; key3 = t.key; }
-    });
-    if(best3 !== null) sum = '오늘은 <b>' + key3 + '</b> 쪽 대기가 가장 짧습니다(' + durTxt(best3) + ').';
+    if(best.minutes !== null) sum = '오늘은 <b>' + best.key + '</b> 쪽 대기가 가장 짧습니다(' + durTxt(best.minutes) + ').';
   }
   if(!sum){
     sumAlt = true;
-    sum = '지금은 두 터미널 모두 <b>대기 숫자로만</b> 안내되는 상태입니다 — 현장 상황과 함께 보고, 영종도 행사 종료 시각을 참고하세요.';
+    sum = '지금은 두 터미널 모두 <b>대기 숫자로만</b> 안내되는 상태입니다 — 현장 상황과 함께 보고 판단하세요.';
   }
-  if(sum) html += '<div class="jsum' + (sumAlt ? " alt" : "") + '">' + sum + '</div>';
+  html += '<div class="jsum' + (sumAlt ? " alt" : "") + '">' + sum + '</div>';
   body.innerHTML = html;
 }
 
