@@ -1293,7 +1293,7 @@ function apxCard(t, i){
   var meta = AIRPORT_TERMINALS[i] || {};
   var c = t.counts || {};
   var eta = t.eta || {};
-  var cls = eta.state === "falling" ? "" : (eta.state === "collecting" || eta.state === "unknown" ? " wait" : " warn");
+  var cls = eta.state === "falling" ? "" : (eta.state === "unknown" ? " wait" : " warn");
   var dcls = (eta.delta || 0) < 0 ? "down" : ((eta.delta || 0) > 0 ? "up" : "");
   var dmark = (eta.delta || 0) < 0 ? "▼" : ((eta.delta || 0) > 0 ? "▲" : "–");
   var km = (typeof S.base.lat === "number" && meta.lat) ? haversine(S.base.lat, S.base.ln, meta.lat, meta.ln) : null;
