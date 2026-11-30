@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T06:01:38+09:00",
+ "generated_at": "2026-12-01T06:09:46+09:00",
  "window": {
-  "from": "2026-11-30",
-  "to": "2026-12-02"
+  "from": "2026-12-01",
+  "to": "2026-12-03"
  },
  "sources": [
   {
@@ -19,9 +19,62 @@
   }
  ],
  "counts": {
-  "events": 0,
-  "performances": 0,
+  "events": 2,
+  "performances": 2,
   "games": 0
  },
- "events": []
+ "events": [
+  {
+   "id": "spotts:concert-2026-knso-mendelssohn-scottish",
+   "source": "Spotts",
+   "venue_key": "seoul-arts-center",
+   "venue": "예술의전당 콘서트홀",
+   "spot": "gyodae",
+   "title": "국립심포니오케스트라 〈멘델스존, 교향곡 3번 '스코틀랜드'〉",
+   "category": "콘서트",
+   "start_date": "2026-12-03",
+   "end_date": "2026-12-03",
+   "hint": "세계적인 플루티스트 에마뉘엘 파위가 협연하고, 12월 3일 저녁 예술의전당 콘서트홀에서 열려요.",
+   "url": "https://spotts.kr/f/concert-2026-knso-mendelssohn-scottish",
+   "start_time": "19:30",
+   "time_exact": true,
+   "geo": [
+    37.47931,
+    127.01175
+   ],
+   "times": {
+    "2026-12-03": [
+     "19:30",
+     "22:00"
+    ]
+   },
+   "end_est": "22:00"
+  },
+  {
+   "id": "spotts:concert-2026-sunny-day-service-seoul",
+   "source": "Spotts",
+   "venue_key": "musinsa-garage",
+   "venue": "무신사개러지",
+   "spot": "seongsu",
+   "title": "Sunny Day Service TOUR 2026 in SEOUL",
+   "category": "콘서트",
+   "start_date": "2026-12-03",
+   "end_date": "2026-12-03",
+   "hint": "일본 록 밴드 Sunny Day Service가 12월 3일(목) 오후 8시 홍대 무신사개러지에서 서울 공연을 열어요. 공연시간은 150분이고, 예매하면 88…",
+   "url": "https://spotts.kr/f/concert-2026-sunny-day-service-seoul",
+   "start_time": "20:00",
+   "time_exact": true,
+   "end_est": "22:30",
+   "geo": [
+    37.55157,
+    126.91973
+   ],
+   "times": {
+    "2026-12-03": [
+     "20:00",
+     "22:30"
+    ]
+   }
+  }
+ ]
 }
