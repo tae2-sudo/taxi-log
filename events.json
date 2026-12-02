@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T06:06:02+09:00",
+ "generated_at": "2026-12-03T06:07:44+09:00",
  "window": {
-  "from": "2026-12-02",
-  "to": "2026-12-04"
+  "from": "2026-12-03",
+  "to": "2026-12-05"
  },
  "sources": [
   {
@@ -19,8 +19,8 @@
   }
  ],
  "counts": {
-  "events": 7,
-  "performances": 7,
+  "events": 19,
+  "performances": 19,
   "games": 0
  },
  "events": [
@@ -221,6 +221,336 @@
      "22:30"
     ]
    }
+  },
+  {
+   "id": "spotts:concert-2026-sophie-powers-seoul",
+   "source": "Spotts",
+   "venue_key": "yes24-wonderrock-hall",
+   "venue": "예스24 원더로크홀",
+   "spot": "hongdae",
+   "title": "Sophie Powers Asia Tour “DIRTY WHITE TEE” in Seoul",
+   "category": "콘서트",
+   "start_date": "2026-12-05",
+   "end_date": "2026-12-05",
+   "hint": "Sophie Powers Asia Tour “DIRTY WHITE TEE” in Seoul 공연은 2026년 12월 5일 오후 6시에 예스24 원더로크홀에서 …",
+   "url": "https://spotts.kr/f/concert-2026-sophie-powers-seoul",
+   "start_time": "12:30",
+   "time_exact": true,
+   "geo": [
+    37.55657,
+    126.94031
+   ],
+   "times": {
+    "2026-12-05": [
+     "12:30",
+     "15:00"
+    ]
+   },
+   "end_est": "15:00"
+  },
+  {
+   "id": "spotts:concert-2026-kim-jang-hoon-seoul",
+   "source": "Spotts",
+   "venue_key": "jamsil-students-gymnasium",
+   "venue": "잠실학생체육관",
+   "spot": "jamsil",
+   "title": "2027 김장훈 원맨쇼 〈김장훈, 다시 날다〉",
+   "category": "콘서트",
+   "start_date": "2026-12-05",
+   "end_date": "2026-12-06",
+   "hint": "서울 송파구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-kim-jang-hoon-seoul",
+   "start_time": "13:00",
+   "time_exact": true,
+   "geo": [
+    37.5122,
+    127.07538
+   ],
+   "times": {
+    "2026-12-05": [
+     "13:00",
+     "15:30"
+    ],
+    "2026-12-06": [
+     "16:00",
+     "18:30"
+    ]
+   },
+   "end_est": "15:30"
+  },
+  {
+   "id": "spotts:concert-2026-rain-seoul",
+   "source": "Spotts",
+   "venue_key": "olympic-hall",
+   "venue": "올림픽공원 올림픽홀",
+   "spot": "olympicpark",
+   "title": "2026 비(RAIN) 콘서트 [THE SMOKE]",
+   "category": "콘서트",
+   "start_date": "2026-12-05",
+   "end_date": "2026-12-06",
+   "hint": "비가 연말 이틀 동안 올림픽공원 올림픽홀에서 여는 단독 콘서트 THE SMOKE예요. 예스24 단독 판매이고 팬클럽 선예매가 먼저 열려요.",
+   "url": "https://spotts.kr/f/concert-2026-rain-seoul",
+   "start_time": "16:00",
+   "time_exact": true,
+   "geo": [
+    37.51474,
+    127.12759
+   ],
+   "times": {
+    "2026-12-05": [
+     "16:00",
+     "18:30"
+    ],
+    "2026-12-06": [
+     "16:00",
+     "18:30"
+    ]
+   },
+   "end_est": "18:30"
+  },
+  {
+   "id": "spotts:concert-2026-kana-boon-seoul",
+   "source": "Spotts",
+   "venue_key": "yes24-live-hall",
+   "venue": "YES24 LIVE HALL",
+   "spot": "kondae",
+   "title": "KANA-BOON 「CRITICAL HIT PARADE」 - Asian Adventure - 서울",
+   "category": "콘서트",
+   "start_date": "2026-12-05",
+   "end_date": "2026-12-05",
+   "hint": "KANA-BOON이 아시아 투어로 YES24 LIVE HALL에서 하루 여는 내한 공연이에요.",
+   "url": "https://spotts.kr/f/concert-2026-kana-boon-seoul",
+   "start_time": "16:00",
+   "time_exact": true,
+   "end_est": "19:30",
+   "geo": [
+    37.54573,
+    127.10797
+   ],
+   "times": {
+    "2026-12-05": [
+     "16:00",
+     "18:30"
+    ]
+   }
+  },
+  {
+   "id": "spotts:concert-2026-khalid-goyang",
+   "source": "Spotts",
+   "venue_key": "kintex",
+   "venue": "킨텍스 제2전시장 10홀",
+   "spot": "kintex",
+   "title": "칼리드 내한공연",
+   "category": "콘서트",
+   "start_date": "2026-12-05",
+   "end_date": "2026-12-05",
+   "hint": "칼리드 내한공연은 취소됐어요.",
+   "url": "https://spotts.kr/f/concert-2026-khalid-goyang",
+   "geo": [
+    37.66585,
+    126.74104
+   ],
+   "times": {
+    "2026-12-05": [
+     "16:00",
+     "18:30"
+    ]
+   },
+   "start_time": "16:00",
+   "end_est": "18:30"
+  },
+  {
+   "id": "spotts:concert-2026-shin-ji-hoon-seoul",
+   "source": "Spotts",
+   "venue_key": "yonsei-centennial-hall",
+   "venue": "연세대학교 백주년기념관 콘서트홀",
+   "spot": "sinchon",
+   "title": "2026 신지훈 단독콘서트 < J의 작업실 >",
+   "category": "콘서트",
+   "start_date": "2026-12-05",
+   "end_date": "2026-12-06",
+   "hint": "가수 신지훈이 여는 단독 콘서트 ‘J의 작업실’이에요. 12월 5일 토요일 오후 5시와 6일 일요일 오후 4시, 연세대학교 백주년기념관 콘서트홀에서 두 번 공…",
+   "url": "https://spotts.kr/f/concert-2026-shin-ji-hoon-seoul",
+   "start_time": "17:00",
+   "time_exact": true,
+   "geo": [
+    37.56196,
+    126.93793
+   ],
+   "times": {
+    "2026-12-05": [
+     "17:00",
+     "19:30"
+    ],
+    "2026-12-06": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "19:30"
+  },
+  {
+   "id": "spotts:concert-2026-dragon-pony-seoul",
+   "source": "Spotts",
+   "venue_key": "blue-square",
+   "venue": "블루스퀘어 우리WON뱅킹홀",
+   "spot": "itaewon",
+   "title": "2026 Dragon Pony (드래곤포니) Concert ‘Calling back’",
+   "category": "콘서트",
+   "start_date": "2026-12-05",
+   "end_date": "2026-12-06",
+   "hint": "밴드 드래곤포니가 블루스퀘어 우리WON뱅킹홀에서 여는 단독 콘서트 ‘Calling back’이에요. 12월 5일 토요일 저녁 6시와 6일 일요일 오후 5시 두…",
+   "url": "https://spotts.kr/f/concert-2026-dragon-pony-seoul",
+   "start_time": "18:00",
+   "time_exact": true,
+   "geo": [
+    37.54061,
+    127.00264
+   ],
+   "times": {
+    "2026-12-05": [
+     "18:00",
+     "20:30"
+    ],
+    "2026-12-06": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "20:30"
+  },
+  {
+   "id": "spotts:concert-2026-kim-kwang-jin-seoul",
+   "source": "Spotts",
+   "venue_key": "kbs-arena",
+   "venue": "KBS 아레나",
+   "spot": "kbsarena",
+   "title": "2026 김광진 콘서트 〈FLY AWAY〉",
+   "category": "콘서트",
+   "start_date": "2026-12-05",
+   "end_date": "2026-12-05",
+   "hint": "서울 강서구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-kim-kwang-jin-seoul",
+   "start_time": "18:00",
+   "time_exact": true,
+   "end_est": "20:00",
+   "geo": [
+    37.55676,
+    126.84796
+   ],
+   "times": {
+    "2026-12-05": [
+     "18:00",
+     "20:30"
+    ]
+   }
+  },
+  {
+   "id": "spotts:concert-2026-timecapsule-super-concert-ilsan",
+   "source": "Spotts",
+   "venue_key": "kintex",
+   "venue": "킨텍스 제2전시장 9홀",
+   "spot": "kintex",
+   "title": "2026 타임캡슐 슈퍼콘서트 in 일산",
+   "category": "콘서트",
+   "start_date": "2026-12-05",
+   "end_date": "2026-12-05",
+   "hint": "90년대와 2000년대에 사랑받은 가수 13팀이 오후 4시부터 밤 10시까지 이어서 무대에 서는 레트로 콘서트예요. 일산 킨텍스 제2전시장 9홀에서 열리고, …",
+   "url": "https://spotts.kr/f/concert-2026-timecapsule-super-concert-ilsan",
+   "start_time": "18:00",
+   "time_exact": true,
+   "geo": [
+    37.66479,
+    126.74029
+   ],
+   "times": {
+    "2026-12-05": [
+     "18:00",
+     "20:30"
+    ]
+   },
+   "end_est": "20:30"
+  },
+  {
+   "id": "spotts:concert-2026-yuuri-incheon",
+   "source": "Spotts",
+   "venue_key": "inspire-arena",
+   "venue": "인스파이어 아레나",
+   "spot": "inspire",
+   "title": "YUURI LIVE 2026 IN SEOUL",
+   "category": "콘서트",
+   "start_date": "2026-12-05",
+   "end_date": "2026-12-06",
+   "hint": "유우리(YUURI)의 단독 내한 공연으로, 인천 인스파이어 아레나에서 이틀 동안 열려요. 공연 시간은 약 90분이에요.",
+   "url": "https://spotts.kr/f/concert-2026-yuuri-incheon",
+   "start_time": "18:00",
+   "time_exact": true,
+   "geo": [
+    37.46668,
+    126.39059
+   ],
+   "times": {
+    "2026-12-05": [
+     "18:00",
+     "20:30"
+    ],
+    "2026-12-06": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "20:30"
+  },
+  {
+   "id": "spotts:concert-2026-jo-hang-jo-seongnam",
+   "source": "Spotts",
+   "venue_key": "seongnam-arts-center",
+   "venue": "성남아트센터 오페라하우스",
+   "spot": "seongnam",
+   "title": "조항조 전국투어 콘서트 : 생각 - 성남",
+   "category": "콘서트",
+   "start_date": "2026-12-05",
+   "end_date": "2026-12-05",
+   "hint": "경기 성남시 분당구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-jo-hang-jo-seongnam",
+   "start_time": "18:00",
+   "time_exact": true,
+   "geo": [
+    37.40294,
+    127.13054
+   ],
+   "times": {
+    "2026-12-05": [
+     "18:00",
+     "20:30"
+    ]
+   },
+   "end_est": "20:30"
+  },
+  {
+   "id": "spotts:concert-2026-khaki-seoul",
+   "source": "Spotts",
+   "venue_key": "ktng-sangsang-madang-hongdae",
+   "venue": "KT&G 상상마당 홍대 라이브홀",
+   "spot": "hongdae",
+   "title": "카키 내한공연 (Khaki ONE-MAN Live in Seoul)",
+   "category": "콘서트",
+   "start_date": "2026-12-05",
+   "end_date": "2026-12-05",
+   "hint": "카키(Khaki) 서울 내한공연은 취소됐어요.",
+   "url": "https://spotts.kr/f/concert-2026-khaki-seoul",
+   "geo": [
+    37.55101,
+    126.92107
+   ],
+   "times": {
+    "2026-12-05": [
+     "19:00",
+     "21:30"
+    ]
+   },
+   "start_time": "19:00",
+   "end_est": "21:30"
   }
  ]
 }
