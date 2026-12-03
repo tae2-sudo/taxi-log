@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T06:07:44+09:00",
+ "generated_at": "2026-12-04T06:03:40+09:00",
  "window": {
-  "from": "2026-12-03",
-  "to": "2026-12-05"
+  "from": "2026-12-04",
+  "to": "2026-12-06"
  },
  "sources": [
   {
@@ -19,63 +19,11 @@
   }
  ],
  "counts": {
-  "events": 19,
-  "performances": 19,
+  "events": 21,
+  "performances": 21,
   "games": 0
  },
  "events": [
-  {
-   "id": "spotts:concert-2026-knso-mendelssohn-scottish",
-   "source": "Spotts",
-   "venue_key": "seoul-arts-center",
-   "venue": "예술의전당 콘서트홀",
-   "spot": "gyodae",
-   "title": "국립심포니오케스트라 〈멘델스존, 교향곡 3번 '스코틀랜드'〉",
-   "category": "콘서트",
-   "start_date": "2026-12-03",
-   "end_date": "2026-12-03",
-   "hint": "세계적인 플루티스트 에마뉘엘 파위가 협연하고, 12월 3일 저녁 예술의전당 콘서트홀에서 열려요.",
-   "url": "https://spotts.kr/f/concert-2026-knso-mendelssohn-scottish",
-   "start_time": "19:30",
-   "time_exact": true,
-   "geo": [
-    37.47931,
-    127.01175
-   ],
-   "times": {
-    "2026-12-03": [
-     "19:30",
-     "22:00"
-    ]
-   },
-   "end_est": "22:00"
-  },
-  {
-   "id": "spotts:concert-2026-sunny-day-service-seoul",
-   "source": "Spotts",
-   "venue_key": "musinsa-garage",
-   "venue": "무신사개러지",
-   "spot": "seongsu",
-   "title": "Sunny Day Service TOUR 2026 in SEOUL",
-   "category": "콘서트",
-   "start_date": "2026-12-03",
-   "end_date": "2026-12-03",
-   "hint": "일본 록 밴드 Sunny Day Service가 12월 3일(목) 오후 8시 홍대 무신사개러지에서 서울 공연을 열어요. 공연시간은 150분이고, 예매하면 88…",
-   "url": "https://spotts.kr/f/concert-2026-sunny-day-service-seoul",
-   "start_time": "20:00",
-   "time_exact": true,
-   "end_est": "22:30",
-   "geo": [
-    37.55157,
-    126.91973
-   ],
-   "times": {
-    "2026-12-03": [
-     "20:00",
-     "22:30"
-    ]
-   }
-  },
   {
    "id": "spotts:concert-2026-lee-seung-chul-seoul",
    "source": "Spotts",
@@ -309,6 +257,32 @@
    "end_est": "18:30"
   },
   {
+   "id": "spotts:concert-2026-timecapsule-super-concert-ilsan",
+   "source": "Spotts",
+   "venue_key": "kintex",
+   "venue": "킨텍스 제2전시장 9홀",
+   "spot": "kintex",
+   "title": "2026 타임캡슐 슈퍼콘서트 in 일산",
+   "category": "콘서트",
+   "start_date": "2026-12-05",
+   "end_date": "2026-12-05",
+   "hint": "90년대와 2000년대에 사랑받은 가수 13팀이 오후 4시부터 밤 10시까지 이어서 무대에 서는 레트로 콘서트예요. 일산 킨텍스 제2전시장 9홀에서 열리고, …",
+   "url": "https://spotts.kr/f/concert-2026-timecapsule-super-concert-ilsan",
+   "start_time": "16:00",
+   "time_exact": true,
+   "geo": [
+    37.66479,
+    126.74029
+   ],
+   "times": {
+    "2026-12-05": [
+     "16:00",
+     "18:30"
+    ]
+   },
+   "end_est": "18:30"
+  },
+  {
    "id": "spotts:concert-2026-kana-boon-seoul",
    "source": "Spotts",
    "venue_key": "yes24-live-hall",
@@ -446,32 +420,6 @@
    }
   },
   {
-   "id": "spotts:concert-2026-timecapsule-super-concert-ilsan",
-   "source": "Spotts",
-   "venue_key": "kintex",
-   "venue": "킨텍스 제2전시장 9홀",
-   "spot": "kintex",
-   "title": "2026 타임캡슐 슈퍼콘서트 in 일산",
-   "category": "콘서트",
-   "start_date": "2026-12-05",
-   "end_date": "2026-12-05",
-   "hint": "90년대와 2000년대에 사랑받은 가수 13팀이 오후 4시부터 밤 10시까지 이어서 무대에 서는 레트로 콘서트예요. 일산 킨텍스 제2전시장 9홀에서 열리고, …",
-   "url": "https://spotts.kr/f/concert-2026-timecapsule-super-concert-ilsan",
-   "start_time": "18:00",
-   "time_exact": true,
-   "geo": [
-    37.66479,
-    126.74029
-   ],
-   "times": {
-    "2026-12-05": [
-     "18:00",
-     "20:30"
-    ]
-   },
-   "end_est": "20:30"
-  },
-  {
    "id": "spotts:concert-2026-yuuri-incheon",
    "source": "Spotts",
    "venue_key": "inspire-arena",
@@ -550,6 +498,110 @@
     ]
    },
    "start_time": "19:00",
+   "end_est": "21:30"
+  },
+  {
+   "id": "spotts:concert-2026-knk-seoul",
+   "source": "Spotts",
+   "venue_key": "sungam-art-hall",
+   "venue": "성암아트홀",
+   "spot": "seongsu",
+   "title": "2026 KNK 10th ANNIVERSARY CONCERT <10VE DAY> IN SEOUL",
+   "category": "콘서트",
+   "start_date": "2026-12-06",
+   "end_date": "2026-12-06",
+   "hint": "서울 강남구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-knk-seoul",
+   "start_time": "13:00",
+   "time_exact": true,
+   "geo": [
+    37.51105,
+    127.04302
+   ],
+   "times": {
+    "2026-12-06": [
+     "13:00",
+     "15:30"
+    ]
+   },
+   "end_est": "15:30"
+  },
+  {
+   "id": "spotts:concert-2026-axmxp-seoul",
+   "source": "Spotts",
+   "venue_key": "mapo-art-center",
+   "venue": "마포아트센터 아트홀맥",
+   "spot": "gongdeok",
+   "title": "AxMxP CONCERT 〈Home Sweet Home〉 : 2026 MAPO Winter Edition",
+   "category": "콘서트",
+   "start_date": "2026-12-06",
+   "end_date": "2026-12-06",
+   "hint": "AxMxP가 마포아트센터 아트홀맥에서 ‘Home Sweet Home’ 콘서트를 열어요.",
+   "url": "https://spotts.kr/f/concert-2026-axmxp-seoul",
+   "start_time": "17:00",
+   "time_exact": true,
+   "end_est": "18:40",
+   "geo": [
+    37.54993,
+    126.9456
+   ],
+   "times": {
+    "2026-12-06": [
+     "17:00",
+     "19:30"
+    ]
+   }
+  },
+  {
+   "id": "spotts:concert-2026-zazen-boys-seoul",
+   "source": "Spotts",
+   "venue_key": "musinsa-garage",
+   "venue": "무신사 개러지",
+   "spot": "seongsu",
+   "title": "ZAZEN BOYS MATSURI SESSION IN SEOUL 2026",
+   "category": "콘서트",
+   "start_date": "2026-12-06",
+   "end_date": "2026-12-06",
+   "hint": "ZAZEN BOYS가 홍대 무신사 개러지에서 하루 여는 스탠딩 내한 공연이에요.",
+   "url": "https://spotts.kr/f/concert-2026-zazen-boys-seoul",
+   "start_time": "17:00",
+   "time_exact": true,
+   "end_est": "18:30",
+   "geo": [
+    37.55157,
+    126.91973
+   ],
+   "times": {
+    "2026-12-06": [
+     "17:00",
+     "19:30"
+    ]
+   }
+  },
+  {
+   "id": "spotts:concert-2026-fkj-goyang",
+   "source": "Spotts",
+   "venue_key": "kintex",
+   "venue": "킨텍스 제2전시장 10홀",
+   "spot": "kintex",
+   "title": "FKJ 내한공연",
+   "category": "콘서트",
+   "start_date": "2026-12-06",
+   "end_date": "2026-12-06",
+   "hint": "뮤지션 FKJ가 새 앨범 'Tyber' 발매를 기념하는 월드투어로 여는 단독 내한 공연이에요. 특유의 즉흥 연주와 라이브 무대에 새 앨범 수록곡을 국내에서 처…",
+   "url": "https://spotts.kr/f/concert-2026-fkj-goyang",
+   "start_time": "19:00",
+   "time_exact": true,
+   "geo": [
+    37.66585,
+    126.74104
+   ],
+   "times": {
+    "2026-12-06": [
+     "19:00",
+     "21:30"
+    ]
+   },
    "end_est": "21:30"
   }
  ]
