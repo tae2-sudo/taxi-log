@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T18:02:20+09:00",
+ "generated_at": "2026-12-05T06:01:40+09:00",
  "window": {
-  "from": "2026-12-04",
-  "to": "2026-12-06"
+  "from": "2026-12-05",
+  "to": "2026-12-07"
  },
  "sources": [
   {
@@ -19,8 +19,8 @@
   }
  ],
  "counts": {
-  "events": 21,
-  "performances": 21,
+  "events": 18,
+  "performances": 18,
   "games": 0
  },
  "events": [
@@ -91,110 +91,6 @@
     ]
    },
    "end_est": "22:00"
-  },
-  {
-   "id": "spotts:concert-2026-mass-of-the-fermenting-dregs-seoul",
-   "source": "Spotts",
-   "venue_key": "ktng-sangsang-madang-hongdae",
-   "venue": "KT&G 상상마당 홍대 라이브홀",
-   "spot": "hongdae",
-   "title": "Mass Of The Fermenting Dregs ‘World Tour’ - Live in Seoul (with Dabda)",
-   "category": "콘서트",
-   "start_date": "2026-12-04",
-   "end_date": "2026-12-04",
-   "hint": "일본 록 밴드 Mass Of The Fermenting Dregs가 월드투어로 12월 4일(금) 오후 7시 30분 홍대 상상마당 라이브홀에서 공연하고, 한국 …",
-   "url": "https://spotts.kr/f/concert-2026-mass-of-the-fermenting-dregs-seoul",
-   "start_time": "19:30",
-   "time_exact": true,
-   "end_est": "21:00",
-   "geo": [
-    37.55101,
-    126.92107
-   ],
-   "times": {
-    "2026-12-04": [
-     "19:30",
-     "22:00"
-    ]
-   }
-  },
-  {
-   "id": "spotts:concert-2026-alexandre-kantorow-seoul",
-   "source": "Spotts",
-   "venue_key": "seoul-arts-center",
-   "venue": "예술의전당 콘서트홀",
-   "spot": "gyodae",
-   "title": "알렉상드르 캉토로프 피아노 리사이틀",
-   "category": "콘서트",
-   "start_date": "2026-12-04",
-   "end_date": "2026-12-04",
-   "hint": "서울 서초구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-alexandre-kantorow-seoul",
-   "start_time": "19:30",
-   "time_exact": true,
-   "end_est": "21:30",
-   "geo": [
-    37.47931,
-    127.01175
-   ],
-   "times": {
-    "2026-12-04": [
-     "19:30",
-     "22:00"
-    ]
-   }
-  },
-  {
-   "id": "spotts:concert-2026-kim-ki-tae-mapo-winter-seoul",
-   "source": "Spotts",
-   "venue_key": "mapo-art-center",
-   "venue": "마포아트센터 아트홀맥",
-   "spot": "gongdeok",
-   "title": "김기태 연말 콘서트: Mapo Winter Edition",
-   "category": "콘서트",
-   "start_date": "2026-12-04",
-   "end_date": "2026-12-04",
-   "hint": "김기태가 마포아트센터 아트홀맥에서 여는 연말 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-kim-ki-tae-mapo-winter-seoul",
-   "start_time": "20:00",
-   "time_exact": true,
-   "end_est": "22:00",
-   "geo": [
-    37.54993,
-    126.9456
-   ],
-   "times": {
-    "2026-12-04": [
-     "20:00",
-     "22:30"
-    ]
-   }
-  },
-  {
-   "id": "spotts:concert-2026-sophie-powers-seoul",
-   "source": "Spotts",
-   "venue_key": "yes24-wonderrock-hall",
-   "venue": "예스24 원더로크홀",
-   "spot": "hongdae",
-   "title": "Sophie Powers Asia Tour “DIRTY WHITE TEE” in Seoul",
-   "category": "콘서트",
-   "start_date": "2026-12-05",
-   "end_date": "2026-12-05",
-   "hint": "Sophie Powers Asia Tour “DIRTY WHITE TEE” in Seoul 공연은 2026년 12월 5일 오후 6시에 예스24 원더로크홀에서 …",
-   "url": "https://spotts.kr/f/concert-2026-sophie-powers-seoul",
-   "start_time": "12:30",
-   "time_exact": true,
-   "geo": [
-    37.55657,
-    126.94031
-   ],
-   "times": {
-    "2026-12-05": [
-     "12:30",
-     "15:00"
-    ]
-   },
-   "end_est": "15:00"
   },
   {
    "id": "spotts:concert-2026-kim-jang-hoon-seoul",
@@ -418,6 +314,32 @@
      "20:30"
     ]
    }
+  },
+  {
+   "id": "spotts:concert-2026-sophie-powers-seoul",
+   "source": "Spotts",
+   "venue_key": "yes24-wonderrock-hall",
+   "venue": "예스24 원더로크홀",
+   "spot": "hongdae",
+   "title": "Sophie Powers Asia Tour “DIRTY WHITE TEE” in Seoul",
+   "category": "콘서트",
+   "start_date": "2026-12-05",
+   "end_date": "2026-12-05",
+   "hint": "Sophie Powers Asia Tour “DIRTY WHITE TEE” in Seoul 공연은 2026년 12월 5일 오후 6시에 예스24 원더로크홀에서 …",
+   "url": "https://spotts.kr/f/concert-2026-sophie-powers-seoul",
+   "start_time": "18:00",
+   "time_exact": true,
+   "geo": [
+    37.55657,
+    126.94031
+   ],
+   "times": {
+    "2026-12-05": [
+     "18:00",
+     "20:30"
+    ]
+   },
+   "end_est": "20:30"
   },
   {
    "id": "spotts:concert-2026-yuuri-incheon",
