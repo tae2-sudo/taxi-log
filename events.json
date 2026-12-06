@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T06:04:57+09:00",
+ "generated_at": "2026-12-07T06:05:19+09:00",
  "window": {
-  "from": "2026-12-06",
-  "to": "2026-12-08"
+  "from": "2026-12-07",
+  "to": "2026-12-09"
  },
  "sources": [
   {
@@ -19,333 +19,11 @@
   }
  ],
  "counts": {
-  "events": 12,
-  "performances": 12,
+  "events": 2,
+  "performances": 2,
   "games": 0
  },
  "events": [
-  {
-   "id": "spotts:concert-2026-lee-seung-chul-seoul",
-   "source": "Spotts",
-   "venue_key": "kspo-dome",
-   "venue": "KSPO DOME(올림픽체조경기장)",
-   "spot": "olympicpark",
-   "title": "[서울] 2026 이승철 40주년 콘서트 [THE VOICE: LEE SEUNG CHUL]",
-   "category": "콘서트",
-   "start_date": "2026-12-04",
-   "end_date": "2026-12-06",
-   "hint": "서울 송파구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-lee-seung-chul-seoul",
-   "start_time": "19:00",
-   "time_exact": true,
-   "geo": [
-    37.51923,
-    127.12747
-   ],
-   "times": {
-    "2026-12-04": [
-     "19:00",
-     "21:30"
-    ],
-    "2026-12-05": [
-     "18:00",
-     "20:30"
-    ],
-    "2026-12-06": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "21:30"
-  },
-  {
-   "id": "spotts:concert-2026-and2ble-seoul",
-   "source": "Spotts",
-   "venue_key": "korea-university-hwajeong-gym",
-   "venue": "고려대학교 화정체육관",
-   "spot": "hwajeong",
-   "title": "2026 AND2BLE FAN-CON 〈W!nter inside〉 In Seoul",
-   "category": "콘서트",
-   "start_date": "2026-12-04",
-   "end_date": "2026-12-06",
-   "hint": "서울 성북구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-and2ble-seoul",
-   "start_time": "19:30",
-   "time_exact": true,
-   "geo": [
-    37.59004,
-    127.02742
-   ],
-   "times": {
-    "2026-12-04": [
-     "19:30",
-     "22:00"
-    ],
-    "2026-12-05": [
-     "12:00",
-     "14:30"
-    ],
-    "2026-12-06": [
-     "12:00",
-     "14:30"
-    ]
-   },
-   "end_est": "22:00"
-  },
-  {
-   "id": "spotts:concert-2026-rain-seoul",
-   "source": "Spotts",
-   "venue_key": "olympic-hall",
-   "venue": "올림픽공원 올림픽홀",
-   "spot": "olympicpark",
-   "title": "2026 비(RAIN) 콘서트 [THE SMOKE]",
-   "category": "콘서트",
-   "start_date": "2026-12-05",
-   "end_date": "2026-12-06",
-   "hint": "비가 연말 이틀 동안 올림픽공원 올림픽홀에서 여는 단독 콘서트 THE SMOKE예요. 예스24 단독 판매이고 팬클럽 선예매가 먼저 열려요.",
-   "url": "https://spotts.kr/f/concert-2026-rain-seoul",
-   "start_time": "16:00",
-   "time_exact": true,
-   "geo": [
-    37.51474,
-    127.12759
-   ],
-   "times": {
-    "2026-12-05": [
-     "16:00",
-     "18:30"
-    ],
-    "2026-12-06": [
-     "16:00",
-     "18:30"
-    ]
-   },
-   "end_est": "18:30"
-  },
-  {
-   "id": "spotts:concert-2026-shin-ji-hoon-seoul",
-   "source": "Spotts",
-   "venue_key": "yonsei-centennial-hall",
-   "venue": "연세대학교 백주년기념관 콘서트홀",
-   "spot": "sinchon",
-   "title": "2026 신지훈 단독콘서트 < J의 작업실 >",
-   "category": "콘서트",
-   "start_date": "2026-12-05",
-   "end_date": "2026-12-06",
-   "hint": "가수 신지훈이 여는 단독 콘서트 ‘J의 작업실’이에요. 12월 5일 토요일 오후 5시와 6일 일요일 오후 4시, 연세대학교 백주년기념관 콘서트홀에서 두 번 공…",
-   "url": "https://spotts.kr/f/concert-2026-shin-ji-hoon-seoul",
-   "start_time": "17:00",
-   "time_exact": true,
-   "geo": [
-    37.56196,
-    126.93793
-   ],
-   "times": {
-    "2026-12-05": [
-     "17:00",
-     "19:30"
-    ],
-    "2026-12-06": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "19:30"
-  },
-  {
-   "id": "spotts:concert-2026-dragon-pony-seoul",
-   "source": "Spotts",
-   "venue_key": "blue-square",
-   "venue": "블루스퀘어 우리WON뱅킹홀",
-   "spot": "itaewon",
-   "title": "2026 Dragon Pony (드래곤포니) Concert ‘Calling back’",
-   "category": "콘서트",
-   "start_date": "2026-12-05",
-   "end_date": "2026-12-06",
-   "hint": "밴드 드래곤포니가 블루스퀘어 우리WON뱅킹홀에서 여는 단독 콘서트 ‘Calling back’이에요. 12월 5일 토요일 저녁 6시와 6일 일요일 오후 5시 두…",
-   "url": "https://spotts.kr/f/concert-2026-dragon-pony-seoul",
-   "start_time": "18:00",
-   "time_exact": true,
-   "geo": [
-    37.54061,
-    127.00264
-   ],
-   "times": {
-    "2026-12-05": [
-     "18:00",
-     "20:30"
-    ],
-    "2026-12-06": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "20:30"
-  },
-  {
-   "id": "spotts:concert-2026-kim-jang-hoon-seoul",
-   "source": "Spotts",
-   "venue_key": "jamsil-students-gymnasium",
-   "venue": "잠실학생체육관",
-   "spot": "jamsil",
-   "title": "2027 김장훈 원맨쇼 〈김장훈, 다시 날다〉",
-   "category": "콘서트",
-   "start_date": "2026-12-05",
-   "end_date": "2026-12-06",
-   "hint": "서울 송파구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-kim-jang-hoon-seoul",
-   "start_time": "18:00",
-   "time_exact": true,
-   "geo": [
-    37.5122,
-    127.07538
-   ],
-   "times": {
-    "2026-12-05": [
-     "18:00",
-     "20:30"
-    ],
-    "2026-12-06": [
-     "16:00",
-     "18:30"
-    ]
-   },
-   "end_est": "20:30"
-  },
-  {
-   "id": "spotts:concert-2026-yuuri-incheon",
-   "source": "Spotts",
-   "venue_key": "inspire-arena",
-   "venue": "인스파이어 아레나",
-   "spot": "inspire",
-   "title": "YUURI LIVE 2026 IN SEOUL",
-   "category": "콘서트",
-   "start_date": "2026-12-05",
-   "end_date": "2026-12-06",
-   "hint": "유우리(YUURI)의 단독 내한 공연으로, 인천 인스파이어 아레나에서 이틀 동안 열려요. 공연 시간은 약 90분이에요.",
-   "url": "https://spotts.kr/f/concert-2026-yuuri-incheon",
-   "start_time": "18:00",
-   "time_exact": true,
-   "geo": [
-    37.46668,
-    126.39059
-   ],
-   "times": {
-    "2026-12-05": [
-     "18:00",
-     "20:30"
-    ],
-    "2026-12-06": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "20:30"
-  },
-  {
-   "id": "spotts:concert-2026-knk-seoul",
-   "source": "Spotts",
-   "venue_key": "sungam-art-hall",
-   "venue": "성암아트홀",
-   "spot": "seongsu",
-   "title": "2026 KNK 10th ANNIVERSARY CONCERT <10VE DAY> IN SEOUL",
-   "category": "콘서트",
-   "start_date": "2026-12-06",
-   "end_date": "2026-12-06",
-   "hint": "서울 강남구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-knk-seoul",
-   "start_time": "13:00",
-   "time_exact": true,
-   "geo": [
-    37.51105,
-    127.04302
-   ],
-   "times": {
-    "2026-12-06": [
-     "13:00",
-     "15:30"
-    ]
-   },
-   "end_est": "15:30"
-  },
-  {
-   "id": "spotts:concert-2026-axmxp-seoul",
-   "source": "Spotts",
-   "venue_key": "mapo-art-center",
-   "venue": "마포아트센터 아트홀맥",
-   "spot": "gongdeok",
-   "title": "AxMxP CONCERT 〈Home Sweet Home〉 : 2026 MAPO Winter Edition",
-   "category": "콘서트",
-   "start_date": "2026-12-06",
-   "end_date": "2026-12-06",
-   "hint": "AxMxP가 마포아트센터 아트홀맥에서 ‘Home Sweet Home’ 콘서트를 열어요.",
-   "url": "https://spotts.kr/f/concert-2026-axmxp-seoul",
-   "start_time": "17:00",
-   "time_exact": true,
-   "end_est": "18:40",
-   "geo": [
-    37.54993,
-    126.9456
-   ],
-   "times": {
-    "2026-12-06": [
-     "17:00",
-     "19:30"
-    ]
-   }
-  },
-  {
-   "id": "spotts:concert-2026-fkj-goyang",
-   "source": "Spotts",
-   "venue_key": "kintex",
-   "venue": "킨텍스 제2전시장 10홀",
-   "spot": "kintex",
-   "title": "FKJ 내한공연",
-   "category": "콘서트",
-   "start_date": "2026-12-06",
-   "end_date": "2026-12-06",
-   "hint": "뮤지션 FKJ가 새 앨범 'Tyber' 발매를 기념하는 월드투어로 여는 단독 내한 공연이에요. 특유의 즉흥 연주와 라이브 무대에 새 앨범 수록곡을 국내에서 처…",
-   "url": "https://spotts.kr/f/concert-2026-fkj-goyang",
-   "start_time": "17:00",
-   "time_exact": true,
-   "geo": [
-    37.66585,
-    126.74104
-   ],
-   "times": {
-    "2026-12-06": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "19:30"
-  },
-  {
-   "id": "spotts:concert-2026-zazen-boys-seoul",
-   "source": "Spotts",
-   "venue_key": "musinsa-garage",
-   "venue": "무신사 개러지",
-   "spot": "seongsu",
-   "title": "ZAZEN BOYS MATSURI SESSION IN SEOUL 2026",
-   "category": "콘서트",
-   "start_date": "2026-12-06",
-   "end_date": "2026-12-06",
-   "hint": "ZAZEN BOYS가 홍대 무신사 개러지에서 하루 여는 스탠딩 내한 공연이에요.",
-   "url": "https://spotts.kr/f/concert-2026-zazen-boys-seoul",
-   "start_time": "17:00",
-   "time_exact": true,
-   "end_est": "18:30",
-   "geo": [
-    37.55157,
-    126.91973
-   ],
-   "times": {
-    "2026-12-06": [
-     "17:00",
-     "19:30"
-    ]
-   }
-  },
   {
    "id": "spotts:concert-2026-slowdive-seoul",
    "source": "Spotts",
@@ -371,6 +49,32 @@
     ]
    },
    "end_est": "22:30"
+  },
+  {
+   "id": "spotts:concert-2026-rainer-honeck-yun-hong-chun-seoul",
+   "source": "Spotts",
+   "venue_key": "seoul-arts-center",
+   "venue": "예술의전당 콘서트홀",
+   "spot": "gyodae",
+   "title": "라이너 호넥 & 윤홍천 듀오 리사이틀",
+   "category": "콘서트",
+   "start_date": "2026-12-09",
+   "end_date": "2026-12-09",
+   "hint": "서울 서초구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-rainer-honeck-yun-hong-chun-seoul",
+   "start_time": "19:30",
+   "time_exact": true,
+   "geo": [
+    37.47931,
+    127.01175
+   ],
+   "times": {
+    "2026-12-09": [
+     "19:30",
+     "22:00"
+    ]
+   },
+   "end_est": "22:00"
   }
  ]
 }
