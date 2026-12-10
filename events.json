@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T06:02:40+09:00",
+ "generated_at": "2026-12-11T06:03:28+09:00",
  "window": {
-  "from": "2026-12-10",
-  "to": "2026-12-12"
+  "from": "2026-12-11",
+  "to": "2026-12-13"
  },
  "sources": [
   {
@@ -19,8 +19,8 @@
   }
  ],
  "counts": {
-  "events": 21,
-  "performances": 21,
+  "events": 27,
+  "performances": 27,
   "games": 0
  },
  "events": [
@@ -36,7 +36,7 @@
    "end_date": "2026-12-13",
    "hint": "서울 송파구에서 열리는 콘서트예요.",
    "url": "https://spotts.kr/f/concert-2026-park-jihyun-seoul",
-   "start_time": "19:30",
+   "start_time": "19:00",
    "time_exact": true,
    "geo": [
     37.51474,
@@ -44,8 +44,8 @@
    ],
    "times": {
     "2026-12-11": [
-     "19:30",
-     "22:00"
+     "19:00",
+     "21:30"
     ],
     "2026-12-12": [
      "18:00",
@@ -56,7 +56,7 @@
      "19:30"
     ]
    },
-   "end_est": "22:00"
+   "end_est": "21:30"
   },
   {
    "id": "spotts:concert-2026-lee-seung-yoon-goyang",
@@ -469,6 +469,36 @@
    "end_est": "20:30"
   },
   {
+   "id": "spotts:concert-2026-gummy-seoul",
+   "source": "Spotts",
+   "venue_key": "jangchung-arena",
+   "venue": "장충체육관",
+   "spot": "ddp",
+   "title": "GUMMY Tour Concert 2026 〈LOVE〉 - 서울",
+   "category": "콘서트",
+   "start_date": "2026-12-12",
+   "end_date": "2026-12-13",
+   "hint": "서울 중구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-gummy-seoul",
+   "start_time": "18:00",
+   "time_exact": true,
+   "geo": [
+    37.55818,
+    127.00681
+   ],
+   "times": {
+    "2026-12-12": [
+     "18:00",
+     "20:30"
+    ],
+    "2026-12-13": [
+     "15:00",
+     "17:30"
+    ]
+   },
+   "end_est": "20:30"
+  },
+  {
    "id": "spotts:concert-2026-kassy-seoul",
    "source": "Spotts",
    "venue_key": "yonsei-centennial-hall",
@@ -555,36 +585,6 @@
    "end_est": "20:30"
   },
   {
-   "id": "spotts:concert-2026-gummy-seoul",
-   "source": "Spotts",
-   "venue_key": "jangchung-arena",
-   "venue": "장충체육관",
-   "spot": "ddp",
-   "title": "GUMMY Tour Concert 2026 〈LOVE〉 - 서울",
-   "category": "콘서트",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-13",
-   "hint": "서울 중구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-gummy-seoul",
-   "start_time": "19:00",
-   "time_exact": true,
-   "geo": [
-    37.55818,
-    127.00681
-   ],
-   "times": {
-    "2026-12-12": [
-     "19:00",
-     "21:30"
-    ],
-    "2026-12-13": [
-     "15:00",
-     "17:30"
-    ]
-   },
-   "end_est": "21:30"
-  },
-  {
    "id": "spotts:concert-2026-sohyang-x-kim-ki-tae-goyang",
    "source": "Spotts",
    "venue_key": "goyang-oullim-nuri",
@@ -609,6 +609,162 @@
     ]
    },
    "end_est": "22:00"
+  },
+  {
+   "id": "spotts:concert-2026-kim-jang-hoon-goyang",
+   "source": "Spotts",
+   "venue_key": "goyang-oullim-nuri",
+   "venue": "고양어울림누리 어울림극장",
+   "spot": "goyang",
+   "title": "2026 김장훈 전국투어 콘서트 : 원맨쇼 - 고양",
+   "category": "콘서트",
+   "start_date": "2026-12-13",
+   "end_date": "2026-12-13",
+   "hint": "가수 김장훈의 2026 전국투어 「원맨쇼」가 고양어울림누리 어울림극장에서 열려요. 12월 13일 일요일 오후 5시 한 번 공연하고, 공연 시간은 약 2시간이에요.",
+   "url": "https://spotts.kr/f/concert-2026-kim-jang-hoon-goyang",
+   "start_time": "17:00",
+   "time_exact": true,
+   "geo": [
+    37.65022,
+    126.83549
+   ],
+   "times": {
+    "2026-12-13": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "19:30"
+  },
+  {
+   "id": "spotts:concert-2026-home-alone-in-concert-seoul",
+   "source": "Spotts",
+   "venue_key": "seoul-arts-center",
+   "venue": "예술의전당 콘서트홀",
+   "spot": "gyodae",
+   "title": "나 홀로 집에 인 콘서트",
+   "category": "콘서트",
+   "start_date": "2026-12-13",
+   "end_date": "2026-12-13",
+   "hint": "서울 서초구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-home-alone-in-concert-seoul",
+   "start_time": "17:00",
+   "time_exact": true,
+   "end_est": "19:00",
+   "geo": [
+    37.47931,
+    127.01175
+   ],
+   "times": {
+    "2026-12-13": [
+     "17:00",
+     "19:30"
+    ]
+   }
+  },
+  {
+   "id": "spotts:concert-2026-hans-zimmer-film-music-seoul",
+   "source": "Spotts",
+   "venue_key": "sejong-center",
+   "venue": "세종문화회관 대극장",
+   "spot": "gwanghwamun",
+   "title": "한스 짐머 영화음악 콘서트",
+   "category": "콘서트",
+   "start_date": "2026-12-13",
+   "end_date": "2026-12-13",
+   "hint": "한스 짐머가 만든 영화음악을 영상 없이 오케스트라 연주만으로 들려주는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-hans-zimmer-film-music-seoul",
+   "start_time": "17:00",
+   "time_exact": true,
+   "end_est": "19:00",
+   "geo": [
+    37.57286,
+    126.97607
+   ],
+   "times": {
+    "2026-12-13": [
+     "17:00",
+     "19:30"
+    ]
+   }
+  },
+  {
+   "id": "spotts:concert-2026-homecomings-seoul",
+   "source": "Spotts",
+   "venue_key": "musinsa-garage",
+   "venue": "무신사 개러지",
+   "spot": "seongsu",
+   "title": "홈커밍스 내한 공연 “You are you, even if no one fill in about you.”",
+   "category": "콘서트",
+   "start_date": "2026-12-13",
+   "end_date": "2026-12-13",
+   "hint": "일상의 상실감을 부드럽고 다정하게 노래하는 일본 2인조 밴드 홈커밍스가 처음으로 단독 내한 공연을 열어요. 12월 13일 일요일 오후 5시 홍대 무신사 개러지…",
+   "url": "https://spotts.kr/f/concert-2026-homecomings-seoul",
+   "start_time": "17:00",
+   "time_exact": true,
+   "end_est": "18:30",
+   "geo": [
+    37.55157,
+    126.91973
+   ],
+   "times": {
+    "2026-12-13": [
+     "17:00",
+     "19:30"
+    ]
+   }
+  },
+  {
+   "id": "spotts:concert-2026-kim-jonghyeon-seoul",
+   "source": "Spotts",
+   "venue_key": "mapo-art-center",
+   "venue": "마포아트센터 아트홀맥",
+   "spot": "gongdeok",
+   "title": "2026 김종현 팬콘서트 〈HAPPY CEREMONY〉 : Mapo Winter Edition",
+   "category": "콘서트",
+   "start_date": "2026-12-13",
+   "end_date": "2026-12-13",
+   "hint": "김종현이 연말에 여는 팬콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-kim-jonghyeon-seoul",
+   "start_time": "19:00",
+   "time_exact": true,
+   "geo": [
+    37.54985,
+    126.94566
+   ],
+   "times": {
+    "2026-12-13": [
+     "19:00",
+     "21:30"
+    ]
+   },
+   "end_est": "21:30"
+  },
+  {
+   "id": "spotts:concert-2026-rothy-seoul",
+   "source": "Spotts",
+   "venue_key": "yes24-wonderrock-hall",
+   "venue": "예스24 원더로크홀",
+   "spot": "hongdae",
+   "title": "Rothy 2nd Concert: This Is My Home",
+   "category": "콘서트",
+   "start_date": "2026-12-13",
+   "end_date": "2026-12-13",
+   "hint": "로시가 12월 13일(일) 오후 7시 예스24 원더로크홀에서 두 번째 단독 콘서트 〈This Is My Home〉을 열어요.",
+   "url": "https://spotts.kr/f/concert-2026-rothy-seoul",
+   "start_time": "19:00",
+   "time_exact": true,
+   "end_est": "20:40",
+   "geo": [
+    37.55657,
+    126.94031
+   ],
+   "times": {
+    "2026-12-13": [
+     "19:00",
+     "21:30"
+    ]
+   }
   }
  ]
 }
