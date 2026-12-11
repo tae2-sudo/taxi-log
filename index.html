@@ -4136,7 +4136,7 @@ function downloadText(name, text, mime){
   }catch(e){ toast('파일을 만들지 못했습니다.'); }
 }
 function backupNow(){
-  var copy = {app:'개인택시 운행관리', version:1, exportedAt:new Date().toISOString(), settings:state.settings, settingsUpdated:state.settingsUpdated, days:state.days, deleted:state.deleted, meta:state.meta};
+  var copy = {app:'개인택시 운행관리', version:1, exportedAt:new Date().toISOString(), settings:state.settings, settingsUpdated:state.settingsUpdated, days:state.days, deleted:state.deleted, meta:state.meta, activeShiftDayKey:state.activeShiftDayKey||'', autoTrips:Array.isArray(state.autoTrips)?state.autoTrips:[]};
   downloadText('개인택시-운행관리-백업-' + todayKey() + '.json', JSON.stringify(copy, null, 1));
   toast('백업 파일을 내려받았습니다');
 }
