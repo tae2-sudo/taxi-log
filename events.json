@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T06:03:28+09:00",
+ "generated_at": "2026-12-12T06:05:28+09:00",
  "window": {
-  "from": "2026-12-11",
-  "to": "2026-12-13"
+  "from": "2026-12-12",
+  "to": "2026-12-14"
  },
  "sources": [
   {
@@ -19,8 +19,8 @@
   }
  ],
  "counts": {
-  "events": 27,
-  "performances": 27,
+  "events": 24,
+  "performances": 24,
   "games": 0
  },
  "events": [
@@ -91,84 +91,6 @@
     ]
    },
    "end_est": "22:00"
-  },
-  {
-   "id": "spotts:concert-2026-gyeonggi-philharmonic-seoul",
-   "source": "Spotts",
-   "venue_key": "seoul-arts-center",
-   "venue": "예술의전당 콘서트홀",
-   "spot": "gyodae",
-   "title": "경기필 마스터피스 시리즈 Ⅵ 무소륵스키 전람회의 그림 (서울)",
-   "category": "콘서트",
-   "start_date": "2026-12-11",
-   "end_date": "2026-12-11",
-   "hint": "수원에서 먼저 선보인 경기필하모닉 마스터피스 시리즈 여섯 번째 무대를 서울에서도 만날 수 있어요. 지중배가 지휘하고 바이올리니스트 김서현이 쇼스타코비치 협주곡…",
-   "url": "https://spotts.kr/f/concert-2026-gyeonggi-philharmonic-seoul",
-   "start_time": "19:30",
-   "time_exact": true,
-   "end_est": "21:30",
-   "geo": [
-    37.47931,
-    127.01175
-   ],
-   "times": {
-    "2026-12-11": [
-     "19:30",
-     "22:00"
-    ]
-   }
-  },
-  {
-   "id": "spotts:concert-2026-seongnam-philharmonic-year-end-seongnam",
-   "source": "Spotts",
-   "venue_key": "seongnam-arts-center",
-   "venue": "성남아트센터 콘서트홀",
-   "spot": "seongnam",
-   "title": "성남시립교향악단 2026 송년음악회",
-   "category": "콘서트",
-   "start_date": "2026-12-11",
-   "end_date": "2026-12-11",
-   "hint": "성남시립교향악단이 한 해를 마무리하는 송년음악회를 성남아트센터 콘서트홀에서 열어요. 지휘자 정한결과 함께 첼리스트 이유빈, 소프라노 김순영, 바리톤 김종표가 …",
-   "url": "https://spotts.kr/f/concert-2026-seongnam-philharmonic-year-end-seongnam",
-   "start_time": "19:30",
-   "time_exact": true,
-   "end_est": "21:10",
-   "geo": [
-    37.40335,
-    127.13208
-   ],
-   "times": {
-    "2026-12-11": [
-     "19:30",
-     "22:00"
-    ]
-   }
-  },
-  {
-   "id": "spotts:concert-2026-jane-remover-seoul",
-   "source": "Spotts",
-   "venue_key": "musinsa-garage",
-   "venue": "무신사 개러지",
-   "spot": "seongsu",
-   "title": "Jane Remover: Live Exhibit in Seoul",
-   "category": "콘서트",
-   "start_date": "2026-12-11",
-   "end_date": "2026-12-11",
-   "hint": "제인 리무버가 홍대 무신사 개러지에서 하루 여는 스탠딩 내한 공연이에요.",
-   "url": "https://spotts.kr/f/concert-2026-jane-remover-seoul",
-   "start_time": "20:00",
-   "time_exact": true,
-   "end_est": "21:40",
-   "geo": [
-    37.55157,
-    126.91973
-   ],
-   "times": {
-    "2026-12-11": [
-     "20:00",
-     "22:30"
-    ]
-   }
   },
   {
    "id": "spotts:concert-2026-cha-ji-yeon-seoul",
