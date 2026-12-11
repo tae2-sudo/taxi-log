@@ -658,6 +658,204 @@ input.calc-input:focus{outline:2px solid rgba(52,211,153,.45);outline-offset:1px
   .times{padding:10px 0}
   .times .v{font-size:18px}
 }
+
+/* ================= 시안 반영: 근무일 묶기 · 손님별 기록 ================= */
+.hidden{display:none !important}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:10.5px;font-weight:700;
+  background:rgba(96,165,250,.12);color:#A9CEFB;border:1px solid rgba(96,165,250,.24);border-radius:5px;padding:1px 5px}
+
+/* ---- 상단 현금 요금 알림 ---- */
+.cash-alert{position:relative;margin:2px 0 9px;padding:10px 13px 11px;border-radius:18px;
+  background:linear-gradient(158deg,#2B2110 0%,#16223A 58%,#131C31 100%);
+  border:1px solid rgba(245,158,11,.42);box-shadow:0 14px 32px rgba(245,158,11,.13)}
+.cash-alert::before{content:"";position:absolute;left:14px;right:14px;top:-1px;height:2px;border-radius:2px;
+  background:linear-gradient(90deg,rgba(245,158,11,0),rgba(245,158,11,.75),rgba(245,158,11,0))}
+.ca-head{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:700;color:#E7C583}
+.ca-app{display:inline-flex;align-items:center;gap:5px;padding:2px 7px;border-radius:6px;
+  background:rgba(245,158,11,.16);border:1px solid rgba(245,158,11,.3);color:var(--amber-2);font-weight:800}
+.ca-now{margin-left:auto;color:#8C7A5C;font-weight:700}
+.ca-title{font-size:16px;font-weight:800;letter-spacing:-.025em;color:#FFF3DE;margin-top:5px}
+.ca-sub{font-size:12px;font-weight:600;color:#CDB995;margin-top:3px;font-variant-numeric:tabular-nums;line-height:1.5;word-break:keep-all}
+.ca-input{display:flex;gap:7px;margin-top:9px;align-items:center}
+.ca-field{position:relative;flex:1;min-width:0}
+.ca-field input{height:46px;font-size:20px;font-weight:800;text-align:right;padding:0 30px 0 10px;
+  background:#0E1626;border-color:rgba(245,158,11,.38);color:#FFE7B8;letter-spacing:-.02em}
+.ca-field .won{position:absolute;right:11px;top:50%;transform:translateY(-50%);font-size:12px;font-weight:700;color:#A9916B}
+.ca-field input::placeholder{color:#6B5D45}
+.ca-input .btn{min-height:46px;padding:0 15px}
+.ca-chips{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap;align-items:center}
+.ca-chips .lbl{font-size:10.5px;font-weight:700;color:#8C7A5C;margin-right:1px}
+.ca-chips button{min-height:32px;padding:0 11px;border-radius:999px;border:1px solid rgba(245,158,11,.28);
+  background:rgba(245,158,11,.08);color:#F3C878;font-size:12px;font-weight:800;cursor:pointer;
+  font-variant-numeric:tabular-nums;font-family:inherit}
+.ca-chips button:active{background:rgba(245,158,11,.2)}
+.ca-note{font-size:11px;font-weight:600;color:#A9916B;word-break:keep-all;margin-top:6px;line-height:1.5}
+.ca-saved{display:flex;align-items:center;gap:8px;margin-top:2px;padding:11px 12px;border-radius:13px;
+  background:rgba(52,211,153,.1);border:1px solid rgba(52,211,153,.26);color:#8FE5C2;font-size:12.5px;font-weight:800}
+
+/* ---- 근무 시작 / 종료 · 근무일 고정 ---- */
+.shift{background:linear-gradient(152deg,#1B2942 0%,#131C31 62%);border-color:#2C3B57;padding:11px 15px 10px;margin-bottom:9px}
+.shift-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.shift-state{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:800;color:var(--amber-2)}
+.shift-state .dot{width:8px;height:8px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 4px rgba(245,158,11,.16);animation:pulse 1.8s infinite}
+.shift-state.done{color:var(--emerald-2)}
+.shift-state.done .dot{background:var(--emerald);animation:none;box-shadow:none;border-radius:2px}
+.shift-state.idle{color:var(--muted)}
+.shift-state.idle .dot{background:var(--dim);animation:none;box-shadow:none}
+.shift-elapsed{font-size:36px;font-weight:800;letter-spacing:-.045em;line-height:1.08;margin-top:3px;
+  color:var(--amber-2);font-variant-numeric:tabular-nums}
+.shift-elapsed.done{font-size:27px;color:#F4F8FF;letter-spacing:-.04em}
+.shift-elapsed.idle{color:#3F4C64}
+.shift-dur{font-size:11.5px;font-weight:700;color:var(--muted);margin-top:4px}
+.shift-elapsed .sm{font-size:13px;font-weight:700;color:var(--muted);letter-spacing:0;margin-left:6px}
+.shift-lock{flex:0 0 auto;text-align:right;padding:7px 10px;border-radius:12px;
+  background:rgba(96,165,250,.1);border:1px solid rgba(96,165,250,.26)}
+.shift-lock b{display:block;font-size:12.5px;font-weight:800;color:#BFDBFE;font-variant-numeric:tabular-nums;white-space:nowrap}
+.shift-lock span{display:block;font-size:10.5px;font-weight:700;color:#8FA9C9;margin-top:2px;white-space:nowrap}
+.shift-lock.done{background:rgba(52,211,153,.1);border-color:rgba(52,211,153,.26)}
+.shift-lock.done b{color:#8FE5C2}
+.shift-lock.done span{color:#7FBFA6}
+.shift .times{max-width:none;margin-top:8px;padding:7px 0;background:rgba(255,255,255,.03);border-color:#2A3A55}
+.shift .times .v{font-size:17px}
+.shift-hint{font-size:11px;font-weight:600;color:var(--muted);word-break:keep-all;margin-top:7px;text-align:center;line-height:1.55}
+.shift-hint b{color:#C6D2E2}
+.shift-endnote{font-size:12px;font-weight:600;color:#B9C7DA;line-height:1.6;word-break:keep-all;margin:9px 0 12px;
+  background:rgba(52,211,153,.08);border:1px solid rgba(52,211,153,.2);border-radius:12px;padding:10px 12px}
+.shift-endnote b{color:#8FE5C2}
+.shift .btn-block{margin-top:10px}
+.shift-idle .shift-hint{margin-top:8px}
+
+/* ---- 오늘 집계 ---- */
+.agg-hero{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin:0 0 8px}
+.agg-hero .k{font-size:11.5px;font-weight:700;color:var(--muted)}
+.agg-hero .k span{font-weight:600;color:var(--dim)}
+.agg-hero .v{font-size:30px;font-weight:800;letter-spacing:-.045em;margin-top:2px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.agg-hero .v .unit{font-size:14px;font-weight:700;color:var(--muted);margin-left:3px}
+.agg-hero .side{text-align:right}
+.agg-hero .side .v{font-size:21px;letter-spacing:-.03em}
+.agg-3{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.agg-mini{display:flex;flex-direction:column;justify-content:center;gap:1px;background:var(--surface3);border:1px solid var(--line-soft);border-radius:11px;padding:6px 8px;min-width:0}
+.agg-mini .k{font-size:10.5px;font-weight:700;color:var(--muted);line-height:1.2;margin:0}
+.agg-mini .v{font-size:11.5px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.04em;white-space:nowrap;line-height:1.3;margin:0}
+.agg-mini .v.card-amt{color:#9CC7FB}
+.agg-mini .v .u{font-size:9px;font-weight:700;color:var(--dim);margin-left:1px;letter-spacing:0}
+.agg-mini .v.toll{color:#F0C079}
+.agg-2{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}
+.agg-cell{display:flex;align-items:baseline;justify-content:space-between;gap:6px;
+  background:var(--surface3);border:1px solid var(--line-soft);border-radius:11px;padding:8px 10px}
+.agg-cell .k{font-size:11px;font-weight:700;color:var(--muted);white-space:nowrap}
+.agg-cell .v{font-size:13.5px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.02em;white-space:nowrap}
+.agg-foot{font-size:11px;font-weight:600;color:var(--dim);word-break:keep-all;margin-top:9px}
+.agg-foot b{color:#9CC7FB}
+
+/* ---- 손님별 기록 ---- */
+.rides-h{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;margin:16px 2px 9px}
+.rides-h h2{font-size:16.5px;font-weight:800;letter-spacing:-.03em}
+.rides-h .meta{font-size:12px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.btn-add{width:100%;min-height:48px;margin-bottom:10px;display:flex;align-items:center;justify-content:center;gap:7px;
+  border-radius:14px;border:1.5px dashed rgba(52,211,153,.46);background:rgba(52,211,153,.08);
+  color:var(--emerald-2);font-size:14.5px;font-weight:800;cursor:pointer;font-family:inherit;letter-spacing:-.01em}
+.btn-add:active{background:rgba(52,211,153,.16)}
+.ride{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:16px;
+  padding:10px 12px;margin-bottom:9px;box-shadow:0 6px 18px rgba(0,0,0,.16)}
+.ride.pending{border-color:rgba(245,158,11,.42);background:rgba(245,158,11,.05)}
+.r-top{display:flex;align-items:center;gap:7px}
+.r-badge{flex:0 0 auto;font-size:10px;font-weight:800;padding:2.5px 6px;border-radius:6px;letter-spacing:-.01em;white-space:nowrap}
+.r-badge.auto{background:rgba(52,211,153,.12);color:#5BE3B4;border:1px solid rgba(52,211,153,.24)}
+.r-badge.manual{background:rgba(96,165,250,.12);color:#9CC7FB;border:1px solid rgba(96,165,250,.26)}
+.r-time{font-size:12px;font-weight:700;color:#C6D2E2;font-variant-numeric:tabular-nums;white-space:nowrap}
+.r-time b{font-weight:800;color:#E8EDF5}
+.r-time .arw{color:var(--dim);margin:0 2px;font-weight:700}
+.r-fare{margin-left:auto;font-size:17px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.r-fare .u{font-size:11px;font-weight:700;color:var(--muted);margin-left:1px}
+.r-pend{display:flex;align-items:center;gap:5px;margin-left:auto}
+.r-pend input{width:82px;height:34px;font-size:13.5px;font-weight:800;text-align:right;padding:0 7px;
+  background:#0E1626;border:1px solid rgba(245,158,11,.38);color:#FFE7B8}
+.r-pend .btn{min-height:34px;padding:0 9px;font-size:12px}
+.r-route{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:12.5px;font-weight:600;color:#D5DFEC;min-width:0}
+.r-route .loc{display:inline-flex;align-items:center;gap:5px;min-width:0}
+.r-route .loc span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.r-route .arw{color:var(--dim);flex:0 0 auto;font-size:11px}
+.pd{width:7px;height:7px;border-radius:50%;flex:0 0 auto}
+.pd.from{background:#EF4444}
+.pd.to{background:#60A5FA}
+.r-meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:7px;font-size:11.5px;font-weight:700;color:var(--muted)}
+.r-meta .km{color:#C6D2E2;font-variant-numeric:tabular-nums}
+.r-meta .sep{width:1px;height:11px;background:var(--line);flex:0 0 auto}
+.r-meta .pay{color:#A9B6C9}
+.tag{font-size:10.5px;font-weight:800;padding:2.5px 7px;border-radius:6px;
+  background:rgba(255,255,255,.06);color:#B9C7DA;border:1px solid var(--line);white-space:nowrap}
+.tag.next{background:rgba(245,158,11,.14);color:#F0C079;border-color:rgba(245,158,11,.3)}
+.tag.out{background:rgba(96,165,250,.14);color:#A9CEFB;border-color:rgba(96,165,250,.3)}
+.tag.toll{background:rgba(245,158,11,.13);color:#F0C079;border-color:rgba(245,158,11,.28)}
+.tag.cashin{background:rgba(245,158,11,.13);color:#F0C079;border-color:rgba(245,158,11,.28)}
+.r-act{margin-left:auto;display:inline-flex;gap:5px;flex:0 0 auto}
+.r-act button{width:32px;height:32px;display:grid;place-items:center;border-radius:9px;cursor:pointer;
+  border:1px solid var(--line-soft);background:var(--surface2);color:var(--muted)}
+.r-act button:active{background:var(--surface3);color:var(--text)}
+.r-act svg{width:14px;height:14px}
+.r-act .del:active{color:var(--rose);border-color:rgba(248,113,113,.35)}
+.rides-tip{margin-top:4px;word-break:keep-all}
+.rides-tip .k{color:#DCE6F5}
+.rides-empty{padding:16px 14px;border-radius:14px;border:1px dashed var(--line);background:rgba(255,255,255,.02);
+  font-size:13px;font-weight:700;color:#C6D2E2;text-align:center;margin-bottom:9px}
+.rides-empty .tiny{font-weight:600;margin-top:5px;line-height:1.55}
+
+/* ---- 손님 기록 입력 시트 ---- */
+.ride-sheet{position:fixed;inset:0;z-index:70;display:none;align-items:flex-end;justify-content:center;
+  background:rgba(3,6,12,.66);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.ride-sheet.show{display:flex}
+.rs-card{width:100%;max-width:560px;max-height:92vh;overflow:auto;background:var(--surface);
+  border:1px solid var(--line);border-bottom:0;border-radius:22px 22px 0 0;padding:14px 16px calc(16px + env(safe-area-inset-bottom));
+  box-shadow:0 -10px 40px rgba(0,0,0,.5)}
+.rs-h{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.rs-h b{font-size:16px;font-weight:800;letter-spacing:-.02em}
+.rs-h .rs-date{font-size:11.5px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.rs-close{width:32px;height:32px;border-radius:9px;border:1px solid var(--line-soft);background:var(--surface2);color:var(--muted);cursor:pointer}
+.rs-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.rs-grid .full{grid-column:1 / -1}
+.rs-field{display:flex;flex-direction:column;gap:5px;min-width:0}
+.rs-field label{font-size:11.5px;font-weight:700;color:var(--muted)}
+.rs-field input,.rs-field select{height:44px;font-size:14.5px;font-weight:700;background:#0E1626;border:1px solid var(--line);
+  border-radius:11px;color:var(--text);padding:0 11px;font-family:inherit;width:100%}
+.rs-field input[type=time]{font-variant-numeric:tabular-nums}
+.rs-check{display:flex;align-items:center;gap:8px;height:44px;padding:0 11px;border-radius:11px;border:1px solid var(--line);
+  background:#0E1626;font-size:13px;font-weight:700;color:#C6D2E2}
+.rs-check input{width:18px;height:18px;accent-color:var(--emerald)}
+.rs-foot{display:flex;gap:8px;margin-top:13px}
+.rs-foot .btn{flex:1;min-height:48px}
+.rs-foot .btn-del{flex:0 0 auto;padding:0 14px;color:var(--rose);border-color:rgba(248,113,113,.35)}
+.rs-hint{font-size:11px;font-weight:600;color:var(--dim);margin-top:9px;line-height:1.55;word-break:keep-all}
+
+/* ---- 모바일: 한 줄로 쌓고 '손님별 기록'을 집계보다 먼저 ---- */
+.pv-grid{display:flex;flex-direction:column}
+.pv-col-main,.pv-col-side{display:contents}
+.cash-alert{order:1}.shift{order:2}.rides-h{order:3}.btn-add{order:4}.ride{order:5}.rides-empty{order:5}.rides-tip{order:6}.agg-card{order:7}
+.post-grid{margin-top:2px}
+
+@media (max-width:374px){
+  .r-top{gap:6px}
+  .r-time{font-size:11px}
+  .r-fare{font-size:16px}
+  .r-badge{font-size:9.5px;padding:2px 5px}
+  .r-meta{font-size:11px}
+  .agg-mini .v{font-size:11.5px}
+  .rs-grid{grid-template-columns:1fr}
+}
+
+/* ---- 펼친 화면(폴드 7 펼침 · 태블릿) 2단 ---- */
+@media (min-width:760px){
+  main{max-width:1080px;padding:10px 24px calc(104px + env(safe-area-inset-bottom))}
+  .app-header{padding-left:24px;padding-right:24px}
+  .pv-grid{display:grid;grid-template-columns:minmax(330px,380px) minmax(0,1fr);gap:18px;align-items:start}
+  .pv-col-main,.pv-col-side{display:block}
+  .pv-col-main{position:sticky;top:70px}
+  .pv-col-side .rides-h{margin-top:2px}
+  .shift-elapsed{font-size:44px}
+  .agg-hero .v{font-size:32px}
+  .post-grid{max-width:760px;margin:0 auto}
+  .post-grid .course-card{max-width:none}
+}
 </style>
 </head>
 <body>
@@ -687,6 +885,7 @@ input.calc-input:focus{outline:2px solid rgba(52,211,153,.45);outline-offset:1px
 
 <div class="toast" id="toast" role="status"></div>
 <div class="modal" id="modal" role="dialog" aria-label="사진 보기"><button class="x" data-act="closePhoto" aria-label="닫기">✕</button><img id="modalImg" alt="첨부 사진"></div>
+<div class="ride-sheet" id="rideSheet" role="dialog" aria-modal="true" aria-label="손님 기록 입력"></div>
 <div class="sheet" id="calcModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="숫자 입력 계산기"></div>
 <div class="sheet" id="clockModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="시간 입력 시계"></div>
 
@@ -820,6 +1019,9 @@ function setPath(obj, path, val){
 function blankDay(){
   return {
     runs: [],
+    rides: [],
+    rideDel: {},
+    shift: null,
     income: {card:'', cash:'', kakaoCash:'', toll:'', direct:'', mode:'auto'},
     distance: {total:'', business:''},
     expenses: [],
@@ -836,7 +1038,8 @@ function normalizeDay(d){
   var b = blankDay();
   if(!d || typeof d!=='object') return b;
   var out = {
-    runs: [], income: {}, distance: {}, expenses: [], charges: [],
+    runs: [], rides: [], rideDel: {}, shift: null,
+    income: {}, distance: {}, expenses: [], charges: [],
     memo: typeof d.memo==='string'?d.memo:'',
     photos: Array.isArray(d.photos)?d.photos.filter(function(p){return p && p.data;}):[],
     off: !!d.off,
@@ -870,7 +1073,168 @@ function normalizeDay(d){
       return {id: c.id||('c'+i), station: c.station||'', fuel: c.fuel||'LPG', liters: c.liters===undefined?'':c.liters, unit: c.unit===undefined?'':c.unit, amount: c.amount===undefined?'':c.amount};
     });
   }
+  /* 손님별 기록은 저장·동기화 어느 경로에서도 지우지 않는다. */
+  if(Array.isArray(d.rides)){
+    out.rides = d.rides.filter(function(r){ return r && typeof r==='object'; }).map(function(r){ return normalizeRide(r, ''); });
+  }
+  var rd = (d.rideDel && typeof d.rideDel==='object') ? d.rideDel : {};
+  Object.keys(rd).forEach(function(id){ out.rideDel[String(id)] = num(rd[id]); });
+  out.shift = normalizeShift(d.shift);
   return out;
+}
+
+/* ---------- 손님 1명 기록 (t600-auto와 같은 스키마) ---------- */
+var RIDE_PAY = {card:'카드', cash:'현금', kakao:'카콜현금', etc:'기타'};
+var RIDE_PAY_KEYS = ['card','cash','kakao','etc'];
+var RIDE_PLATFORMS = ['직접','카카오T','우버','티머니','온다','기타'];
+function rideId(){
+  try{ return 'r' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
+  catch(e){ return 'r' + (new Date().getTime()); }
+}
+function rideNum(v){
+  if(v === '' || v === null || v === undefined) return '';
+  var n = Number(String(v).replace(/[^0-9.-]/g, ''));
+  return isFinite(n) ? Math.round(n) : '';
+}
+function rideClock(v){
+  var s = String(v || '').trim();
+  if(!s) return '';
+  var m = /(\d{1,2}):(\d{2})(?::(\d{2}))?\s*$/.exec(s);
+  if(!m) return '';
+  var h = Number(m[1]), mi = Number(m[2]), se = Number(m[3] || 0);
+  if(!(h >= 0 && h < 24) || !(mi >= 0 && mi < 60) || !(se >= 0 && se < 60)) return '';
+  return pad2(h) + ':' + pad2(mi) + ':' + pad2(se);
+}
+function blankRide(){
+  return {id:'', day:'', startAt:'', endAt:'', start:'', end:'', fromAddr:'', toAddr:'',
+    startLat:null, startLng:null, endLat:null, endLng:null,
+    bizKm:'', fare:'', toll:'', outOfZone:false, platform:'', payKind:'card', label:'', source:'manual'};
+}
+function rideLatLng(v){ var n = Number(v); return isFinite(n) ? n : null; }
+/* 자동 기록은 미터기 쪽에서 id 없이 와도 같은 운행을 두 번 넣지 않도록
+   날짜·시각·요금으로 같은 id를 만든다. */
+function rideAutoId(r){
+  var seed = String((r && (r.day || '')) ) + '|' + String((r && (r.startAt || r.start)) || '') + '|' + String(num(r && r.fare)) + '|' + String(num(r && r.bizKm));
+  var h = 0;
+  for(var i=0;i<seed.length;i++){ h = ((h << 5) - h + seed.charCodeAt(i)) | 0; }
+  return 'a' + Math.abs(h).toString(36);
+}
+function normalizeRide(r, dayKey){
+  var o = blankRide();
+  if(!r || typeof r !== 'object') return o;
+  var src = (r.source === 'auto') ? 'auto' : 'manual';
+  var day = /^\d{4}-\d{2}-\d{2}$/.test(String(r.day || '')) ? String(r.day) : (dayKey || '');
+  o.source = src;
+  o.day = day;
+  o.startAt = String(r.startAt || '');
+  o.endAt = String(r.endAt || '');
+  o.start = rideClock(r.start || r.startAt);
+  o.end = rideClock(r.end || r.endAt);
+  o.fromAddr = String(r.fromAddr === undefined || r.fromAddr === null ? '' : r.fromAddr).slice(0, 120);
+  o.toAddr = String(r.toAddr === undefined || r.toAddr === null ? '' : r.toAddr).slice(0, 120);
+  o.startLat = rideLatLng(r.startLat);
+  o.startLng = rideLatLng(r.startLng);
+  o.endLat = rideLatLng(r.endLat);
+  o.endLng = rideLatLng(r.endLng);
+  o.bizKm = r.bizKm === undefined || r.bizKm === null || r.bizKm === '' ? '' : (Math.round(num(r.bizKm) * 10) / 10);
+  o.fare = rideNum(r.fare);
+  o.toll = rideNum(r.toll);
+  o.outOfZone = !!r.outOfZone;
+  o.platform = String(r.platform || '').slice(0, 20);
+  o.payKind = RIDE_PAY[r.payKind] ? r.payKind : 'card';
+  o.label = String(r.label || '').slice(0, 120);
+  o.id = String(r.id || '').slice(0, 48);
+  if(!o.id) o.id = (src === 'auto') ? rideAutoId({day:day, startAt:o.startAt, start:o.start, fare:o.fare, bizKm:o.bizKm}) : rideId();
+  if(!o.day) o.day = dayKey || '';
+  return o;
+}
+function normalizeShift(s){
+  if(!s || typeof s !== 'object') return null;
+  return {
+    day: String(s.day || ''), start: String(s.start || ''), end: String(s.end || ''),
+    rides: num(s.rides), fare: num(s.fare), card: num(s.card), cash: num(s.cash), kakao: num(s.kakao),
+    toll: num(s.toll), bizKm: round1(num(s.bizKm)), totalKm: round1(num(s.totalKm)),
+    workMinutes: num(s.workMinutes), at: num(s.at), autoIncome: !!s.autoIncome
+  };
+}
+function rideDayOf(r){
+  if(r && r.day) return r.day;
+  var d = parseDT(r && r.startAt);
+  return d ? dateKey(d) : '';
+}
+/* 하차 시각이 승차보다 이르면 자정을 넘긴 손님으로 본다. */
+function rideIsNextDay(r){
+  if(!r || !r.start || !r.end) return false;
+  var s = r.start.split(':'), e = r.end.split(':');
+  var sm = Number(s[0])*60 + Number(s[1]);
+  var em = Number(e[0])*60 + Number(e[1]);
+  return em < sm;
+}
+function rideTripMinutes(r){
+  if(!r || !r.start || !r.end) return 0;
+  var s = r.start.split(':'), e = r.end.split(':');
+  var sm = Number(s[0])*3600 + Number(s[1])*60 + Number(s[2]||0);
+  var em = Number(e[0])*3600 + Number(e[1])*60 + Number(e[2]||0);
+  if(rideIsNextDay(r)) em += 86400;
+  return Math.max(0, Math.round((em - sm) / 60));
+}
+function ridesOfDay(day){ return (day && Array.isArray(day.rides)) ? day.rides : []; }
+function rideIsPending(r){
+  return !!r && r.source === 'auto' && (r.fare === '' || r.fare === null || r.fare === undefined) && (r.payKind === 'cash' || r.payKind === 'card');
+}
+function ridesTotals(rides){
+  var t = {n:0, fare:0, card:0, cash:0, kakao:0, etc:0, toll:0, biz:0, pending:0};
+  (rides || []).forEach(function(r){
+    if(!r) return;
+    t.n++;
+    var f = num(r.fare);
+    t.fare += f;
+    t.biz += num(r.bizKm);
+    t.toll += num(r.toll);
+    if(r.payKind === 'cash') t.cash += f;
+    else if(r.payKind === 'kakao') t.kakao += f;
+    else if(r.payKind === 'etc') t.etc += f;
+    else t.card += f;
+    if(rideIsPending(r)) t.pending++;
+  });
+  t.biz = round1(t.biz);
+  return t;
+}
+function pendingCashRides(dayKey){
+  return ridesOfDay(state.days[dayKey]).filter(function(r){ return rideIsPending(r) && r.payKind === 'cash'; });
+}
+/* 자정을 넘겨도 손님은 근무를 시작한 날짜로 묶는다(다음 날 새벽 운행). */
+function shiftTargetDay(day){
+  var sk = (state.session && state.session.dayKey) || state.activeShiftDayKey || '';
+  if(!sk) return day || todayKey();
+  if(!day) return sk;
+  if(day === sk) return sk;
+  if(shiftKey(sk, 1) === day) return sk;
+  return day;
+}
+function pullOvernightRides(){
+  if(!state.session || !state.session.dayKey) return false;
+  var sk = state.session.dayKey;
+  var sd = state.days[sk];
+  if(!sd) return false;
+  var first = (sd.runs && sd.runs[0] && sd.runs[0].s) || '';
+  var st = parseDT(first);
+  if(!st || st.getHours() < 18) return false;
+  var nk = shiftKey(sk, 1);
+  var nd = state.days[nk];
+  if(!nd || !ridesOfDay(nd).length) return false;
+  var moved = [], keep = [];
+  ridesOfDay(nd).forEach(function(r){
+    var m = rideMinuteOf(r.start);
+    if(m >= 0 && m < 12*60) moved.push(r); else keep.push(r);
+  });
+  if(!moved.length) return false;
+  nd.rides = keep;
+  sd.rides = ridesOfDay(sd).concat(moved);
+  moved.forEach(function(r){ r.day = sk; });
+  sd.u = Date.now();
+  nd.u = Date.now();
+  return true;
 }
 
 function runsOf(day){ return (day && Array.isArray(day.runs)) ? day.runs : []; }
@@ -1297,6 +1661,46 @@ function mergeStates(local, remote){
       var merged = {};
       Object.keys(pick).forEach(function(f){ merged[f] = pick[f]; });
       merged.runs = Array.isArray(pick.runs) ? pick.runs.slice() : [];
+      /* 손님별 기록은 두 기기 것을 id 기준으로 합친다. 요금이 비어 있던 자동 기록은
+         요금이 채워진 쪽을 남기고, 지운 기록(tombstone)은 다시 살리지 않는다. */
+      var rideDelA = (a && a.rideDel) || {}, rideDelB = (b && b.rideDel) || {};
+      var delIds = {};
+      Object.keys(rideDelA).forEach(function(id){ delIds[id] = 1; });
+      Object.keys(rideDelB).forEach(function(id){ delIds[id] = 1; });
+      var rideMap = {}, rideOrder = [];
+      function collectRides(src){
+        ridesOfDay(src).forEach(function(rr){
+          if(!rr || !rr.id || delIds[rr.id]) return;
+          var cur = rideMap[rr.id];
+          if(!cur){ rideMap[rr.id] = rr; rideOrder.push(rr.id); return; }
+          var curEmpty = (cur.fare === '' || cur.fare === null || cur.fare === undefined);
+          var newFilled = !(rr.fare === '' || rr.fare === null || rr.fare === undefined);
+          if(curEmpty && newFilled) rideMap[rr.id] = rr;
+        });
+      }
+      collectRides(pick); collectRides(a); collectRides(b);
+      merged.rides = rideOrder.map(function(id){ return rideMap[id]; });
+      var rdOut = {};
+      Object.keys(rideDelA).forEach(function(id){ rdOut[id] = num(rideDelA[id]); });
+      Object.keys(rideDelB).forEach(function(id){ rdOut[id] = Math.max(num(rdOut[id]), num(rideDelB[id])); });
+      merged.rideDel = rdOut;
+      var shA = a && a.shift, shB = b && b.shift;
+      merged.shift = (num(shB && shB.at) > num(shA && shA.at)) ? shB : (shA || shB || null);
+      /* 고른 날짜의 수입·주행·GPS가 비어 있고 다른 쪽에 값이 있으면 그쪽을 살린다. */
+      var otherSide = (pick === a) ? b : a;
+      var incPick = merged.income || {};
+      var incOther = (otherSide && otherSide.income) || {};
+      if(!(num(incPick.card) || num(incPick.cash) || num(incPick.kakaoCash) || num(incPick.direct) || num(incPick.toll))
+        && (num(incOther.card) || num(incOther.cash) || num(incOther.kakaoCash) || num(incOther.direct) || num(incOther.toll))){
+        merged.income = incOther;
+      }
+      var dsPick = merged.distance || {};
+      var dsOther = (otherSide && otherSide.distance) || {};
+      if(!(num(dsPick.total) || num(dsPick.business)) && (num(dsOther.total) || num(dsOther.business))) merged.distance = dsOther;
+      if(!(merged.gps && merged.gps.points && merged.gps.points.length) && otherSide && otherSide.gps && otherSide.gps.points && otherSide.gps.points.length){
+        merged.gps = otherSide.gps;
+      }
+      if(!merged.memo && otherSide && otherSide.memo) merged.memo = otherSide.memo;
       var aFin = finishedStartsOf(a), bFin = finishedStartsOf(b);
       var haveStart = {};
       merged.runs.forEach(function(rr){ if(rr && rr.s) haveStart[String(rr.s)] = true; });
@@ -1313,6 +1717,19 @@ function mergeStates(local, remote){
     }
     if(del) out.deleted[k] = del;
   });
+  /* 근무일 고정·자동 기록 큐도 병합 결과에 남긴다. */
+  out.activeShiftDayKey = String(l.activeShiftDayKey || r.activeShiftDayKey || '');
+  var tripsOut = [], seenTrip = {};
+  [l.autoTrips, r.autoTrips].forEach(function(list){
+    (Array.isArray(list) ? list : []).forEach(function(t){
+      if(!t || typeof t !== 'object') return;
+      var id = String(t.id || rideAutoId(t));
+      if(seenTrip[id]) return;
+      seenTrip[id] = 1;
+      tripsOut.push(t);
+    });
+  });
+  out.autoTrips = tripsOut;
   /* 세션 표시도 유지한다. 두 기기 세션이 다르면 늦게 시작한 쪽을 따르고,
      병합 결과에 그 시작 시각으로 끝난 운행만 있으면 지운다. */
   var sess = null;
@@ -1828,6 +2245,8 @@ function defaultState(){
     settingsUpdated: 0,
     days: {},
     deleted: {},
+    activeShiftDayKey: '',
+    autoTrips: [],
     meta: {created: Date.now()},
     session: null
   };
@@ -1865,6 +2284,16 @@ function normalizeState(raw){
     if(/^\d{4}-\d{2}-\d{2}$/.test(k)) s.deleted[k] = num(dels[k]);
   });
   s.meta = {created: num(raw.meta && raw.meta.created) || Date.now()};
+  /* 근무일 고정과 t600-auto에서 들어오는 자동 기록은 저장·동기화에서 사라지면 안 된다. */
+  s.activeShiftDayKey = /^\d{4}-\d{2}-\d{2}$/.test(String(raw.activeShiftDayKey || '')) ? String(raw.activeShiftDayKey) : '';
+  if(Array.isArray(raw.autoTrips)){
+    s.autoTrips = raw.autoTrips.filter(function(t){ return t && typeof t === 'object'; }).map(function(t){
+      var out = {};
+      Object.keys(t).forEach(function(k){ out[k] = t[k]; });
+      if(!out.id) out.id = rideAutoId(out);
+      return out;
+    });
+  }
   if(raw.session && raw.session.start && parseDT(raw.session.start)){
     s.session = {start:String(raw.session.start), dayKey:String(raw.session.dayKey||'')};
   }
@@ -2079,6 +2508,7 @@ views.home = function(){
   var inc = incomeOf(day);
   var todayMin = dayWorkMinutes(day, ts);
   var sess = state.session;
+  var shiftKeyDay = shiftDayKey();
   var startAt = sess ? parseDT(sess.start) : null;
   var elapsed = startAt ? Math.max(0, ts - startAt.getTime()) : 0;
   var stale = !!(sess && elapsed > 20*3600*1000);
@@ -2128,7 +2558,14 @@ views.home = function(){
   +     (sess ? '<span class="live-dot" aria-hidden="true"></span>' : '') + '</div>'
   + '</div>'
 
-  /* 1) 맨 위: 월간 ↔ 연간을 좌우로 넘기는 요약 카드 */
+  /* 1) 맨 위: 현금 요금 알림 · 근무 카드 · 오늘 집계 / 손님별 기록 */
+  + '<div class="pv-grid">'
+  +   '<div class="pv-col-main">' + cashAlertHtml(shiftKeyDay) + shiftCardHtml() + aggCardHtml(shiftKeyDay) + '</div>'
+  +   '<div class="pv-col-side">' + ridesSectionHtml(shiftKeyDay, {tip: true}) + '</div>'
+  + '</div>'
+
+  /* 2) 월간 ↔ 연간 요약 · 오늘의 운행 코스 · 월간 상세 */
+  + '<div class="post-grid">'
   + '<section class="sum-wrap" aria-label="요약">'
   +   '<div class="sum-view" id="sumView">'
   +     '<div class="sum-track' + (ui.sumPage ? ' year' : '') + '" id="sumTrack">'
@@ -2152,25 +2589,7 @@ views.home = function(){
   +   '</div>'
   + '</section>'
 
-  /* 2) 가운데: START / STOP */
-  + '<section class="drive' + (sess ? ' running' : '') + '" id="drive" aria-label="운행 기록">'
-  +   '<p class="elapsed-label"><span class="dot"></span><span id="stateLabel">' + (sess ? '운행 중' : '대기 중') + '</span></p>'
-  +   '<p class="elapsed num" id="elapsedClock" aria-live="polite">' + clockTxt + '</p>'
-  +   (subTxt ? '<p class="run-sub" id="runSub">' + esc(subTxt) + '</p>' : '')
-  +   '<div class="btn-wrap">'
-  +     '<span class="ring" aria-hidden="true"></span>'
-  +     (sess
-        ? '<button class="toggle" id="toggle" data-act="stop" aria-pressed="true">' + icon('stop') + '<span class="t">STOP</span><span class="s">운행 종료</span></button>'
-        : '<button class="toggle" id="toggle" data-act="start" aria-pressed="false">' + icon('play') + '<span class="t">START</span><span class="s">운행 시작</span></button>')
-  +   '</div>'
-  +   '<div class="times">'
-  +     '<div class="t"><p class="k">시작 시각</p><p class="v num' + (startTxt === '--:--' ? ' empty' : '') + '" id="startAt">' + startTxt + '</p></div>'
-  +     '<span class="div" aria-hidden="true"></span>'
-  +     '<div class="t"><p class="k">종료 시각</p><p class="v num' + (endTxt === '--:--' ? ' empty' : '') + '" id="endAt">' + endTxt + '</p></div>'
-  +   '</div>'
-  + '</section>'
-
-  /* 3) 아래: 오늘의 운행 코스 */
+  /* 2) 아래: 오늘의 운행 코스 */
   + courseCardHtml()
 
   /* 4) 월간·연간 상세: 수입·지출 / 주행 / 충전 (위 슬라이드와 같이 움직인다) */
@@ -2199,7 +2618,8 @@ views.home = function(){
   +       '<span class="hb-go" aria-hidden="true">›</span>'
   +     '</button>'
   +   '</div>'
-  + '</section>';
+  + '</section>'
+  + '</div>';
 };
 
 /* ---------- 홈: 수입·지출 / 주행 / 충전 ---------- */
@@ -2745,7 +3165,10 @@ views.input = function(){
   +   '</div>'
   +   (d.income.mode==='direct' ? '<div class="field" style="margin-top:8px"><label>영업금액 직접 입력 (원)</label>' + calcFieldHtml(key, 'income.direct', '영업금액', d.income.direct, 'int') + '</div>' : '')
   +   '<div class="total-line" style="margin-top:10px"><span>영업금액 <span class="tiny muted">' + (d.income.mode==='direct'?'직접 입력':'카드+현금+카콜 자동') + '</span></span><b id="salesTotal">' + fmtWon(inc.sales) + '</b></div>'
+  +   '<button type="button" class="btn btn-sm btn-soft" data-act="addRide" data-day="' + key + '" style="margin-top:9px;width:100%">+ 손님 추가 · 요금·거리 자동 합산</button>'
   + '</section>'
+
+  + ridesSectionHtml(key, {tip: true, manualFill: true})
 
   + '<section class="card">'
   +   '<div class="card-h"><div class="card-t">주행거리</div><div class="card-sub">승차율 ' + (rate===null?'－':rate+'%') + '</div></div>'
@@ -3827,6 +4250,8 @@ function setSyncMsg(msg){
 function syncStatusText(){
   if(!syncMeta.email) return '로그인 전 · 모든 기록은 이 기기에만 저장됩니다.';
   var base = syncMeta.email + ' · 마지막 동기화 ' + (syncMeta.lastSyncAt ? fmtShortTime(syncMeta.lastSyncAt) : '아직');
+  if(fsAuth.okAt) base += ' · t600-auto 연결됨';
+  else if(fsAuth.err) base += ' · t600-auto 연동 오류';
   if(!accessToken || Date.now() > tokenExp) base += ' · 앱을 새로 열었으면 [지금 동기화]를 한 번 눌러 주세요';
   return base;
 }
@@ -3917,7 +4342,8 @@ function syncPayload(st){
   Object.keys(st.settings || {}).forEach(function(k){
     if(k !== 'gmapsKey' && k !== 'oauthClientId' && k !== 'opinetKey') settings[k] = st.settings[k];
   });
-  return {version:1, appVersion:'1.0', settings:settings, settingsUpdated: st.settingsUpdated, days: st.days, deleted: st.deleted, meta: st.meta, session: st.session || null};
+  return {version:1, appVersion:'1.0', settings:settings, settingsUpdated: st.settingsUpdated, days: st.days, deleted: st.deleted, meta: st.meta, session: st.session || null,
+    activeShiftDayKey: st.activeShiftDayKey || '', autoTrips: Array.isArray(st.autoTrips) ? st.autoTrips : []};
 }
 async function syncNow(opts){
   opts = opts || {};
@@ -3933,14 +4359,22 @@ async function syncNow(opts){
   setSyncMsg('구글 드라이브와 동기화 중…');
   try{
     await ensureToken(!!opts.interactive);
+    /* t600-auto가 쓰는 Firestore 문서를 먼저 읽어 손님 기록을 합친다. */
+    var fsRemote = null, fsErr = '';
+    try{ fsRemote = await fsReadRemote(); }
+    catch(e){ fsErr = errText(e); fsAuth.err = fsErr; }
     var file = await findSyncFile();
     var remote = null;
     if(file && file.id){
       try{ remote = await downloadSyncFile(file.id); }catch(e){ remote = null; }
     }
     var base = remote ? mergeStates(state, remote) : normalizeState(state);
+    if(fsRemote) base = mergeStates(base, fsRemote);
     var payload = syncPayload(base);
     var saved = await uploadSync(payload, file && file.id);
+    /* 같은 문서에 taxi-log 기록도 돌려 쓴다(양방향). */
+    try{ await fsWriteRemote(payload); fsAuth.okAt = Date.now(); fsAuth.err = ''; }
+    catch(e){ fsAuth.err = errText(e); if(!fsErr) fsErr = fsAuth.err; }
     var session = state.session;
     var localKey = state.settings.gmapsKey, localCid = state.settings.oauthClientId, localOpinet = state.settings.opinetKey, localGemini = state.settings.geminiKey;
     var next = normalizeState(payload);
@@ -3954,6 +4388,9 @@ async function syncNow(opts){
     state = next;
     /* 병합 결과에 세션 표시가 없어도 미종료 운행이 있으면 운행 중으로 되살린다. */
     try{ recoverSession(); }catch(e){}
+    /* t600-auto에서 새로 들어온 자동 기록을 그 날 손님 기록으로 옴긴다. */
+    try{ if(absorbAutoTrips()) saveLocal(); }catch(e){}
+    try{ if(pullOvernightRides()) saveLocal(); }catch(e){}
     syncMeta.fileId = (saved && saved.id) || (file && file.id) || '';
     syncMeta.lastSyncAt = Date.now();
     saveSyncMeta();
@@ -3965,7 +4402,8 @@ async function syncNow(opts){
       if(!typing) render();
     }
     setSyncMsg('');
-    if(!opts.silent) toast('구글 드라이브와 동기화했습니다');
+    if(fsErr && !opts.silent) toast('t600-auto(Firebase) 연동 실패 · ' + fsErr);
+    else if(!opts.silent) toast('구글 드라이브·t600-auto와 동기화했습니다');
   }catch(err){
     setSyncMsg('동기화하지 못했습니다 · ' + errText(err));
     if(!opts.silent) toast('동기화하지 못했습니다 · ' + errText(err));
@@ -4636,8 +5074,48 @@ function handleAct(act, el){
   var key, d, idx;
   switch(act){
     case 'nav': go(el.getAttribute('data-screen')); break;
-    case 'start': doStart(); break;
-    case 'stop': doStop(); break;
+    case 'start': shiftStart(); break;
+    case 'stop': shiftEnd(); break;
+    case 'shiftStart': shiftStart(); break;
+    case 'shiftEnd': shiftEnd(); break;
+    case 'cashChip': {
+      var chipEl = document.getElementById('cashFare');
+      if(chipEl) chipEl.value = fmtNum(Number(el.getAttribute('data-fill') || 0));
+      break;
+    }
+    case 'cashSave': {
+      var cid = el.getAttribute('data-id');
+      var cday = el.getAttribute('data-day') || shiftDayKey();
+      var inputId = el.getAttribute('data-input') || '';
+      var cInput = inputId ? document.getElementById(inputId) : document.querySelector('input[data-cash="' + cid + '"]');
+      saveCashFare(cday, cid, cInput ? cInput.value : '');
+      break;
+    }
+    case 'cashLater':
+      rideUI.skip[el.getAttribute('data-id')] = 1;
+      render();
+      toast('나중에 입력 · 손님별 기록에서 언제든 넣을 수 있어요');
+      break;
+    case 'addRide':
+      openRideSheet(el.getAttribute('data-day') || ui.date || shiftDayKey(), '');
+      break;
+    case 'editRide':
+      openRideSheet(el.getAttribute('data-day') || ui.date, el.getAttribute('data-id'));
+      break;
+    case 'delRide': {
+      var dId = el.getAttribute('data-id');
+      var dDay = el.getAttribute('data-day') || ui.date;
+      if(confirm('이 손님 기록을 지울까요?')) deleteRide(dDay, dId);
+      break;
+    }
+    case 'closeRide': closeRideSheet(); break;
+    case 'saveRide': saveRideSheet(); break;
+    case 'delRideSheet': {
+      var sheetId = rideUI.id, sheetDay = rideUI.day;
+      if(sheetId && confirm('이 손님 기록을 지울까요?')){ closeRideSheet(); deleteRide(sheetDay, sheetId); }
+      break;
+    }
+    case 'applyRides': applyRidesToIncome(el.getAttribute('data-day') || ui.date); break;
     case 'goInputToday': ui.screen = 'input'; ui.date = state.session ? state.session.dayKey : todayKey(); render(); break;
     case 'prevDay': shiftDate(-1); break;
     case 'nextDay': shiftDate(1); break;
@@ -4836,6 +5314,9 @@ document.addEventListener('change', function(ev){
 document.getElementById('modal').addEventListener('click', function(ev){
   if(ev.target && ev.target.id === 'modal') closePhoto();
 });
+document.getElementById('rideSheet').addEventListener('click', function(ev){
+  if(ev.target && ev.target.id === 'rideSheet') closeRideSheet();
+});
 function closePhotoIfDocumentClick(ev, el){
   var modal = document.getElementById('modal');
   if(modal && modal.classList.contains('show') && !el.closest('#modal')) closePhoto();
@@ -4961,12 +5442,551 @@ function helperFrameLoaded(){
 }
 
 /* ---------- 시계 ---------- */
+/* ================= 근무일 묶기 · 손님별 기록 ================= */
+var rideUI = {open:false, day:'', id:'', skip:{}};
+function mdKey(key){ return String(key || '').slice(5); }
+function wonU(v){ return fmtNum(v) + '<span class="u">원</span>'; }
+function rideMinuteOf(clock){
+  var s = String(clock || '').split(':');
+  if(s.length < 2) return -1;
+  var h = Number(s[0]), m = Number(s[1]);
+  if(!isFinite(h) || !isFinite(m)) return -1;
+  return h*60 + m;
+}
+function rideTimeText(r){
+  if(!r) return '';
+  return (r.start || '--:--:--') + ' → ' + (r.end || '--:--');
+}
+function sortedRides(day){
+  var list = ridesOfDay(day).slice();
+  var hasLate = list.some(function(r){ return rideMinuteOf(r.start) >= 12*60; });
+  function val(r){
+    var m = rideMinuteOf(r.start);
+    if(m < 0) return 1e9;
+    return (hasLate && m < 12*60) ? m + 1440 : m;
+  }
+  return list.sort(function(a, b){ return val(a) - val(b); });
+}
+/* 지금 근무가 붙어 있는 날짜. 자정을 넘겨도 시작한 날 그대로 유지된다. */
+function shiftDayKey(){
+  if(state.session && state.session.dayKey) return state.session.dayKey;
+  if(state.activeShiftDayKey) return state.activeShiftDayKey;
+  return todayKey();
+}
+function tryDeepLink(url){
+  try{
+    if(!url) return false;
+    var fr = document.createElement('iframe');
+    fr.setAttribute('src', url);
+    fr.style.display = 'none';
+    fr.setAttribute('aria-hidden', 'true');
+    (document.body || document.documentElement).appendChild(fr);
+    setTimeout(function(){ try{ if(fr.parentNode) fr.parentNode.removeChild(fr); }catch(e){} }, 1500);
+    return true;
+  }catch(e){ return false; }
+}
+function shiftStart(){
+  if(state.session){ toast('이미 근무 중입니다.'); return false; }
+  var now = new Date();
+  var key = dateKey(now);
+  state.activeShiftDayKey = key;
+  if(!startRunAt(now)) return false;
+  saveNow();
+  /* t600-auto가 깔려 있으면 같이 켠다. 웹·미설치에서는 조용히 무시된다. */
+  tryDeepLink('t600auto://start?day=' + key);
+  render();
+  toast('근무 시작 · ' + hm(dtInput(now)) + ' · ' + mdKey(key) + ' 근무일 고정');
+  return true;
+}
+/* 손님 기록을 해당 날짜의 수입·주행 칸에 자동으로 넣는다. */
+function applyShiftAggregate(dayKey, startStr, endStr, quiet){
+  var d = ensureDay(dayKey);
+  var t = ridesTotals(ridesOfDay(d));
+  var wasAuto = !!(d.shift && d.shift.autoIncome);
+  d.income = d.income || {card:'', cash:'', kakaoCash:'', toll:'', direct:'', mode:'auto'};
+  d.distance = d.distance || {total:'', business:''};
+  if(t.n || wasAuto){
+    d.income.card = t.card ? t.card : '';
+    d.income.cash = t.cash ? t.cash : '';
+    d.income.kakaoCash = t.kakao ? t.kakao : '';
+    d.income.toll = t.toll ? t.toll : '';
+    if(d.income.mode === 'direct' && !num(d.income.direct)) d.income.mode = 'auto';
+    if(t.biz > 0) d.distance.business = t.biz;
+    var gk = gpsDistanceKm((d.gps && d.gps.points) || []);
+    if(gk > 0) d.distance.total = round1(gk);
+  }
+  d.shift = normalizeShift({
+    day: dayKey, start: startStr || '', end: endStr || '',
+    rides: t.n, fare: t.fare, card: t.card, cash: t.cash, kakao: t.kakao, toll: t.toll,
+    bizKm: t.biz, totalKm: num(d.distance.total), workMinutes: dayWorkMinutes(d, Date.now()),
+    at: Date.now(), autoIncome: (t.n > 0) || wasAuto
+  });
+  d.u = Date.now();
+  if(!quiet) saveNow();
+  return t;
+}
+function ridesChanged(dayKey){
+  var d = state.days[dayKey];
+  if(d && d.shift && d.shift.autoIncome) applyShiftAggregate(dayKey, d.shift.start, d.shift.end, true);
+  saveNow();
+}
+function shiftEnd(){
+  if(!state.session){ toast('근무 중이 아닙니다.'); return false; }
+  var key = state.session.dayKey || state.activeShiftDayKey || todayKey();
+  state.activeShiftDayKey = key;
+  var startStr = state.session.start;
+  var endStr = dtInput(new Date());
+  stopRunAt(new Date());
+  /* 20시간 확인 창에서 취소했으면 세션이 그대로 남는다. */
+  if(state.session) return false;
+  var t = applyShiftAggregate(key, startStr, endStr, true);
+  saveNow();
+  ui.screen = 'home';
+  ui.date = key;
+  render();
+  try{ window.scrollTo(0, 0); }catch(e){}
+  toast(t.n
+    ? ('근무 종료 · ' + mdKey(key) + '에 ' + t.n + '명 · ' + fmtWon(t.fare) + ' · ' + fmtDec1(t.biz) + 'km 자동 입력')
+    : ('근무 종료 · ' + mdKey(key) + ' 마감 (손님 기록 없음)'));
+  return true;
+}
+
+/* ---- 손님 기록 추가·수정·삭제 ---- */
+function saveCashFare(dayKey, id, value){
+  var d = state.days[dayKey] || ensureDay(dayKey);
+  var r = ridesOfDay(d).filter(function(x){ return x.id === id; })[0];
+  if(!r){ toast('기록을 찾지 못했습니다'); return false; }
+  var v = rideNum(value);
+  if(v === '' || num(v) <= 0){ toast('요금을 먼저 넣어 주세요'); return false; }
+  r.fare = v;
+  r.payKind = 'cash';
+  d.u = Date.now();
+  saveNow();
+  ridesChanged(dayKey);
+  delete rideUI.skip[id];
+  render();
+  toast('현금 ' + fmtWon(v) + ' 저장 · 손님별 기록에 합산');
+  return true;
+}
+function deleteRide(dayKey, id){
+  var d = state.days[dayKey];
+  if(!d || !id) return false;
+  d.rides = ridesOfDay(d).filter(function(r){ return r.id !== id; });
+  d.rideDel[id] = Date.now();
+  d.u = Date.now();
+  saveNow();
+  ridesChanged(dayKey);
+  render();
+  toast('손님 기록을 지웠습니다');
+  return true;
+}
+function applyRidesToIncome(dayKey){
+  var d = state.days[dayKey];
+  var t = ridesTotals(ridesOfDay(d));
+  if(!t.n){ toast('손님 기록이 없습니다'); return false; }
+  applyShiftAggregate(dayKey, (d.shift && d.shift.start) || '', (d.shift && d.shift.end) || '');
+  render();
+  toast('손님 기록 ' + t.n + '건 · ' + fmtWon(t.fare) + ' · ' + fmtDec1(t.biz) + 'km를 수입·주행 칸에 넣었습니다');
+  return true;
+}
+function rideVal(id){ var el = document.getElementById(id); return el ? String(el.value || '') : ''; }
+function rideChecked(id){ var el = document.getElementById(id); return !!(el && el.checked); }
+function openRideSheet(dayKey, id){
+  rideUI.open = true; rideUI.day = dayKey || shiftDayKey(); rideUI.id = id || '';
+  var d = state.days[rideUI.day];
+  var r = id ? ridesOfDay(d).filter(function(x){ return x.id === id; })[0] : null;
+  var now = new Date();
+  var src = r || {start: pad2(now.getHours()) + ':' + pad2(now.getMinutes()) + ':00', end:'', fromAddr:'', toAddr:'',
+    bizKm:'', fare:'', toll:'', outOfZone:false, platform:'', payKind:'cash', label:'', source:'manual'};
+  function opt(list, cur, labelFn){
+    return list.map(function(v){ var lb = labelFn ? labelFn(v) : v; return '<option value="' + esc(v) + '"' + (cur === v ? ' selected' : '') + '>' + esc(lb) + '</option>'; }).join('');
+  }
+  var html = ''
+  + '<div class="rs-card">'
+  +   '<div class="rs-h"><b>' + (r ? '손님 기록 수정' : '손님 추가') + '</b>'
+  +     '<span class="rs-date">' + dateLabelKR(rideUI.day) + ' (' + weekdayKR(rideUI.day) + ')</span>'
+  +     '<button type="button" class="rs-close" data-act="closeRide" aria-label="닫기">✕</button></div>'
+  +   '<div class="rs-grid">'
+  +     '<div class="rs-field"><label>승차 시각</label><input id="rideStart" type="time" step="1" value="' + esc(src.start || '') + '"></div>'
+  +     '<div class="rs-field"><label>하차 시각</label><input id="rideEnd" type="time" step="1" value="' + esc(src.end || '') + '"></div>'
+  +     '<div class="rs-field full"><label>승차 위치</label><input id="rideFrom" type="text" placeholder="예: 잠실역 5번 출구" value="' + esc(src.fromAddr || '') + '"></div>'
+  +     '<div class="rs-field full"><label>하차 위치</label><input id="rideTo" type="text" placeholder="예: 강남역 11번 출구" value="' + esc(src.toAddr || '') + '"></div>'
+  +     '<div class="rs-field"><label>거리 (km)</label><input id="rideKm" type="text" inputmode="decimal" placeholder="0" value="' + esc(src.bizKm === '' ? '' : fmtDec1(num(src.bizKm))) + '"></div>'
+  +     '<div class="rs-field"><label>요금 (원)</label><input id="rideFare" type="text" inputmode="numeric" placeholder="0" value="' + esc(src.fare === '' ? '' : fmtNum(num(src.fare))) + '"></div>'
+  +     '<div class="rs-field"><label>결제수단</label><select id="ridePay">' + opt(RIDE_PAY_KEYS, src.payKind || 'cash', function(k){ return RIDE_PAY[k]; }) + '</select></div>'
+  +     '<div class="rs-field"><label>통행료 (원)</label><input id="rideToll" type="text" inputmode="numeric" placeholder="0" value="' + esc(src.toll === '' ? '' : fmtNum(num(src.toll))) + '"></div>'
+  +     '<div class="rs-field"><label>플랫폼</label><select id="ridePlatform"><option value="">선택 안 함</option>' + opt(RIDE_PLATFORMS, src.platform || '') + '</select></div>'
+  +     '<div class="rs-field"><label>시계외</label><label class="rs-check"><input id="rideOut" type="checkbox"' + (src.outOfZone ? ' checked' : '') + '> 시계외 운행</label></div>'
+  +     '<div class="rs-field full"><label>메모</label><input id="rideLabel" type="text" placeholder="예: 콜 손님, 짐 많음" value="' + esc(src.label || '') + '"></div>'
+  +   '</div>'
+  +   '<div class="rs-foot">'
+  +     (r ? '<button type="button" class="btn btn-del" data-act="delRideSheet">삭제</button>' : '')
+  +     '<button type="button" class="btn" data-act="closeRide">취소</button>'
+  +     '<button type="button" class="btn btn-primary" data-act="saveRide">' + (r ? '저장' : '추가') + '</button>'
+  +   '</div>'
+  +   '<p class="rs-hint">하차 시각이 승차보다 이르면 자정을 넘긴 손님으로 보고 이 근무일(' + mdKey(rideUI.day) + ')에 합산합니다.</p>'
+  + '</div>';
+  var el = document.getElementById('rideSheet');
+  if(!el) return false;
+  el.innerHTML = html;
+  el.classList.add('show');
+  return true;
+}
+function closeRideSheet(){
+  rideUI.open = false; rideUI.id = '';
+  var el = document.getElementById('rideSheet');
+  if(el){ el.classList.remove('show'); el.innerHTML = ''; }
+}
+function saveRideSheet(){
+  var day = rideUI.day || shiftDayKey();
+  var d = ensureDay(day);
+  var r = rideUI.id ? ridesOfDay(d).filter(function(x){ return x.id === rideUI.id; })[0] : null;
+  var isNew = !r;
+  if(!r){ r = normalizeRide({source:'manual'}, day); r.id = rideId(); r.source = 'manual'; }
+  var start = rideClock(rideVal('rideStart'));
+  var end = rideClock(rideVal('rideEnd'));
+  var fromAddr = rideVal('rideFrom').trim();
+  var toAddr = rideVal('rideTo').trim();
+  var fare = rideNum(rideVal('rideFare'));
+  if(!start && !end && !fromAddr && !toAddr && fare === ''){
+    toast('승차 시각이나 위치, 요금 중 하나는 넣어 주세요');
+    return false;
+  }
+  r.day = day;
+  r.start = start;
+  r.end = end;
+  r.startAt = start ? (day + 'T' + start.slice(0, 5)) : '';
+  var nextDay = (start && end && rideIsNextDay({start:start, end:end}));
+  r.endAt = end ? ((nextDay ? shiftKey(day, 1) : day) + 'T' + end.slice(0, 5)) : '';
+  r.fromAddr = fromAddr.slice(0, 120);
+  r.toAddr = toAddr.slice(0, 120);
+  var kmRaw = rideVal('rideKm').replace(/[^0-9.]/g, '');
+  r.bizKm = kmRaw === '' ? '' : (Math.round(Number(kmRaw) * 10) / 10 || 0);
+  r.fare = fare;
+  r.toll = rideNum(rideVal('rideToll'));
+  r.payKind = RIDE_PAY[rideVal('ridePay')] ? rideVal('ridePay') : 'card';
+  r.platform = rideVal('ridePlatform');
+  r.outOfZone = rideChecked('rideOut');
+  r.label = rideVal('rideLabel').trim().slice(0, 120);
+  if(isNew) ridesOfDay(d).push(r);
+  d.rides = ridesOfDay(d);
+  d.u = Date.now();
+  saveNow();
+  closeRideSheet();
+  ridesChanged(day);
+  render();
+  toast(isNew ? '손님 기록을 추가했습니다' : '손님 기록을 고쳤습니다');
+  return true;
+}
+
+/* ---- 홈·자료입력 화면 조각 ---- */
+function rideSvgEdit(){
+  return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4l10.5-10.5a2.5 2.5 0 0 0-3.5-3.5L4.5 16.5V20Z"/><path d="M13.5 7.5l3 3"/></svg>';
+}
+function rideSvgDel(){
+  return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13"/></svg>';
+}
+function rideCardHtml(r){
+  var pend = rideIsPending(r);
+  var next = rideIsNextDay(r);
+  var pay = RIDE_PAY[r.payKind] || '카드';
+  var plat = r.platform || (r.source === 'auto' ? '미터기' : '직접');
+  var day = rideDayOf(r);
+  return '<article class="ride' + (pend ? ' pending' : '') + '" data-id="' + esc(r.id) + '">'
+  +   '<div class="r-top">'
+  +     '<span class="r-badge ' + (r.source === 'auto' ? 'auto' : 'manual') + '">' + (r.source === 'auto' ? '⟳ t600-auto' : '+ 수동') + '</span>'
+  +     '<span class="r-time"><b>' + esc(r.start || '--:--:--') + '</b><span class="arw">→</span><b>' + esc(r.end || '--:--') + '</b>'
+  +       (next ? '<span class="tag next">익일</span>' : '') + '</span>'
+  +     (pend
+      ? '<span class="r-pend"><input type="text" inputmode="numeric" data-cash="' + esc(r.id) + '" placeholder="요금" aria-label="현금 요금">'
+        + '<button type="button" class="btn btn-primary" data-act="cashSave" data-id="' + esc(r.id) + '" data-day="' + esc(day) + '">저장</button></span>'
+      : '<span class="r-fare">' + fmtNum(num(r.fare)) + '<span class="u">원</span></span>')
+  +   '</div>'
+  +   '<div class="r-route">'
+  +     '<span class="loc"><i class="pd from"></i><span>' + esc(r.fromAddr || '승차지 미기록') + '</span></span>'
+  +     '<span class="arw">→</span>'
+  +     '<span class="loc"><i class="pd to"></i><span>' + esc(r.toAddr || '하차지 미기록') + '</span></span>'
+  +   '</div>'
+  +   '<div class="r-meta">'
+  +     '<span class="km">' + (r.bizKm === '' ? '거리 미입력' : fmtDec1(num(r.bizKm)) + ' km') + '</span><i class="sep"></i>'
+  +     '<span class="pay">' + esc(plat) + ' · ' + pay + '</span>'
+  +     (r.outOfZone ? '<span class="tag out">시계외</span>' : '')
+  +     (num(r.toll) > 0 ? '<span class="tag toll">통행료 ' + fmtNum(num(r.toll)) + '원</span>' : '')
+  +     (pend ? '<span class="tag cashin">현금 · 요금 입력</span>' : '')
+  +     (r.label ? '<span class="tag">' + esc(r.label) + '</span>' : '')
+  +     '<span class="r-act">'
+  +       '<button type="button" class="edit" data-act="editRide" data-id="' + esc(r.id) + '" data-day="' + esc(day) + '" aria-label="수정">' + rideSvgEdit() + '</button>'
+  +       '<button type="button" class="del" data-act="delRide" data-id="' + esc(r.id) + '" data-day="' + esc(day) + '" aria-label="삭제">' + rideSvgDel() + '</button>'
+  +     '</span>'
+  +   '</div>'
+  + '</article>';
+}
+function ridesSectionHtml(key, opts){
+  opts = opts || {};
+  var d = state.days[key];
+  var list = sortedRides(d);
+  var t = ridesTotals(list);
+  var h = '<div class="rides-h"><h2>손님별 기록</h2><span class="meta" id="ridesMeta">' + t.n + '건 · ' + fmtWon(t.fare) + '</span></div>';
+  h += '<button type="button" class="btn-add" data-act="addRide" data-day="' + esc(key) + '">'
+    +  '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg> 손님 추가</button>';
+  if(opts.manualFill && t.n){
+    h += '<button type="button" class="btn btn-sm btn-soft" data-act="applyRides" data-day="' + esc(key) + '" style="width:100%;margin-bottom:10px">손님 기록으로 수입·거리 칸 채우기</button>';
+  }
+  if(!list.length){
+    h += '<div class="rides-empty">아직 손님 기록이 없습니다<div class="tiny muted">손님을 태울 때마다 <b>+ 손님 추가</b>로 요금·거리를 넣으면 종료할 때 수입과 주행거리가 자동으로 합산됩니다.</div></div>';
+  } else {
+    h += list.map(rideCardHtml).join('');
+  }
+  if(opts.tip !== false){
+    h += '<div class="hint-box rides-tip"><b class="k">⟳ t600-auto</b> = 미터기에서 자동으로 찍힌 기록 · <b class="k">+ 수동</b> = 손으로 추가<br>'
+      +  '<b class="k">시계외</b>·<b class="k">통행료</b>는 미터기 <b class="k">시외</b> 카운터가 올라간 운행에 붙습니다.<br>'
+      +  '현금은 하차 직후 위 알림에서 요금만 넣으면 됩니다.</div>';
+  }
+  return h;
+}
+function cashAlertHtml(key){
+  var today = todayKey();
+  var list = pendingCashRides(key).filter(function(r){ return !rideUI.skip[r.id]; });
+  if(today !== key){
+    pendingCashRides(today).forEach(function(r){
+      if(rideUI.skip[r.id]) return;
+      if(list.some(function(x){ return x.id === r.id; })) return;
+      list.push(r);
+    });
+  }
+  if(!list.length) return '';
+  var r = list[0];
+  var more = list.length > 1 ? ' 외 ' + (list.length - 1) + '건' : '';
+  return '<section class="cash-alert" id="cashAlert" aria-label="현금 요금 입력 알림">'
+  +   '<div class="ca-head"><span class="ca-app">t600-auto</span><span>상단 알림</span>'
+  +     '<span class="ca-now">' + (r.bizKm === '' ? '요금 미입력' : fmtDec1(num(r.bizKm)) + ' km') + more + '</span></div>'
+  +   '<p class="ca-title">현금 요금 입력</p>'
+  +   '<p class="ca-sub">' + esc(rideTimeText(r)) + ' · ' + esc(r.fromAddr || '승차지 미기록') + ' → ' + esc(r.toAddr || '하차지 미기록') + '</p>'
+  +   '<div class="ca-input"><div class="ca-field"><input type="text" inputmode="numeric" id="cashFare" class="num" placeholder="0" aria-label="현금 요금"><span class="won">원</span></div>'
+  +     '<button type="button" class="btn btn-primary" data-act="cashSave" data-id="' + esc(r.id) + '" data-day="' + esc(key) + '" data-input="cashFare">저장</button>'
+  +     '<button type="button" class="btn" data-act="cashLater" data-id="' + esc(r.id) + '">나중에</button></div>'
+  +   '<div class="ca-chips"><span class="lbl">자주 쓰는 요금</span>'
+  +     '<button type="button" data-act="cashChip" data-fill="8000">8,000</button>'
+  +     '<button type="button" data-act="cashChip" data-fill="11000">11,000</button>'
+  +     '<button type="button" data-act="cashChip" data-fill="13400">13,400</button></div>'
+  +   '<p class="ca-note">미터기에서 온 현금 운행입니다. 요금만 넣으면 손님별 기록에 바로 합산됩니다.</p>'
+  + '</section>';
+}
+function shiftCardHtml(){
+  var sess = state.session;
+  var key = shiftDayKey();
+  var d = state.days[key];
+  var sh = (d && d.shift) || null;
+  var today = todayKey();
+  if(sess){
+    var st = parseDT(sess.start);
+    var el = st ? Math.max(0, Date.now() - st.getTime()) : 0;
+    return '<section class="card shift" id="shiftCard" aria-label="근무 기록">'
+    + '<div class="shift-top"><div>'
+    +   '<p class="shift-state"><span class="dot"></span>근무 중</p>'
+    +   '<p class="shift-elapsed num" id="shiftElapsed">' + fmtClock(el) + '</p>'
+    + '</div>'
+    + '<div class="shift-lock"><b>' + esc(mdKey(key)) + ' 근무일 고정</b><span>자정 넘김 합산 유지</span></div></div>'
+    + '<div class="times"><div class="t"><p class="k">시작 시각</p><p class="v num">' + hm(sess.start) + '</p></div>'
+    +   '<span class="div" aria-hidden="true"></span><div class="t"><p class="k">종료 시각</p><p class="v num empty">--:--</p></div></div>'
+    + '<button type="button" class="btn btn-red btn-block" data-act="shiftEnd">■ 근무 종료 · 자동 집계</button>'
+    + '<p class="shift-hint">근무 시작을 누르면 <b>t600-auto</b>가 함께 켜집니다 · <code>t600auto://start</code></p>'
+    + '</section>';
+  }
+  if(sh){
+    var shDay = sh.day || key;
+    return '<section class="card shift" id="shiftCard" aria-label="근무 기록">'
+    + '<div class="shift-top"><div>'
+    +   '<p class="shift-state done"><span class="dot"></span>근무 종료 <span class="tiny" style="color:var(--dim);font-weight:700">· ' + esc(mdKey(shDay)) + ' 마감</span></p>'
+    +   '<p class="shift-elapsed done num">' + (sh.start ? hm(sh.start) : '--:--') + ' → ' + (sh.end ? hm(sh.end) : '--:--') + '</p>'
+    +   '<p class="shift-dur">근무 ' + fmtDur(sh.workMinutes) + ' · ' + esc(mdKey(shDay)) + ' 근무일로 마감</p>'
+    + '</div>'
+    + '<div class="shift-lock done"><b>' + esc(mdKey(shDay)) + ' 입력 완료</b><span>수입·주행 칸</span></div></div>'
+    + '<p class="shift-endnote">탑승 <b>' + sh.rides + '명</b> · <b>' + fmtWon(sh.fare) + '</b> · 영업 <b>' + fmtDec1(sh.bizKm) + 'km</b> 가 ' + esc(mdKey(shDay)) + ' 기록에 자동으로 들어갔습니다.</p>'
+    + '<button type="button" class="btn btn-primary btn-block" data-act="shiftStart">▶ 근무 시작</button>'
+    + '<p class="shift-hint">누르면 <b>t600-auto</b> 자동 기록이 함께 켜지고 <b>' + esc(mdKey(today)) + '</b> 근무일로 고정됩니다</p>'
+    + '</section>';
+  }
+  return '<section class="card shift" id="shiftCard" aria-label="근무 기록">'
+  + '<div class="shift-top"><div>'
+  +   '<p class="shift-state idle"><span class="dot"></span>근무 대기</p>'
+  +   '<p class="shift-elapsed idle num">00:00:00</p>'
+  +   '<p class="shift-dur">시작하면 ' + esc(mdKey(today)) + ' 근무일로 고정됩니다</p>'
+  + '</div>'
+  + '<div class="shift-lock"><b>' + esc(mdKey(today)) + ' 근무일</b><span>자정 넘김 합산 유지</span></div></div>'
+  + '<button type="button" class="btn btn-primary btn-block" data-act="shiftStart">▶ 근무 시작</button>'
+  + '<p class="shift-hint">누르면 <b>t600-auto</b> 자동 기록이 함께 켜집니다 · <code>t600auto://start</code></p>'
+  + '</section>';
+}
+function aggCardHtml(key){
+  var d = state.days[key];
+  var t = ridesTotals(ridesOfDay(d));
+  var dist = (d && d.distance) || {};
+  var bizKm = num(dist.business) || t.biz;
+  var totalKm = num(dist.total);
+  return '<section class="card agg-card" id="aggToday" aria-label="근무 집계" style="padding:13px 15px 12px">'
+  + '<div class="card-h"><div class="card-t">오늘 집계</div><span class="chip" id="aggChip">' + t.n + '건 · ' + esc(mdKey(key)) + '</span></div>'
+  + '<div class="agg-hero"><div><p class="k">총 요금 <span>(카드 + 현금)</span></p><p class="v num" id="aggTotal">' + wonU(t.fare) + '</p></div>'
+  +   '<div class="side"><p class="k">탑승</p><p class="v num" id="aggCount">' + t.n + '<span class="unit">명</span></p></div></div>'
+  + '<div class="agg-3">'
+  +   '<div class="agg-mini"><span class="k">카드</span><b class="v card-amt" id="aggCard"' + '>' + wonU(t.card) + '</b></div>'
+  +   '<div class="agg-mini"><span class="k">현금</span><b class="v" id="aggCash">' + wonU(t.cash) + '</b></div>'
+  +   '<div class="agg-mini"><span class="k">통행료</span><b class="v toll" id="aggToll">' + wonU(t.toll) + '</b></div>'
+  + '</div>'
+  + '<div class="agg-2">'
+  +   '<div class="agg-cell"><span class="k">영업거리</span><b class="v" id="aggBiz">' + fmtDec1(bizKm) + 'km</b></div>'
+  +   '<div class="agg-cell"><span class="k">총 주행</span><b class="v" id="aggRun">' + (totalKm > 0 ? fmtDec1(totalKm) + 'km' : '－') + '</b></div>'
+  + '</div>'
+  + '<p class="agg-foot">통행료는 요금에 포함 · 종료하면 <b>' + esc(mdKey(key)) + '</b> 수입·주행 칸에 자동 입력</p>'
+  + '</section>';
+}
+
+/* ---- t600-auto에서 들어온 자동 기록 받기 ---- */
+function absorbAutoTrips(){
+  var list = Array.isArray(state.autoTrips) ? state.autoTrips : [];
+  var changed = false;
+  list.forEach(function(t){
+    if(!t || typeof t !== 'object' || t.importedAt) return;
+    var src = t.ride || t.trip || t;
+    var day = /^\d{4}-\d{2}-\d{2}$/.test(String(t.day || src.day || '')) ? String(t.day || src.day) : (state.activeShiftDayKey || todayKey());
+    day = shiftTargetDay(day);
+    var r = normalizeRide(src, day);
+    r.source = 'auto';
+    r.day = day;
+    if(r.fare === '' && r.payKind !== 'cash') r.payKind = 'cash';
+    var d = ensureDay(day);
+    if(!ridesOfDay(d).some(function(x){ return x.id === r.id; })){
+      d.rides = ridesOfDay(d);
+      d.rides.push(r);
+      d.u = Date.now();
+      changed = true;
+    }
+    t.importedAt = Date.now();
+    changed = true;
+  });
+  return changed;
+}
+/* t600-auto가 taxi-log를 ?trip=... 로 열어 넘길 때의 입구. 한 번만 받고 주소를 지운다. */
+function intakeUrlTrips(){
+  try{
+    if(typeof location === 'undefined' || !location.search) return false;
+    var q = String(location.search).replace(/^\?/, '');
+    if(!q) return false;
+    var params = {};
+    q.split('&').forEach(function(kv){
+      var i = kv.indexOf('=');
+      if(i < 0) return;
+      params[decodeURIComponent(kv.slice(0, i))] = decodeURIComponent(kv.slice(i + 1).replace(/\+/g, ' '));
+    });
+    function pick(){
+      for(var i=0;i<arguments.length;i++){
+        var k = arguments[i];
+        if(params[k] !== undefined && params[k] !== '') return params[k];
+      }
+      return '';
+    }
+    var raw = pick('trip', 'ride', 'data');
+    var obj = null;
+    if(raw){ try{ obj = JSON.parse(raw); }catch(e){ obj = null; } }
+    if(!obj){
+      var fare = pick('fare', 'amt', 'amount');
+      var startAt = pick('startAt', 'start');
+      if(fare === '' && startAt === '' && pick('from', 'fromAddr') === '') return false;
+      obj = {startAt: startAt, endAt: pick('endAt', 'end'), start: pick('startTime', 'start'), end: pick('endTime', 'end'),
+        fromAddr: pick('from', 'fromAddr'), toAddr: pick('to', 'toAddr'), bizKm: pick('bizKm', 'km', 'distance'),
+        fare: fare, toll: pick('toll'), outOfZone: pick('out', 'outOfZone') === '1' || pick('outOfZone') === 'true',
+        platform: pick('platform', 'app'), payKind: pick('payKind', 'pay', 'payType') || 'cash',
+        startLat: pick('startLat', 'lat'), startLng: pick('startLng', 'lng'), source: 'auto'};
+    }
+    var day = /^\d{4}-\d{2}-\d{2}$/.test(String(obj.day || pick('day', 'date'))) ? String(obj.day || pick('day', 'date')) : '';
+    if(!day) day = state.activeShiftDayKey || todayKey();
+    day = shiftTargetDay(day);
+    obj.source = 'auto';
+    obj.day = day;
+    var r = normalizeRide(obj, day);
+    state.autoTrips.push({id: r.id, day: day, ride: r, at: Date.now(), from: 'url'});
+    try{ history.replaceState(null, '', location.pathname + (location.hash || '')); }catch(e){}
+    return true;
+  }catch(e){ return false; }
+}
+
+/* ---------- t600-auto와 같은 Firebase Firestore (users/{uid}) ---------- */
+var FS_PROJECT = {
+  apiKey: 'AIzaSyAFmuSXWfnZtfLZDqhLq-LxUkgu6tvxi2k',
+  base: 'https://firestore.googleapis.com/v1/projects/taxi-log-63890/databases/(default)/documents/users'
+};
+var fsAuth = {idToken:'', uid:'', exp:0, okAt:0, err:''};
+function fsRequestUri(){
+  var o = '';
+  try{ o = String(location.origin || ''); }catch(e){ o = ''; }
+  if(!o || o === 'null') o = 'https://tae2-sudo.github.io';
+  return o;
+}
+async function fsIdToken(force){
+  if(!force && fsAuth.idToken && Date.now() < fsAuth.exp) return fsAuth.idToken;
+  var tok = accessToken;
+  if(!tok || Date.now() > tokenExp) tok = await ensureToken(false);
+  var res = await fetch('https://identitytoolkit.googleapis.com/v1/accounts:signInWithIdp?key=' + FS_PROJECT.apiKey, {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({
+      postBody: 'access_token=' + encodeURIComponent(tok) + '&providerId=google.com',
+      requestUri: fsRequestUri(),
+      returnSecureToken: true
+    })
+  });
+  var j = null;
+  try{ j = await res.json(); }catch(e){ j = null; }
+  if(!res.ok || !j || !j.idToken || !j.localId){
+    var msg = (j && j.error && (j.error.message || j.error)) || ('HTTP ' + res.status);
+    throw new Error('firebase ' + String(msg).slice(0, 120));
+  }
+  fsAuth.idToken = j.idToken;
+  fsAuth.uid = j.localId;
+  fsAuth.exp = Date.now() + (Number(j.expiresIn || 3600) - 120) * 1000;
+  return fsAuth.idToken;
+}
+function fsDocUrl(){ return FS_PROJECT.base + '/' + encodeURIComponent(fsAuth.uid); }
+async function fsReadRemote(){
+  var idToken = await fsIdToken(false);
+  var res = await fetch(fsDocUrl(), {headers: {Authorization: 'Bearer ' + idToken}});
+  if(res.status === 401){
+    idToken = await fsIdToken(true);
+    res = await fetch(fsDocUrl(), {headers: {Authorization: 'Bearer ' + idToken}});
+  }
+  if(res.status === 404) return null;
+  if(!res.ok) throw new Error('firestore read HTTP ' + res.status);
+  var doc = await res.json();
+  var raw = doc && doc.fields && doc.fields.data && doc.fields.data.stringValue;
+  if(!raw) return null;
+  var obj = null;
+  try{ obj = JSON.parse(raw); }catch(e){ return null; }
+  return (obj && typeof obj === 'object') ? obj : null;
+}
+async function fsWriteRemote(payload){
+  var idToken = await fsIdToken(false);
+  var url = fsDocUrl() + '?updateMask.fieldPaths=data';
+  var body = JSON.stringify({fields: {data: {stringValue: JSON.stringify(payload)}}});
+  var res = await fetch(url, {method: 'PATCH', headers: {Authorization: 'Bearer ' + idToken, 'Content-Type': 'application/json'}, body: body});
+  if(res.status === 401){
+    idToken = await fsIdToken(true);
+    res = await fetch(url, {method: 'PATCH', headers: {Authorization: 'Bearer ' + idToken, 'Content-Type': 'application/json'}, body: body});
+  }
+  if(!res.ok){
+    var txt = '';
+    try{ txt = await res.text(); }catch(e){}
+    throw new Error('firestore write HTTP ' + res.status + ' ' + String(txt).slice(0, 120));
+  }
+  return true;
+}
+
 function tick(){
   if(!state || !state.session) return;
   var st = parseDT(state.session.start);
   if(!st) return;
   var ms = Date.now() - st.getTime();
   setText('elapsedClock', fmtClock(ms));
+  setText('shiftElapsed', fmtClock(ms));
   var sub = document.getElementById('runSub');
   if(sub) sub.textContent = hm(state.session.start) + ' 시작 · ' + fmtDur(ms/60000) + ' 경과';
   var chip = document.getElementById('liveChip');
@@ -4983,6 +6003,14 @@ function tick(){
 function boot(){
   checkStorage();
   loadAll();
+  /* t600-auto가 주소로 넘긴 기록과 동기화로 받은 자동 기록을 받아 둔다. */
+  try{
+    var absorbed = false;
+    if(intakeUrlTrips()) absorbed = true;
+    if(absorbAutoTrips()) absorbed = true;
+    if(pullOvernightRides()) absorbed = true;
+    if(absorbed) saveLocal();
+  }catch(e){}
   initUi();
   syncHelperKeys();
   ui.date = todayKey();
@@ -5016,6 +6044,7 @@ function boot(){
     if(!ev || ev.key !== 'Escape') return;
     if(calcUI.open){ calcCancel(); return; }
     if(clockUI.open){ clockCancel(); return; }
+    if(rideUI.open){ closeRideSheet(); return; }
     if(helperTool) closeHelper();
   });
   document.addEventListener('touchstart', function(ev){
