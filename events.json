@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T18:06:45+09:00",
+ "generated_at": "2026-12-13T06:01:53+09:00",
  "window": {
-  "from": "2026-12-12",
-  "to": "2026-12-14"
+  "from": "2026-12-13",
+  "to": "2026-12-15"
  },
  "sources": [
   {
@@ -19,8 +19,8 @@
   }
  ],
  "counts": {
-  "events": 24,
-  "performances": 24,
+  "events": 15,
+  "performances": 15,
   "games": 0
  },
  "events": [
@@ -119,218 +119,6 @@
    "end_est": "22:30"
   },
   {
-   "id": "spotts:concert-2026-onewe-seoul",
-   "source": "Spotts",
-   "venue_key": "yes24-live-hall",
-   "venue": "YES24 LIVE HALL",
-   "spot": "kondae",
-   "title": "2026 ONEWE SEASON LIVE “冬花 : ONE moment WE bloom”",
-   "category": "콘서트",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-13",
-   "hint": "서울 광진구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-onewe-seoul",
-   "start_time": "13:00",
-   "time_exact": true,
-   "geo": [
-    37.54573,
-    127.10797
-   ],
-   "times": {
-    "2026-12-12": [
-     "13:00",
-     "15:30"
-    ],
-    "2026-12-13": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "15:30"
-  },
-  {
-   "id": "spotts:concert-2026-kim-sung-kyu-seoul",
-   "source": "Spotts",
-   "venue_key": "kbs-arena",
-   "venue": "KBS아레나",
-   "spot": "kbsarena",
-   "title": "2026 Awesome Stage Special Concert : KIMSUNGKYU",
-   "category": "콘서트",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-12",
-   "hint": "김성규가 연말에 서울 KBS아레나에서 여는 어썸스테이지 스페셜 단독 콘서트예요. 한 번만 열리는 공연이고 인터미션 없이 이어져요.",
-   "url": "https://spotts.kr/f/concert-2026-kim-sung-kyu-seoul",
-   "start_time": "14:00",
-   "time_exact": true,
-   "geo": [
-    37.55676,
-    126.84796
-   ],
-   "times": {
-    "2026-12-12": [
-     "14:00",
-     "16:30"
-    ]
-   },
-   "end_est": "16:30"
-  },
-  {
-   "id": "spotts:concert-2026-swan-seoul",
-   "source": "Spotts",
-   "venue_key": "sungam-art-hall",
-   "venue": "성암아트홀",
-   "spot": "seongsu",
-   "title": "2026 SWAN FAN CONCERT <ARTCHIVE 00>",
-   "category": "콘서트",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-12",
-   "hint": "수안(SWAN)이 새로운 시작을 알리며 여는 팬 콘서트 〈ARTCHIVE 00〉이에요.",
-   "url": "https://spotts.kr/f/concert-2026-swan-seoul",
-   "start_time": "14:00",
-   "time_exact": true,
-   "geo": [
-    37.51105,
-    127.04302
-   ],
-   "times": {
-    "2026-12-12": [
-     "14:00",
-     "16:30"
-    ]
-   },
-   "end_est": "16:30"
-  },
-  {
-   "id": "spotts:concert-2026-jo-hang-jo-goyang",
-   "source": "Spotts",
-   "venue_key": "goyang-oullim-nuri",
-   "venue": "고양어울림누리 어울림극장",
-   "spot": "goyang",
-   "title": "조항조 전국투어 콘서트 : 생각 - 고양",
-   "category": "콘서트",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-12",
-   "hint": "트로트 가수 조항조의 전국투어 「생각」이 고양어울림누리 어울림극장에서 열려요. 12월 12일 토요일 저녁 한 번 공연하고, 공연 시간은 약 2시간이에요.",
-   "url": "https://spotts.kr/f/concert-2026-jo-hang-jo-goyang",
-   "start_time": "14:00",
-   "time_exact": true,
-   "geo": [
-    37.65022,
-    126.83549
-   ],
-   "times": {
-    "2026-12-12": [
-     "14:00",
-     "16:30"
-    ]
-   },
-   "end_est": "16:30"
-  },
-  {
-   "id": "spotts:concert-2026-lee-seung-chul-incheon",
-   "source": "Spotts",
-   "venue_key": "inspire-arena",
-   "venue": "인스파이어 아레나",
-   "spot": "inspire",
-   "title": "2026 이승철 40주년 콘서트 [THE VOICE: LEE SEUNG CHUL] - 인천",
-   "category": "콘서트",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-12",
-   "hint": "인천 영종구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-lee-seung-chul-incheon",
-   "start_time": "16:00",
-   "time_exact": true,
-   "end_est": "18:00",
-   "geo": [
-    37.46668,
-    126.39059
-   ],
-   "times": {
-    "2026-12-12": [
-     "16:00",
-     "18:30"
-    ]
-   }
-  },
-  {
-   "id": "spotts:concert-2026-dindin-seoul",
-   "source": "Spotts",
-   "venue_key": "xscala",
-   "venue": "XSCALA(구 메사홀)",
-   "spot": "seongsu",
-   "title": "2026 딘딘 콘서트 연애대상 LOVE AWARDS",
-   "category": "콘서트",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-12",
-   "hint": "딘딘의 연말 단독 콘서트예요. 만 8세 이상 볼 수 있고, 입장은 공연 30분 전부터예요.",
-   "url": "https://spotts.kr/f/concert-2026-dindin-seoul",
-   "start_time": "17:00",
-   "time_exact": true,
-   "geo": [
-    37.56038,
-    126.97959
-   ],
-   "times": {
-    "2026-12-12": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "19:30"
-  },
-  {
-   "id": "spotts:concert-2026-seoul-opera-gala-seoul",
-   "source": "Spotts",
-   "venue_key": "sejong-center",
-   "venue": "세종문화회관 대극장",
-   "spot": "gwanghwamun",
-   "title": "서울시오페라단 오페라 갈라 '오페라 인 시네마'",
-   "category": "콘서트",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-12",
-   "hint": "서울시오페라단이 세종시즌 무대로 오페라 갈라 콘서트를 열어요.",
-   "url": "https://spotts.kr/f/concert-2026-seoul-opera-gala-seoul",
-   "start_time": "17:00",
-   "time_exact": true,
-   "geo": [
-    37.57286,
-    126.97607
-   ],
-   "times": {
-    "2026-12-12": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "19:30"
-  },
-  {
-   "id": "spotts:concert-2026-bbc-philharmonic-seoul",
-   "source": "Spotts",
-   "venue_key": "seoul-arts-center",
-   "venue": "예술의전당 콘서트홀",
-   "spot": "gyodae",
-   "title": "욘 스토르고르스 & BBC 필하모닉",
-   "category": "콘서트",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-12",
-   "hint": "서울 서초구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-bbc-philharmonic-seoul",
-   "start_time": "17:00",
-   "time_exact": true,
-   "end_est": "19:00",
-   "geo": [
-    37.47931,
-    127.01175
-   ],
-   "times": {
-    "2026-12-12": [
-     "17:00",
-     "19:30"
-    ]
-   }
-  },
-  {
    "id": "spotts:concert-2026-davichi-seoul",
    "source": "Spotts",
    "venue_key": "kspo-dome",
@@ -347,6 +135,36 @@
    "geo": [
     37.51923,
     127.12747
+   ],
+   "times": {
+    "2026-12-12": [
+     "18:00",
+     "20:30"
+    ],
+    "2026-12-13": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "20:30"
+  },
+  {
+   "id": "spotts:concert-2026-onewe-seoul",
+   "source": "Spotts",
+   "venue_key": "yes24-live-hall",
+   "venue": "YES24 LIVE HALL",
+   "spot": "kondae",
+   "title": "2026 ONEWE SEASON LIVE “冬花 : ONE moment WE bloom”",
+   "category": "콘서트",
+   "start_date": "2026-12-12",
+   "end_date": "2026-12-13",
+   "hint": "서울 광진구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-onewe-seoul",
+   "start_time": "18:00",
+   "time_exact": true,
+   "geo": [
+    37.54573,
+    127.10797
    ],
    "times": {
     "2026-12-12": [
@@ -451,32 +269,6 @@
    "end_est": "20:30"
   },
   {
-   "id": "spotts:concert-2026-mulasaki-ima-seoul",
-   "source": "Spotts",
-   "venue_key": "yes24-wonderrock-hall",
-   "venue": "예스24 원더로크홀",
-   "spot": "hongdae",
-   "title": "Mulasaki Ima ONE MAN TOUR 2026 『PURPLE SHELTER -ep.1- EXTRA』in Seoul",
-   "category": "콘서트",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-12",
-   "hint": "작사·작곡부터 뮤직비디오 프로듀싱까지 직접 하는 일본 크리에이터 무라사키 이마(Mulasaki Ima)의 첫 단독 내한 공연이에요. 12월 12일 토요일 저녁…",
-   "url": "https://spotts.kr/f/concert-2026-mulasaki-ima-seoul",
-   "start_time": "18:00",
-   "time_exact": true,
-   "geo": [
-    37.55657,
-    126.94031
-   ],
-   "times": {
-    "2026-12-12": [
-     "18:00",
-     "20:30"
-    ]
-   },
-   "end_est": "20:30"
-  },
-  {
    "id": "spotts:concert-2026-choi-yoo-ree-seoul-encore",
    "source": "Spotts",
    "venue_key": "ticketlink-live-arena",
@@ -507,30 +299,30 @@
    "end_est": "20:30"
   },
   {
-   "id": "spotts:concert-2026-sohyang-x-kim-ki-tae-goyang",
+   "id": "spotts:concert-2026-hans-zimmer-film-music-seoul",
    "source": "Spotts",
-   "venue_key": "goyang-oullim-nuri",
-   "venue": "고양어울림누리 어울림극장",
-   "spot": "goyang",
-   "title": "THE GREATEST : 전율 소향 X 김기태 - 고양",
+   "venue_key": "sejong-center",
+   "venue": "세종문화회관 대극장",
+   "spot": "gwanghwamun",
+   "title": "한스 짐머 영화음악 콘서트",
    "category": "콘서트",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-12",
-   "hint": "보컬리스트 소향과 김기태가 함께 꾸미는 ‘THE GREATEST : 전율’ 투어의 고양 공연이에요.",
-   "url": "https://spotts.kr/f/concert-2026-sohyang-x-kim-ki-tae-goyang",
-   "start_time": "19:30",
+   "start_date": "2026-12-13",
+   "end_date": "2026-12-13",
+   "hint": "한스 짐머가 만든 영화음악을 영상 없이 오케스트라 연주만으로 들려주는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-hans-zimmer-film-music-seoul",
+   "start_time": "15:00",
    "time_exact": true,
+   "end_est": "19:00",
    "geo": [
-    37.65022,
-    126.83549
+    37.57286,
+    126.97607
    ],
    "times": {
-    "2026-12-12": [
-     "19:30",
-     "22:00"
+    "2026-12-13": [
+     "15:00",
+     "17:30"
     ]
-   },
-   "end_est": "22:00"
+   }
   },
   {
    "id": "spotts:concert-2026-kim-jang-hoon-goyang",
@@ -576,32 +368,6 @@
    "geo": [
     37.47931,
     127.01175
-   ],
-   "times": {
-    "2026-12-13": [
-     "17:00",
-     "19:30"
-    ]
-   }
-  },
-  {
-   "id": "spotts:concert-2026-hans-zimmer-film-music-seoul",
-   "source": "Spotts",
-   "venue_key": "sejong-center",
-   "venue": "세종문화회관 대극장",
-   "spot": "gwanghwamun",
-   "title": "한스 짐머 영화음악 콘서트",
-   "category": "콘서트",
-   "start_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "hint": "한스 짐머가 만든 영화음악을 영상 없이 오케스트라 연주만으로 들려주는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-hans-zimmer-film-music-seoul",
-   "start_time": "17:00",
-   "time_exact": true,
-   "end_est": "19:00",
-   "geo": [
-    37.57286,
-    126.97607
    ],
    "times": {
     "2026-12-13": [
