@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T18:15:27+09:00",
+ "generated_at": "2026-12-14T06:04:42+09:00",
  "window": {
-  "from": "2026-12-13",
-  "to": "2026-12-15"
+  "from": "2026-12-14",
+  "to": "2026-12-16"
  },
  "sources": [
   {
@@ -19,438 +19,60 @@
   }
  ],
  "counts": {
-  "events": 15,
-  "performances": 15,
+  "events": 2,
+  "performances": 2,
   "games": 0
  },
  "events": [
   {
-   "id": "spotts:concert-2026-park-jihyun-seoul",
-   "source": "Spotts",
-   "venue_key": "olympic-hall",
-   "venue": "올림픽공원 올림픽홀",
-   "spot": "olympicpark",
-   "title": "2026 박지현 팬콘서트 〈멤버쉽 시즌2：2026 박지현 어워즈〉",
-   "category": "콘서트",
-   "start_date": "2026-12-11",
-   "end_date": "2026-12-13",
-   "hint": "서울 송파구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-park-jihyun-seoul",
-   "start_time": "19:00",
-   "time_exact": true,
-   "geo": [
-    37.51474,
-    127.12759
-   ],
-   "times": {
-    "2026-12-11": [
-     "19:00",
-     "21:30"
-    ],
-    "2026-12-12": [
-     "18:00",
-     "20:30"
-    ],
-    "2026-12-13": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "21:30"
-  },
-  {
-   "id": "spotts:concert-2026-lee-seung-yoon-goyang",
-   "source": "Spotts",
-   "venue_key": "kintex",
-   "venue": "킨텍스 제2전시장 10홀",
-   "spot": "kintex",
-   "title": "2026 이승윤 콘서트",
-   "category": "콘서트",
-   "start_date": "2026-12-11",
-   "end_date": "2026-12-13",
-   "hint": "싱어송라이터 이승윤이 올해 5월 킨텍스 야외 공연 '밖'에 이어 연말에 여는 실내 단독 콘서트예요. 6월에 낸 정규 앨범 'Album 0'의 이름을 딴 공연으…",
-   "url": "https://spotts.kr/f/concert-2026-lee-seung-yoon-goyang",
-   "start_time": "19:30",
-   "time_exact": true,
-   "geo": [
-    37.66585,
-    126.74104
-   ],
-   "times": {
-    "2026-12-11": [
-     "19:30",
-     "22:00"
-    ],
-    "2026-12-12": [
-     "10:30",
-     "13:00"
-    ],
-    "2026-12-13": [
-     "10:30",
-     "13:00"
-    ]
-   },
-   "end_est": "22:00"
-  },
-  {
-   "id": "spotts:concert-2026-cha-ji-yeon-seoul",
-   "source": "Spotts",
-   "venue_key": "coex-artium",
-   "venue": "코엑스아티움 우리은행홀",
-   "spot": "samseong",
-   "title": "차지연 단독 콘서트 Na;b",
-   "category": "콘서트",
-   "start_date": "2026-12-11",
-   "end_date": "2026-12-13",
-   "hint": "뮤지컬 배우 차지연이 데뷔 20주년을 맞아 3년 만에 여는 단독 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-cha-ji-yeon-seoul",
-   "start_time": "20:00",
-   "time_exact": true,
-   "geo": [
-    37.50981,
-    127.06165
-   ],
-   "times": {
-    "2026-12-12": [
-     "20:00",
-     "22:30"
-    ]
-   },
-   "end_est": "22:30"
-  },
-  {
-   "id": "spotts:concert-2026-davichi-seoul",
-   "source": "Spotts",
-   "venue_key": "kspo-dome",
-   "venue": "KSPO DOME",
-   "spot": "olympicpark",
-   "title": "2026 DAVICHI CONCERT 〈IN OUR SCENES〉",
-   "category": "콘서트",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-13",
-   "hint": "서울 송파구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-davichi-seoul",
-   "start_time": "18:00",
-   "time_exact": true,
-   "geo": [
-    37.51923,
-    127.12747
-   ],
-   "times": {
-    "2026-12-12": [
-     "18:00",
-     "20:30"
-    ],
-    "2026-12-13": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "20:30"
-  },
-  {
-   "id": "spotts:concert-2026-onewe-seoul",
-   "source": "Spotts",
-   "venue_key": "yes24-live-hall",
-   "venue": "YES24 LIVE HALL",
-   "spot": "kondae",
-   "title": "2026 ONEWE SEASON LIVE “冬花 : ONE moment WE bloom”",
-   "category": "콘서트",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-13",
-   "hint": "서울 광진구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-onewe-seoul",
-   "start_time": "18:00",
-   "time_exact": true,
-   "geo": [
-    37.54573,
-    127.10797
-   ],
-   "times": {
-    "2026-12-12": [
-     "18:00",
-     "20:30"
-    ],
-    "2026-12-13": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "20:30"
-  },
-  {
-   "id": "spotts:concert-2026-daybreak-lucy-sanbo-seongnam",
-   "source": "Spotts",
-   "venue_key": "seongnam-arts-center",
-   "venue": "성남아트센터 오페라하우스",
-   "spot": "seongnam",
-   "title": "2026 데이브레이크 루시 산보 연말콘서트 WINTER CITY",
-   "category": "콘서트",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-13",
-   "hint": "데이브레이크, 루시, 산보가 성남아트센터 오페라하우스에서 겨울 콘서트를 열어요.",
-   "url": "https://spotts.kr/f/concert-2026-daybreak-lucy-sanbo-seongnam",
-   "start_time": "18:00",
-   "time_exact": true,
-   "geo": [
-    37.40294,
-    127.13054
-   ],
-   "times": {
-    "2026-12-12": [
-     "18:00",
-     "20:30"
-    ],
-    "2026-12-13": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "20:30"
-  },
-  {
-   "id": "spotts:concert-2026-gummy-seoul",
-   "source": "Spotts",
-   "venue_key": "jangchung-arena",
-   "venue": "장충체육관",
-   "spot": "ddp",
-   "title": "GUMMY Tour Concert 2026 〈LOVE〉 - 서울",
-   "category": "콘서트",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-13",
-   "hint": "서울 중구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-gummy-seoul",
-   "start_time": "18:00",
-   "time_exact": true,
-   "geo": [
-    37.55818,
-    127.00681
-   ],
-   "times": {
-    "2026-12-12": [
-     "18:00",
-     "20:30"
-    ],
-    "2026-12-13": [
-     "15:00",
-     "17:30"
-    ]
-   },
-   "end_est": "20:30"
-  },
-  {
-   "id": "spotts:concert-2026-kassy-seoul",
-   "source": "Spotts",
-   "venue_key": "yonsei-centennial-hall",
-   "venue": "연세대학교 백주년기념관 콘서트홀",
-   "spot": "sinchon",
-   "title": "KASSY 2026 CONCERT CHAPTER.01 안녕;FAREWELL",
-   "category": "콘서트",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-13",
-   "hint": "가수 케이시(KASSY)의 단독 콘서트 「안녕;FAREWELL」이 연세대학교 백주년기념관 콘서트홀에서 이틀 동안 열려요. 토요일은 저녁 6시, 일요일은 오후 …",
-   "url": "https://spotts.kr/f/concert-2026-kassy-seoul",
-   "start_time": "18:00",
-   "time_exact": true,
-   "geo": [
-    37.56196,
-    126.93793
-   ],
-   "times": {
-    "2026-12-12": [
-     "18:00",
-     "20:30"
-    ],
-    "2026-12-13": [
-     "15:00",
-     "17:30"
-    ]
-   },
-   "end_est": "20:30"
-  },
-  {
-   "id": "spotts:concert-2026-choi-yoo-ree-seoul-encore",
-   "source": "Spotts",
-   "venue_key": "ticketlink-live-arena",
-   "venue": "올림픽공원 티켓링크 라이브 아레나",
-   "spot": "ticketlink",
-   "title": "최유리 콘서트 2026 : 머무름 ENCORE",
-   "category": "콘서트",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-13",
-   "hint": "최유리가 2026년 12월 12일과 13일, 올림픽공원 티켓링크 라이브 아레나에서 여는 앙코르 콘서트예요. 서울 공연을 마친 〈머무름〉 투어를 한 번 더 이어…",
-   "url": "https://spotts.kr/f/concert-2026-choi-yoo-ree-seoul-encore",
-   "start_time": "18:00",
-   "time_exact": true,
-   "geo": [
-    37.51735,
-    127.1264
-   ],
-   "times": {
-    "2026-12-12": [
-     "18:00",
-     "20:30"
-    ],
-    "2026-12-13": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "20:30"
-  },
-  {
-   "id": "spotts:concert-2026-hans-zimmer-film-music-seoul",
-   "source": "Spotts",
-   "venue_key": "sejong-center",
-   "venue": "세종문화회관 대극장",
-   "spot": "gwanghwamun",
-   "title": "한스 짐머 영화음악 콘서트",
-   "category": "콘서트",
-   "start_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "hint": "한스 짐머가 만든 영화음악을 영상 없이 오케스트라 연주만으로 들려주는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-hans-zimmer-film-music-seoul",
-   "start_time": "15:00",
-   "time_exact": true,
-   "end_est": "19:00",
-   "geo": [
-    37.57286,
-    126.97607
-   ],
-   "times": {
-    "2026-12-13": [
-     "15:00",
-     "17:30"
-    ]
-   }
-  },
-  {
-   "id": "spotts:concert-2026-kim-jang-hoon-goyang",
-   "source": "Spotts",
-   "venue_key": "goyang-oullim-nuri",
-   "venue": "고양어울림누리 어울림극장",
-   "spot": "goyang",
-   "title": "2026 김장훈 전국투어 콘서트 : 원맨쇼 - 고양",
-   "category": "콘서트",
-   "start_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "hint": "가수 김장훈의 2026 전국투어 「원맨쇼」가 고양어울림누리 어울림극장에서 열려요. 12월 13일 일요일 오후 5시 한 번 공연하고, 공연 시간은 약 2시간이에요.",
-   "url": "https://spotts.kr/f/concert-2026-kim-jang-hoon-goyang",
-   "start_time": "17:00",
-   "time_exact": true,
-   "geo": [
-    37.65022,
-    126.83549
-   ],
-   "times": {
-    "2026-12-13": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "19:30"
-  },
-  {
-   "id": "spotts:concert-2026-home-alone-in-concert-seoul",
+   "id": "spotts:concert-2026-going-home-project-rebels-seoul",
    "source": "Spotts",
    "venue_key": "seoul-arts-center",
    "venue": "예술의전당 콘서트홀",
    "spot": "gyodae",
-   "title": "나 홀로 집에 인 콘서트",
+   "title": "고잉홈프로젝트 The Rebels - 쇼스타코비치 교향곡 14번",
    "category": "콘서트",
-   "start_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "hint": "서울 서초구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-home-alone-in-concert-seoul",
-   "start_time": "17:00",
+   "start_date": "2026-12-16",
+   "end_date": "2026-12-16",
+   "hint": "고잉홈프로젝트가 쇼스타코비치 교향곡 전곡 연주 시리즈의 하나로 올리는 무대예요. 1부에는 브리튼의 심플 심포니와 영 아폴로를, 2부에는 쇼스타코비치 교향곡 1…",
+   "url": "https://spotts.kr/f/concert-2026-going-home-project-rebels-seoul",
+   "start_time": "19:30",
    "time_exact": true,
-   "end_est": "19:00",
+   "end_est": "21:20",
    "geo": [
     37.47931,
     127.01175
    ],
    "times": {
-    "2026-12-13": [
-     "17:00",
-     "19:30"
+    "2026-12-16": [
+     "19:30",
+     "22:00"
     ]
    }
   },
   {
-   "id": "spotts:concert-2026-homecomings-seoul",
+   "id": "spotts:concert-2026-richard-yongjae-oneill-present-bach-society-seongnam",
    "source": "Spotts",
-   "venue_key": "musinsa-garage",
-   "venue": "무신사 개러지",
-   "spot": "seongsu",
-   "title": "홈커밍스 내한 공연 “You are you, even if no one fill in about you.”",
+   "venue_key": "seongnam-arts-center",
+   "venue": "성남아트센터 콘서트홀",
+   "spot": "seongnam",
+   "title": "리처드 용재 오닐 〈선물 : Bach Society〉 성남",
    "category": "콘서트",
-   "start_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "hint": "일상의 상실감을 부드럽고 다정하게 노래하는 일본 2인조 밴드 홈커밍스가 처음으로 단독 내한 공연을 열어요. 12월 13일 일요일 오후 5시 홍대 무신사 개러지…",
-   "url": "https://spotts.kr/f/concert-2026-homecomings-seoul",
-   "start_time": "17:00",
+   "start_date": "2026-12-16",
+   "end_date": "2026-12-16",
+   "hint": "비올리스트 리처드 용재 오닐이 연말에 여는 바흐 소사이어티 공연이에요. 앙상블 디토에서 함께한 연주자와 젊은 연주자들이 무대에 올라요.",
+   "url": "https://spotts.kr/f/concert-2026-richard-yongjae-oneill-present-bach-society-seongnam",
+   "start_time": "19:30",
    "time_exact": true,
-   "end_est": "18:30",
+   "end_est": "21:00",
    "geo": [
-    37.55157,
-    126.91973
+    37.40294,
+    127.13054
    ],
    "times": {
-    "2026-12-13": [
-     "17:00",
-     "19:30"
-    ]
-   }
-  },
-  {
-   "id": "spotts:concert-2026-kim-jonghyeon-seoul",
-   "source": "Spotts",
-   "venue_key": "mapo-art-center",
-   "venue": "마포아트센터 아트홀맥",
-   "spot": "gongdeok",
-   "title": "2026 김종현 팬콘서트 〈HAPPY CEREMONY〉 : Mapo Winter Edition",
-   "category": "콘서트",
-   "start_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "hint": "김종현이 연말에 여는 팬콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-kim-jonghyeon-seoul",
-   "start_time": "19:00",
-   "time_exact": true,
-   "geo": [
-    37.54985,
-    126.94566
-   ],
-   "times": {
-    "2026-12-13": [
-     "19:00",
-     "21:30"
-    ]
-   },
-   "end_est": "21:30"
-  },
-  {
-   "id": "spotts:concert-2026-rothy-seoul",
-   "source": "Spotts",
-   "venue_key": "yes24-wonderrock-hall",
-   "venue": "예스24 원더로크홀",
-   "spot": "hongdae",
-   "title": "Rothy 2nd Concert: This Is My Home",
-   "category": "콘서트",
-   "start_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "hint": "로시가 12월 13일(일) 오후 7시 예스24 원더로크홀에서 두 번째 단독 콘서트 〈This Is My Home〉을 열어요.",
-   "url": "https://spotts.kr/f/concert-2026-rothy-seoul",
-   "start_time": "19:00",
-   "time_exact": true,
-   "end_est": "20:40",
-   "geo": [
-    37.55657,
-    126.94031
-   ],
-   "times": {
-    "2026-12-13": [
-     "19:00",
-     "21:30"
+    "2026-12-16": [
+     "19:30",
+     "22:00"
     ]
    }
   }
