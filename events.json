@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T18:04:31+09:00",
+ "generated_at": "2026-12-15T00:21:10+09:00",
  "window": {
-  "from": "2026-12-14",
-  "to": "2026-12-16"
+  "from": "2026-12-15",
+  "to": "2026-12-17"
  },
  "sources": [
   {
@@ -19,8 +19,8 @@
   }
  ],
  "counts": {
-  "events": 2,
-  "performances": 2,
+  "events": 4,
+  "performances": 4,
   "games": 0
  },
  "events": [
@@ -71,6 +71,106 @@
    ],
    "times": {
     "2026-12-16": [
+     "19:30",
+     "22:00"
+    ]
+   }
+  },
+  {
+   "id": "spotts:performance-2026-universal-ballet-nutcracker-sejong",
+   "source": "Spotts",
+   "venue_key": "sejong-center",
+   "venue": "세종문화회관 대극장",
+   "spot": "gwanghwamun",
+   "title": "2026 유니버설발레단 호두까기인형",
+   "category": "공연 축제",
+   "start_date": "2026-12-17",
+   "end_date": "2026-12-30",
+   "hint": "서울 종로구에서 열리는 공연예술 행사예요.",
+   "url": "https://spotts.kr/f/performance-2026-universal-ballet-nutcracker-sejong",
+   "start_time": "19:30",
+   "time_exact": true,
+   "geo": [
+    37.57286,
+    126.97607
+   ],
+   "times": {
+    "2026-12-17": [
+     "19:30",
+     "21:50"
+    ],
+    "2026-12-18": [
+     "19:30",
+     "21:50"
+    ],
+    "2026-12-19": [
+     "15:00",
+     "17:20"
+    ],
+    "2026-12-20": [
+     "15:00",
+     "17:20"
+    ],
+    "2026-12-22": [
+     "19:30",
+     "21:50"
+    ],
+    "2026-12-23": [
+     "19:30",
+     "21:50"
+    ],
+    "2026-12-24": [
+     "19:30",
+     "21:50"
+    ],
+    "2026-12-25": [
+     "15:00",
+     "17:20"
+    ],
+    "2026-12-26": [
+     "15:00",
+     "17:20"
+    ],
+    "2026-12-27": [
+     "15:00",
+     "17:20"
+    ],
+    "2026-12-29": [
+     "19:30",
+     "21:50"
+    ],
+    "2026-12-30": [
+     "19:30",
+     "21:50"
+    ]
+   },
+   "end_est": "21:50"
+  },
+  {
+   "id": "spotts:concert-2026-seoul-philharmonic-ode-to-joy-seoul",
+   "source": "Spotts",
+   "venue_key": "seoul-arts-center",
+   "venue": "예술의전당 콘서트홀",
+   "spot": "gyodae",
+   "title": "서울시향 얍 판 츠베덴의 베토벤 환희의 송가",
+   "category": "콘서트",
+   "start_date": "2026-12-17",
+   "end_date": "2026-12-18",
+   "hint": "12월 17일과 18일 이틀 연속 예술의전당 콘서트홀에서 열려요. 공연 앞부분에는 슈만의 네 대의 호른을 위한 작품이 연주돼요.",
+   "url": "https://spotts.kr/f/concert-2026-seoul-philharmonic-ode-to-joy-seoul",
+   "start_time": "19:30",
+   "time_exact": true,
+   "end_est": "21:10",
+   "geo": [
+    37.47931,
+    127.01175
+   ],
+   "times": {
+    "2026-12-17": [
+     "19:30",
+     "22:00"
+    ],
+    "2026-12-18": [
      "19:30",
      "22:00"
     ]
