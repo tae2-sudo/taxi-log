@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T18:06:49+09:00",
+ "generated_at": "2026-12-16T06:08:37+09:00",
  "window": {
-  "from": "2026-12-15",
-  "to": "2026-12-17"
+  "from": "2026-12-16",
+  "to": "2026-12-18"
  },
  "sources": [
   {
@@ -19,8 +19,8 @@
   }
  ],
  "counts": {
-  "events": 4,
-  "performances": 4,
+  "events": 11,
+  "performances": 11,
   "games": 0
  },
  "events": [
@@ -175,6 +175,236 @@
      "22:00"
     ]
    }
+  },
+  {
+   "id": "spotts:concert-2026-xia-musical-orchestra-vol9",
+   "source": "Spotts",
+   "venue_key": "ticketlink-live-arena",
+   "venue": "티켓링크 라이브 아레나",
+   "spot": "ticketlink",
+   "title": "2026 XIA 뮤지컬 콘서트 with Orchestra Vol.9",
+   "category": "콘서트",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-20",
+   "hint": "김준수(XIA)가 오케스트라와 함께하는 뮤지컬 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-xia-musical-orchestra-vol9",
+   "start_time": "19:00",
+   "time_exact": true,
+   "geo": [
+    37.51735,
+    127.1264
+   ],
+   "times": {
+    "2026-12-18": [
+     "19:00",
+     "21:30"
+    ],
+    "2026-12-19": [
+     "18:00",
+     "20:30"
+    ],
+    "2026-12-20": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "21:30"
+  },
+  {
+   "id": "spotts:concert-2026-lee-chan-won-goyang",
+   "source": "Spotts",
+   "venue_key": "kintex",
+   "venue": "킨텍스 제1전시장 5홀",
+   "spot": "kintex",
+   "title": "2026 이찬원 콘서트 〈찬스 감사제 : 함께여서 찬란했습니다〉",
+   "category": "콘서트",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-20",
+   "hint": "이찬원과 함께하는 연말 콘서트예요. 12월 18일부터 20일까지 킨텍스 제1전시장 5홀에서 회차별 공연을 진행해요.",
+   "url": "https://spotts.kr/f/concert-2026-lee-chan-won-goyang",
+   "start_time": "19:00",
+   "time_exact": true,
+   "geo": [
+    37.66792,
+    126.74532
+   ],
+   "times": {
+    "2026-12-18": [
+     "19:00",
+     "21:30"
+    ],
+    "2026-12-19": [
+     "13:00",
+     "15:30"
+    ],
+    "2026-12-20": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "21:30"
+  },
+  {
+   "id": "spotts:concert-2026-day6-the-present",
+   "source": "Spotts",
+   "venue_key": "kspo-dome",
+   "venue": "KSPO DOME",
+   "spot": "olympicpark",
+   "title": "2026 DAY6 Special Concert 'The Present'",
+   "category": "콘서트",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-20",
+   "hint": "DAY6가 KSPO DOME에서 사흘 동안 여는 스페셜 콘서트예요. 360도로 둘러싼 원형 무대라 어느 방향이든 무대를 볼 수 있고, 티켓은 전석 154,00…",
+   "url": "https://spotts.kr/f/concert-2026-day6-the-present",
+   "start_time": "19:30",
+   "time_exact": true,
+   "geo": [
+    37.51923,
+    127.12747
+   ],
+   "times": {
+    "2026-12-18": [
+     "19:30",
+     "22:00"
+    ],
+    "2026-12-19": [
+     "18:00",
+     "20:30"
+    ],
+    "2026-12-20": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "22:00"
+  },
+  {
+   "id": "spotts:concert-2026-jaurim-seoul",
+   "source": "Spotts",
+   "venue_key": "olympic-hall",
+   "venue": "올림픽공원 올림픽홀",
+   "spot": "olympicpark",
+   "title": "자우림 단독 콘서트 [ MIDNIGHT EXPRESS 2026-2027 ] - 서울",
+   "category": "콘서트",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-20",
+   "hint": "서울 송파구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-jaurim-seoul",
+   "start_time": "19:30",
+   "time_exact": true,
+   "geo": [
+    37.51474,
+    127.12759
+   ],
+   "times": {
+    "2026-12-18": [
+     "19:30",
+     "22:00"
+    ],
+    "2026-12-19": [
+     "18:00",
+     "20:30"
+    ],
+    "2026-12-20": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "22:00"
+  },
+  {
+   "id": "spotts:concert-2026-nee-seoul",
+   "source": "Spotts",
+   "venue_key": "ktng-sangsang-madang-hongdae",
+   "venue": "KT&G 상상마당 홍대 라이브홀",
+   "spot": "hongdae",
+   "title": "NEE 1st Concert in KOREA 「EXOTIC METTYA KANKOKU」",
+   "category": "콘서트",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-18",
+   "hint": "일본 밴드 NEE가 데뷔 이후 첫 해외 단독 공연을 서울에서 열어요. 12월 18일 금요일 저녁 8시 홍대 KT&G 상상마당 라이브홀에서 전석 스탠딩으로 약 …",
+   "url": "https://spotts.kr/f/concert-2026-nee-seoul",
+   "start_time": "20:00",
+   "time_exact": true,
+   "geo": [
+    37.55101,
+    126.92107
+   ],
+   "times": {
+    "2026-12-18": [
+     "20:00",
+     "22:30"
+    ]
+   },
+   "end_est": "22:30"
+  },
+  {
+   "id": "spotts:concert-2026-kyuhyun-seoul",
+   "source": "Spotts",
+   "venue_key": "jangchung-arena",
+   "venue": "장충체육관",
+   "spot": "ddp",
+   "title": "규현 (KYUHYUN) ASIA TOUR ‘CONTINUE’ IN SEOUL",
+   "category": "콘서트",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-20",
+   "hint": "서울 중구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-kyuhyun-seoul",
+   "start_time": "20:00",
+   "time_exact": true,
+   "geo": [
+    37.55818,
+    127.00681
+   ],
+   "times": {
+    "2026-12-18": [
+     "20:00",
+     "22:30"
+    ],
+    "2026-12-19": [
+     "18:00",
+     "20:30"
+    ],
+    "2026-12-20": [
+     "18:00",
+     "20:30"
+    ]
+   },
+   "end_est": "22:30"
+  },
+  {
+   "id": "spotts:concert-2026-wave-to-earth-seoul",
+   "source": "Spotts",
+   "venue_key": "korea-university-hwajeong-gym",
+   "venue": "고려대학교 화정체육관",
+   "spot": "hwajeong",
+   "title": "웨이브투어스 서울 단독 콘서트",
+   "category": "콘서트",
+   "start_date": "2026-12-18",
+   "end_date": "2026-12-20",
+   "hint": "서울 성북구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-wave-to-earth-seoul",
+   "start_time": "20:00",
+   "time_exact": true,
+   "geo": [
+    37.59004,
+    127.02742
+   ],
+   "times": {
+    "2026-12-18": [
+     "20:00",
+     "22:30"
+    ],
+    "2026-12-19": [
+     "18:00",
+     "20:30"
+    ],
+    "2026-12-20": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "22:30"
   }
  ]
 }
