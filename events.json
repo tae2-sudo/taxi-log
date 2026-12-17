@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T18:10:15+09:00",
+ "generated_at": "2026-12-18T06:03:22+09:00",
  "window": {
-  "from": "2026-12-17",
-  "to": "2026-12-19"
+  "from": "2026-12-18",
+  "to": "2026-12-20"
  },
  "sources": [
   {
@@ -19,8 +19,8 @@
   }
  ],
  "counts": {
-  "events": 17,
-  "performances": 17,
+  "events": 22,
+  "performances": 22,
   "games": 0
  },
  "events": [
@@ -72,8 +72,8 @@
      "21:50"
     ],
     "2026-12-25": [
-     "15:00",
-     "17:20"
+     "16:00",
+     "18:20"
     ],
     "2026-12-26": [
      "15:00",
@@ -530,7 +530,7 @@
    "end_date": "2026-12-19",
    "hint": "펜트하우스가 「Neon Garden」 투어로 YES24 LIVE HALL에서 하루 여는 내한 공연이에요. 공연장에 주차장이 없어 대중교통으로 가야 해요.",
    "url": "https://spotts.kr/f/concert-2026-penthouse-seoul",
-   "start_time": "18:00",
+   "start_time": "19:00",
    "time_exact": true,
    "geo": [
     37.54573,
@@ -538,11 +538,11 @@
    ],
    "times": {
     "2026-12-19": [
-     "18:00",
-     "20:30"
+     "19:00",
+     "21:30"
     ]
    },
-   "end_est": "20:30"
+   "end_est": "21:30"
   },
   {
    "id": "spotts:concert-2026-byun-jin-sub-seoul-encore",
@@ -569,6 +569,136 @@
      "22:30"
     ]
    }
+  },
+  {
+   "id": "spotts:concert-2026-my-boys-concert-seoul",
+   "source": "Spotts",
+   "venue_key": "kbs-arena",
+   "venue": "KBS아레나",
+   "spot": "kbsarena",
+   "title": "My Boys Concert : Ash Island - BE'O - Gist - JAEHA",
+   "category": "콘서트",
+   "start_date": "2026-12-20",
+   "end_date": "2026-12-20",
+   "hint": "서울 강서구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-my-boys-concert-seoul",
+   "start_time": "13:00",
+   "time_exact": true,
+   "geo": [
+    37.55676,
+    126.84796
+   ],
+   "times": {
+    "2026-12-20": [
+     "13:00",
+     "15:30"
+    ]
+   },
+   "end_est": "15:30"
+  },
+  {
+   "id": "spotts:concert-2026-seoul-jazz-piano-festival-seoul",
+   "source": "Spotts",
+   "venue_key": "yonsei-centennial-hall",
+   "venue": "연세대학교 백주년기념관 콘서트홀",
+   "spot": "sinchon",
+   "title": "서울 재즈 피아노 페스티벌 2026",
+   "category": "콘서트",
+   "start_date": "2026-12-20",
+   "end_date": "2026-12-20",
+   "hint": "12월 20일 일요일 하루, 연세대학교 백주년기념관 콘서트홀에서 두 번 열려요. 오후 3시에는 제이슨 모란의 첫 내한 솔로와 미구엘 제논·루이스 페르도모 듀오…",
+   "url": "https://spotts.kr/f/concert-2026-seoul-jazz-piano-festival-seoul",
+   "start_time": "15:00",
+   "time_exact": true,
+   "geo": [
+    37.56196,
+    126.93793
+   ],
+   "times": {
+    "2026-12-20": [
+     "15:00",
+     "17:30"
+    ]
+   },
+   "end_est": "17:30"
+  },
+  {
+   "id": "spotts:concert-2026-kazumi-tateishi-trio-seongnam",
+   "source": "Spotts",
+   "venue_key": "seongnam-arts-center",
+   "venue": "성남아트센터 콘서트홀",
+   "spot": "seongnam",
+   "title": "2026 카즈미 타테이시 트리오 내한공연-크리스마스, 재즈를 만나다 (성남)",
+   "category": "콘서트",
+   "start_date": "2026-12-20",
+   "end_date": "2026-12-20",
+   "hint": "카즈미 타테이시 트리오가 크리스마스 레퍼토리를 재즈로 들려주는 내한공연이에요. 12월 20일(일) 오후 3시 성남아트센터 콘서트홀에서 한 차례 열리고 관람시간…",
+   "url": "https://spotts.kr/f/concert-2026-kazumi-tateishi-trio-seongnam",
+   "start_time": "17:00",
+   "time_exact": true,
+   "end_est": "19:30",
+   "geo": [
+    37.40335,
+    127.13208
+   ],
+   "times": {
+    "2026-12-20": [
+     "17:00",
+     "19:30"
+    ]
+   }
+  },
+  {
+   "id": "spotts:concert-2026-paris-wooden-cross-choir-seoul",
+   "source": "Spotts",
+   "venue_key": "seoul-arts-center",
+   "venue": "예술의전당 콘서트홀",
+   "spot": "gyodae",
+   "title": "파리나무십자가소년합창단 특별초청공연",
+   "category": "콘서트",
+   "start_date": "2026-12-20",
+   "end_date": "2026-12-20",
+   "hint": "서울 서초구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-paris-wooden-cross-choir-seoul",
+   "start_time": "17:00",
+   "time_exact": true,
+   "end_est": "18:55",
+   "geo": [
+    37.47931,
+    127.01175
+   ],
+   "times": {
+    "2026-12-20": [
+     "17:00",
+     "19:30"
+    ]
+   }
+  },
+  {
+   "id": "spotts:concert-2026-kawasaki-takaya-seoul",
+   "source": "Spotts",
+   "venue_key": "yes24-live-hall",
+   "venue": "YES24 LIVE HALL",
+   "spot": "kondae",
+   "title": "카와사키 타카야 내한공연 KAWASAKI TAKAYA LIVE IN SEOUL 2026",
+   "category": "콘서트",
+   "start_date": "2026-12-20",
+   "end_date": "2026-12-20",
+   "hint": "카와사키 타카야가 YES24 LIVE HALL에서 하루 여는 내한 공연이에요. 공연장에 주차장이 없어 대중교통으로 가야 해요.",
+   "url": "https://spotts.kr/f/concert-2026-kawasaki-takaya-seoul",
+   "start_time": "18:00",
+   "time_exact": true,
+   "geo": [
+    37.54573,
+    127.10797
+   ],
+   "times": {
+    "2026-12-20": [
+     "18:00",
+     "20:30"
+    ]
+   },
+   "end_est": "20:30"
   }
  ]
 }
