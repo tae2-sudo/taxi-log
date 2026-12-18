@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T18:05:24+09:00",
+ "generated_at": "2026-12-19T06:04:43+09:00",
  "window": {
-  "from": "2026-12-18",
-  "to": "2026-12-20"
+  "from": "2026-12-19",
+  "to": "2026-12-21"
  },
  "sources": [
   {
@@ -19,8 +19,8 @@
   }
  ],
  "counts": {
-  "events": 22,
-  "performances": 22,
+  "events": 20,
+  "performances": 20,
   "games": 0
  },
  "events": [
@@ -93,36 +93,6 @@
     ]
    },
    "end_est": "21:50"
-  },
-  {
-   "id": "spotts:concert-2026-seoul-philharmonic-ode-to-joy-seoul",
-   "source": "Spotts",
-   "venue_key": "seoul-arts-center",
-   "venue": "예술의전당 콘서트홀",
-   "spot": "gyodae",
-   "title": "서울시향 얍 판 츠베덴의 베토벤 환희의 송가",
-   "category": "콘서트",
-   "start_date": "2026-12-17",
-   "end_date": "2026-12-18",
-   "hint": "12월 17일과 18일 이틀 연속 예술의전당 콘서트홀에서 열려요. 공연 앞부분에는 슈만의 네 대의 호른을 위한 작품이 연주돼요.",
-   "url": "https://spotts.kr/f/concert-2026-seoul-philharmonic-ode-to-joy-seoul",
-   "start_time": "19:30",
-   "time_exact": true,
-   "end_est": "21:10",
-   "geo": [
-    37.47931,
-    127.01175
-   ],
-   "times": {
-    "2026-12-17": [
-     "19:30",
-     "22:00"
-    ],
-    "2026-12-18": [
-     "19:30",
-     "22:00"
-    ]
-   }
   },
   {
    "id": "spotts:concert-2026-xia-musical-orchestra-vol9",
@@ -259,32 +229,6 @@
     ]
    },
    "end_est": "22:00"
-  },
-  {
-   "id": "spotts:concert-2026-nee-seoul",
-   "source": "Spotts",
-   "venue_key": "ktng-sangsang-madang-hongdae",
-   "venue": "KT&G 상상마당 홍대 라이브홀",
-   "spot": "hongdae",
-   "title": "NEE 1st Concert in KOREA 「EXOTIC METTYA KANKOKU」",
-   "category": "콘서트",
-   "start_date": "2026-12-18",
-   "end_date": "2026-12-18",
-   "hint": "일본 밴드 NEE가 데뷔 이후 첫 해외 단독 공연을 서울에서 열어요. 12월 18일 금요일 저녁 8시 홍대 KT&G 상상마당 라이브홀에서 전석 스탠딩으로 약 …",
-   "url": "https://spotts.kr/f/concert-2026-nee-seoul",
-   "start_time": "20:00",
-   "time_exact": true,
-   "geo": [
-    37.55101,
-    126.92107
-   ],
-   "times": {
-    "2026-12-18": [
-     "20:00",
-     "22:30"
-    ]
-   },
-   "end_est": "22:30"
   },
   {
    "id": "spotts:concert-2026-kyuhyun-seoul",
