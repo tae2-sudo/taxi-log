@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T18:03:13+09:00",
+ "generated_at": "2026-12-20T06:03:40+09:00",
  "window": {
-  "from": "2026-12-19",
-  "to": "2026-12-21"
+  "from": "2026-12-20",
+  "to": "2026-12-22"
  },
  "sources": [
   {
@@ -19,8 +19,8 @@
   }
  ],
  "counts": {
-  "events": 20,
-  "performances": 20,
+  "events": 15,
+  "performances": 15,
   "games": 0
  },
  "events": [
@@ -152,8 +152,8 @@
      "21:30"
     ],
     "2026-12-19": [
-     "13:00",
-     "15:30"
+     "17:00",
+     "19:30"
     ],
     "2026-12-20": [
      "17:00",
@@ -299,114 +299,6 @@
    "end_est": "22:30"
   },
   {
-   "id": "spotts:concert-2026-sohyang-x-kim-ki-tae-seoul",
-   "source": "Spotts",
-   "venue_key": "kbs-arena",
-   "venue": "KBS아레나",
-   "spot": "kbsarena",
-   "title": "THE GREATEST: 전율 소향 X 김기태",
-   "category": "콘서트",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-19",
-   "hint": "소향과 김기태가 12월 19일(토) 오후 8시 KBS아레나에서 〈THE GREATEST: 전율〉 서울 공연을 열어요.",
-   "url": "https://spotts.kr/f/concert-2026-sohyang-x-kim-ki-tae-seoul",
-   "start_time": "15:00",
-   "time_exact": true,
-   "end_est": "17:30",
-   "geo": [
-    37.55676,
-    126.84796
-   ],
-   "times": {
-    "2026-12-19": [
-     "15:00",
-     "17:30"
-    ]
-   }
-  },
-  {
-   "id": "spotts:concert-2026-wave-of-eclipse-goyang",
-   "source": "Spotts",
-   "venue_key": "kintex",
-   "venue": "킨텍스 제2전시장 7홀",
-   "spot": "kintex",
-   "title": "2026 WAVE of ECLIPSE",
-   "category": "콘서트",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-19",
-   "hint": "보이넥스트도어, 비투비, 더윈드, 배진영이 함께 서는 연말 합동 공연이에요. 일산 킨텍스 제2전시장 7홀에서 하루 두 번 열리고, 스탠딩으로 운영돼요.",
-   "url": "https://spotts.kr/f/concert-2026-wave-of-eclipse-goyang",
-   "start_time": "17:00",
-   "time_exact": true,
-   "geo": [
-    37.66451,
-    126.74351
-   ],
-   "times": {
-    "2026-12-19": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "19:30"
-  },
-  {
-   "id": "spotts:concert-2026-luck-life-seoul",
-   "source": "Spotts",
-   "venue_key": "musinsa-garage",
-   "venue": "무신사 개러지",
-   "spot": "seongsu",
-   "title": "LUCK LIFE TOUR 2026 「Hanashi no Tsuzuki」 in Korea",
-   "category": "콘서트",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-20",
-   "hint": "일본 밴드 LUCK LIFE가 2026년 투어 「Hanashi no Tsuzuki」 한국 공연을 서울 무신사 개러지에서 두 차례 열어요. 12월 19일(토) …",
-   "url": "https://spotts.kr/f/concert-2026-luck-life-seoul",
-   "start_time": "17:00",
-   "time_exact": true,
-   "geo": [
-    37.55157,
-    126.91973
-   ],
-   "times": {
-    "2026-12-19": [
-     "17:00",
-     "19:30"
-    ],
-    "2026-12-20": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "19:30"
-  },
-  {
-   "id": "spotts:concert-2026-sac-saturday-concert-beethoven-seoul",
-   "source": "Spotts",
-   "venue_key": "seoul-arts-center",
-   "venue": "예술의전당 콘서트홀",
-   "spot": "gyodae",
-   "title": "예술의전당 토요콘서트 프리뷰 베토벤 12월",
-   "category": "콘서트",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-19",
-   "hint": "2027년 베토벤 서거 200주년을 앞두고 베토벤의 대표곡을 미리 만나는 프리뷰 시리즈의 12월 공연이에요. 올해부터 토요콘서트가 오후 5시로 바뀌었어요.",
-   "url": "https://spotts.kr/f/concert-2026-sac-saturday-concert-beethoven-seoul",
-   "start_time": "17:00",
-   "time_exact": true,
-   "end_est": "18:30",
-   "geo": [
-    37.47931,
-    127.01175
-   ],
-   "times": {
-    "2026-12-19": [
-     "17:00",
-     "19:30"
-    ]
-   }
-  },
-  {
    "id": "spotts:concert-2026-mate-seoul",
    "source": "Spotts",
    "venue_key": "blue-square",
@@ -437,82 +329,34 @@
    "end_est": "20:30"
   },
   {
-   "id": "spotts:concert-2026-yeonjeong-seoul",
+   "id": "spotts:concert-2026-luck-life-seoul",
    "source": "Spotts",
-   "venue_key": "xscala",
-   "venue": "XSCALA(엑스칼라)",
+   "venue_key": "musinsa-garage",
+   "venue": "무신사 개러지",
    "spot": "seongsu",
-   "title": "연정(YEONJEONG) 단독공연 ‘사랑에 춤추고’",
+   "title": "LUCK LIFE TOUR 2026 「Hanashi no Tsuzuki」 in Korea",
    "category": "콘서트",
    "start_date": "2026-12-19",
-   "end_date": "2026-12-19",
-   "hint": "연정(YEONJEONG)이 서울 XSCALA에서 단독공연 ‘사랑에 춤추고’를 열어요.",
-   "url": "https://spotts.kr/f/concert-2026-yeonjeong-seoul",
+   "end_date": "2026-12-20",
+   "hint": "일본 밴드 LUCK LIFE가 2026년 투어 「Hanashi no Tsuzuki」 한국 공연을 서울 무신사 개러지에서 두 차례 열어요. 12월 19일(토) …",
+   "url": "https://spotts.kr/f/concert-2026-luck-life-seoul",
    "start_time": "18:00",
    "time_exact": true,
-   "end_est": "19:40",
    "geo": [
-    37.56038,
-    126.97959
+    37.55157,
+    126.91973
    ],
    "times": {
     "2026-12-19": [
      "18:00",
      "20:30"
-    ]
-   }
-  },
-  {
-   "id": "spotts:concert-2026-penthouse-seoul",
-   "source": "Spotts",
-   "venue_key": "yes24-live-hall",
-   "venue": "YES24 LIVE HALL",
-   "spot": "kondae",
-   "title": "펜트하우스 내한공연 Penthouse ONE MAN LIVE TOUR 2026 「Neon Garden」 in Seoul",
-   "category": "콘서트",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-19",
-   "hint": "펜트하우스가 「Neon Garden」 투어로 YES24 LIVE HALL에서 하루 여는 내한 공연이에요. 공연장에 주차장이 없어 대중교통으로 가야 해요.",
-   "url": "https://spotts.kr/f/concert-2026-penthouse-seoul",
-   "start_time": "19:00",
-   "time_exact": true,
-   "geo": [
-    37.54573,
-    127.10797
-   ],
-   "times": {
-    "2026-12-19": [
-     "19:00",
-     "21:30"
+    ],
+    "2026-12-20": [
+     "17:00",
+     "19:30"
     ]
    },
-   "end_est": "21:30"
-  },
-  {
-   "id": "spotts:concert-2026-byun-jin-sub-seoul-encore",
-   "source": "Spotts",
-   "venue_key": "kbs-arena",
-   "venue": "KBS아레나",
-   "spot": "kbsarena",
-   "title": "변진섭 전국투어 콘서트 변천사 시즌 2.7 서울 앵콜",
-   "category": "콘서트",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-19",
-   "hint": "변진섭이 전국투어 〈변천사 시즌 2.7 : 타임머신〉 서울 앵콜 공연을 12월 19일(토) 오후 3시 KBS아레나에서 열어요.",
-   "url": "https://spotts.kr/f/concert-2026-byun-jin-sub-seoul-encore",
-   "start_time": "20:00",
-   "time_exact": true,
-   "end_est": "22:30",
-   "geo": [
-    37.55676,
-    126.84796
-   ],
-   "times": {
-    "2026-12-19": [
-     "20:00",
-     "22:30"
-    ]
-   }
+   "end_est": "20:30"
   },
   {
    "id": "spotts:concert-2026-my-boys-concert-seoul",
@@ -643,6 +487,32 @@
     ]
    },
    "end_est": "20:30"
+  },
+  {
+   "id": "spotts:concert-2026-philharmonix-seoul",
+   "source": "Spotts",
+   "venue_key": "seoul-arts-center",
+   "venue": "예술의전당 콘서트홀",
+   "spot": "gyodae",
+   "title": "2026 필하모닉스 내한공연",
+   "category": "콘서트",
+   "start_date": "2026-12-22",
+   "end_date": "2026-12-22",
+   "hint": "필하모닉스 송년 콘서트예요. 12월 22일(화) 저녁 7시 30분 예술의전당 콘서트홀에서 열리고 관람시간은 120분이에요.",
+   "url": "https://spotts.kr/f/concert-2026-philharmonix-seoul",
+   "start_time": "19:30",
+   "time_exact": true,
+   "geo": [
+    37.47931,
+    127.01175
+   ],
+   "times": {
+    "2026-12-22": [
+     "19:30",
+     "22:00"
+    ]
+   },
+   "end_est": "22:00"
   }
  ]
 }
