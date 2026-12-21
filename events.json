@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T06:01:29+09:00",
+ "generated_at": "2026-12-22T06:05:05+09:00",
  "window": {
-  "from": "2026-12-21",
-  "to": "2026-12-23"
+  "from": "2026-12-22",
+  "to": "2026-12-24"
  },
  "sources": [
   {
@@ -19,8 +19,8 @@
   }
  ],
  "counts": {
-  "events": 3,
-  "performances": 3,
+  "events": 15,
+  "performances": 15,
   "games": 0
  },
  "events": [
@@ -145,6 +145,373 @@
      "22:00"
     ]
    }
+  },
+  {
+   "id": "spotts:concert-2026-totalset-family-seoul",
+   "source": "Spotts",
+   "venue_key": "kbs-arena",
+   "venue": "KBS아레나",
+   "spot": "kbsarena",
+   "title": "2026 토탈셋 패밀리 콘서트 Merry TROT-mas!",
+   "category": "콘서트",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-24",
+   "hint": "서울 강서구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-totalset-family-seoul",
+   "start_time": "18:00",
+   "time_exact": true,
+   "geo": [
+    37.55676,
+    126.84796
+   ],
+   "times": {
+    "2026-12-24": [
+     "18:00",
+     "20:30"
+    ]
+   },
+   "end_est": "20:30"
+  },
+  {
+   "id": "spotts:concert-2026-urban-zakapa-christmas-seoul",
+   "source": "Spotts",
+   "venue_key": "blue-square",
+   "venue": "블루스퀘어 우리WON뱅킹홀",
+   "spot": "itaewon",
+   "title": "2026 어반자카파 콘서트 〈크리스마스〉",
+   "category": "콘서트",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-26",
+   "hint": "공연 시간은 120분이에요.",
+   "url": "https://spotts.kr/f/concert-2026-urban-zakapa-christmas-seoul",
+   "start_time": "19:00",
+   "time_exact": true,
+   "geo": [
+    37.54061,
+    127.00264
+   ],
+   "times": {
+    "2026-12-24": [
+     "19:00",
+     "21:30"
+    ],
+    "2026-12-25": [
+     "17:00",
+     "19:30"
+    ],
+    "2026-12-26": [
+     "18:00",
+     "20:30"
+    ]
+   },
+   "end_est": "21:30"
+  },
+  {
+   "id": "spotts:local-2026-sbs-gayo-daejeon-goyang",
+   "source": "Spotts",
+   "venue_key": "kintex",
+   "venue": "킨텍스",
+   "spot": "kintex",
+   "title": "2026 SBS 가요대전",
+   "category": "음악 축제",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-25",
+   "hint": "주요 프로그램은 2026 SBS 가요대전 1일차(크리스마스이브), 2026 SBS 가요대전 2일차(크리스마스), 30주년 특별 기획 무대·세대 협업 무대예요.",
+   "url": "https://spotts.kr/f/local-2026-sbs-gayo-daejeon-goyang",
+   "geo": [
+    37.66894,
+    126.74628
+   ],
+   "times": {
+    "2026-12-24": [
+     "19:30",
+     "21:50"
+    ],
+    "2026-12-25": [
+     "18:00",
+     "20:20"
+    ]
+   },
+   "start_time": "19:30",
+   "end_est": "21:50"
+  },
+  {
+   "id": "spotts:concert-2026-jy-park-seoul",
+   "source": "Spotts",
+   "venue_key": "olympic-hall",
+   "venue": "올림픽공원 올림픽홀",
+   "spot": "olympicpark",
+   "title": "2026 박진영 콘서트 〈WET〉",
+   "category": "콘서트",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-26",
+   "hint": "서울 송파구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-jy-park-seoul",
+   "start_time": "19:30",
+   "time_exact": true,
+   "geo": [
+    37.51474,
+    127.12759
+   ],
+   "times": {
+    "2026-12-24": [
+     "19:30",
+     "22:00"
+    ],
+    "2026-12-25": [
+     "18:30",
+     "21:00"
+    ],
+    "2026-12-26": [
+     "18:00",
+     "20:30"
+    ]
+   },
+   "end_est": "22:00"
+  },
+  {
+   "id": "spotts:concert-2026-n-flying-seoul",
+   "source": "Spotts",
+   "venue_key": "korea-university-hwajeong-gym",
+   "venue": "고려대학교 화정체육관",
+   "spot": "hwajeong",
+   "title": "2026 엔플라잉 라이브 ‘Once Upon a Snowball’",
+   "category": "콘서트",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-26",
+   "hint": "엔플라잉이 고려대학교 화정체육관에서 사흘 동안 여는 연말 단독 콘서트예요. 좌석은 모두 지정석이고, 회차마다 공연 시간은 120분이에요.",
+   "url": "https://spotts.kr/f/concert-2026-n-flying-seoul",
+   "start_time": "19:30",
+   "time_exact": true,
+   "geo": [
+    37.59267,
+    127.02489
+   ],
+   "times": {
+    "2026-12-24": [
+     "19:30",
+     "22:00"
+    ],
+    "2026-12-25": [
+     "17:00",
+     "19:30"
+    ],
+    "2026-12-26": [
+     "16:00",
+     "18:30"
+    ]
+   },
+   "end_est": "22:00"
+  },
+  {
+   "id": "spotts:concert-2026-ha-dong-gyun-seoul",
+   "source": "Spotts",
+   "venue_key": "yes24-live-hall",
+   "venue": "YES24 LIVE HALL",
+   "spot": "kondae",
+   "title": "2026 하동균 단독 콘서트 〈AFTERGLOW〉",
+   "category": "콘서트",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-24",
+   "hint": "서울 광진구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-ha-dong-gyun-seoul",
+   "start_time": "19:30",
+   "time_exact": true,
+   "geo": [
+    37.54573,
+    127.10797
+   ],
+   "times": {
+    "2026-12-24": [
+     "19:30",
+     "22:00"
+    ]
+   },
+   "end_est": "22:00"
+  },
+  {
+   "id": "spotts:concert-2026-forestella-ilsan",
+   "source": "Spotts",
+   "venue_key": "kintex",
+   "venue": "킨텍스 제2전시장 9B홀",
+   "spot": "kintex",
+   "title": "2026-27 포레스텔라 콘서트 〈BEYOND : EDGE OF LIGHT〉 일산",
+   "category": "콘서트",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-25",
+   "hint": "팝페라 그룹 포레스텔라가 킨텍스 제2전시장 9B홀에서 여는 연말 콘서트예요. 12월 24일과 25일 이틀 열리고, 한 번에 150분 동안 무대가 이어져요.",
+   "url": "https://spotts.kr/f/concert-2026-forestella-ilsan",
+   "start_time": "19:30",
+   "time_exact": true,
+   "geo": [
+    37.66505,
+    126.74047
+   ],
+   "times": {
+    "2026-12-24": [
+     "19:30",
+     "22:00"
+    ],
+    "2026-12-25": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "22:00"
+  },
+  {
+   "id": "spotts:concert-2026-millennium-symphony-ghibli-disney-seongnam",
+   "source": "Spotts",
+   "venue_key": "seongnam-arts-center",
+   "venue": "성남아트센터 콘서트홀",
+   "spot": "seongnam",
+   "title": "크리스마스 지브리 & 디즈니 OST 콘서트 성남",
+   "category": "콘서트",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-25",
+   "hint": "지브리와 디즈니 애니메이션 음악을 오케스트라 연주로 듣는 크리스마스 콘서트의 성남 공연이에요. 크리스마스 이브 저녁과 크리스마스 낮 공연이 있어요.",
+   "url": "https://spotts.kr/f/concert-2026-millennium-symphony-ghibli-disney-seongnam",
+   "start_time": "19:30",
+   "time_exact": true,
+   "geo": [
+    37.40335,
+    127.13208
+   ],
+   "times": {
+    "2026-12-24": [
+     "19:30",
+     "22:00"
+    ],
+    "2026-12-25": [
+     "16:00",
+     "18:30"
+    ]
+   },
+   "end_est": "22:00"
+  },
+  {
+   "id": "spotts:concert-2026-tei-christmas-seoul",
+   "source": "Spotts",
+   "venue_key": "coex-artium",
+   "venue": "코엑스아티움 우리은행홀",
+   "spot": "samseong",
+   "title": "2026 테이 크리스마스 콘서트 〈산테이 할아버지는 알고 계신대〉",
+   "category": "콘서트",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-25",
+   "hint": "서울 강남구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-tei-christmas-seoul",
+   "start_time": "20:00",
+   "time_exact": true,
+   "geo": [
+    37.50981,
+    127.06165
+   ],
+   "times": {
+    "2026-12-24": [
+     "20:00",
+     "22:30"
+    ],
+    "2026-12-25": [
+     "18:00",
+     "20:30"
+    ]
+   },
+   "end_est": "22:30"
+  },
+  {
+   "id": "spotts:concert-2026-lee-young-hyun-seoul",
+   "source": "Spotts",
+   "venue_key": "yonsei-centennial-hall",
+   "venue": "연세대학교 백주년기념관 콘서트홀",
+   "spot": "sinchon",
+   "title": "2026-2027 이영현 콘서트 \"나의 노래가 필요한 너에게\" - 울림 in 서울",
+   "category": "콘서트",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-25",
+   "hint": "이영현이 혼자 무대를 이끄는 단독 콘서트예요. 12월 24일 목요일 저녁 7시, 25일 금요일 저녁 6시에 연세대학교 백주년기념관 콘서트홀에서 열려요.",
+   "url": "https://spotts.kr/f/concert-2026-lee-young-hyun-seoul",
+   "start_time": "20:00",
+   "time_exact": true,
+   "geo": [
+    37.56196,
+    126.93793
+   ],
+   "times": {
+    "2026-12-24": [
+     "20:00",
+     "22:30"
+    ],
+    "2026-12-25": [
+     "18:00",
+     "20:30"
+    ]
+   },
+   "end_est": "22:30"
+  },
+  {
+   "id": "spotts:concert-2026-kbs-symphony-70th-year-end-seoul",
+   "source": "Spotts",
+   "venue_key": "seoul-arts-center",
+   "venue": "예술의전당 콘서트홀",
+   "spot": "gyodae",
+   "title": "KBS교향악단 70주년 기념 송년음악회 〈합창〉",
+   "category": "콘서트",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-24",
+   "hint": "서울 서초구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-kbs-symphony-70th-year-end-seoul",
+   "start_time": "20:00",
+   "time_exact": true,
+   "end_est": "22:00",
+   "geo": [
+    37.47931,
+    127.01175
+   ],
+   "times": {
+    "2026-12-24": [
+     "20:00",
+     "22:30"
+    ]
+   }
+  },
+  {
+   "id": "spotts:concert-2026-the-boyz-zeneration-3",
+   "source": "Spotts",
+   "venue_key": "kspo-dome",
+   "venue": "KSPO DOME",
+   "spot": "olympicpark",
+   "title": "THE BOYZ 2026 콘서트 〈ZENERATION Ⅲ〉",
+   "category": "콘서트",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-27",
+   "hint": "THE BOYZ가 KSPO DOME에서 2026년 12월 24일부터 27일까지 공연해요.",
+   "url": "https://spotts.kr/f/concert-2026-the-boyz-zeneration-3",
+   "start_time": "20:00",
+   "time_exact": true,
+   "geo": [
+    37.51923,
+    127.12747
+   ],
+   "times": {
+    "2026-12-24": [
+     "20:00",
+     "22:30"
+    ],
+    "2026-12-25": [
+     "18:30",
+     "21:00"
+    ],
+    "2026-12-26": [
+     "18:00",
+     "20:30"
+    ],
+    "2026-12-27": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "22:30"
   }
  ]
 }
