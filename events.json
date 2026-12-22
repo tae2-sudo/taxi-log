@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T18:04:59+09:00",
+ "generated_at": "2026-12-23T06:01:38+09:00",
  "window": {
-  "from": "2026-12-22",
-  "to": "2026-12-24"
+  "from": "2026-12-23",
+  "to": "2026-12-25"
  },
  "sources": [
   {
@@ -19,8 +19,8 @@
   }
  ],
  "counts": {
-  "events": 15,
-  "performances": 15,
+  "events": 21,
+  "performances": 21,
   "games": 0
  },
  "events": [
@@ -93,32 +93,6 @@
     ]
    },
    "end_est": "21:50"
-  },
-  {
-   "id": "spotts:concert-2026-philharmonix-seoul",
-   "source": "Spotts",
-   "venue_key": "seoul-arts-center",
-   "venue": "예술의전당 콘서트홀",
-   "spot": "gyodae",
-   "title": "2026 필하모닉스 내한공연",
-   "category": "콘서트",
-   "start_date": "2026-12-22",
-   "end_date": "2026-12-22",
-   "hint": "필하모닉스 송년 콘서트예요. 12월 22일(화) 저녁 7시 30분 예술의전당 콘서트홀에서 열리고 관람시간은 120분이에요.",
-   "url": "https://spotts.kr/f/concert-2026-philharmonix-seoul",
-   "start_time": "19:30",
-   "time_exact": true,
-   "geo": [
-    37.47931,
-    127.01175
-   ],
-   "times": {
-    "2026-12-22": [
-     "19:30",
-     "22:00"
-    ]
-   },
-   "end_est": "22:00"
   },
   {
    "id": "spotts:concert-2026-richard-yongjae-oneill-bach-society-seoul",
@@ -512,6 +486,204 @@
     ]
    },
    "end_est": "22:30"
+  },
+  {
+   "id": "spotts:concert-2026-hyun-jin-young-seoul",
+   "source": "Spotts",
+   "venue_key": "sungam-art-hall",
+   "venue": "성암아트홀",
+   "spot": "seongsu",
+   "title": "2026 현진영 성탄절 콘서트 : 빽 투 더 문나이트",
+   "category": "콘서트",
+   "start_date": "2026-12-25",
+   "end_date": "2026-12-25",
+   "hint": "현진영이 크리스마스 밤 강남 성암아트홀에서 여는 단독 콘서트예요. 전석 R석 한 등급이고 공연은 약 2시간이에요.",
+   "url": "https://spotts.kr/f/concert-2026-hyun-jin-young-seoul",
+   "start_time": "14:00",
+   "time_exact": true,
+   "end_est": "16:30",
+   "geo": [
+    37.51115,
+    127.04302
+   ],
+   "times": {
+    "2026-12-25": [
+     "14:00",
+     "16:30"
+    ]
+   }
+  },
+  {
+   "id": "spotts:concert-2026-ronn-branton-seoul",
+   "source": "Spotts",
+   "venue_key": "sejong-center",
+   "venue": "세종문화회관 체임버홀",
+   "spot": "gwanghwamun",
+   "title": "론 브랜튼의 재즈 크리스마스! - 25주년 기념 공연",
+   "category": "콘서트",
+   "start_date": "2026-12-25",
+   "end_date": "2026-12-25",
+   "hint": "25년째 이어지는 론 브랜튼 재즈그룹의 크리스마스 캐럴 재즈 공연이에요. 크리스마스 오후 4시와 7시 30분 두 번 열리고 공연은 약 90분이에요.",
+   "url": "https://spotts.kr/f/concert-2026-ronn-branton-seoul",
+   "start_time": "14:00",
+   "time_exact": true,
+   "end_est": "16:30",
+   "geo": [
+    37.57259,
+    126.97578
+   ],
+   "times": {
+    "2026-12-25": [
+     "14:00",
+     "16:30"
+    ]
+   }
+  },
+  {
+   "id": "spotts:concert-2026-disney-in-concert-beyond-the-magic-seoul",
+   "source": "Spotts",
+   "venue_key": "seoul-arts-center",
+   "venue": "예술의전당 콘서트홀",
+   "spot": "gyodae",
+   "title": "디즈니 인 콘서트 〈Beyond the Magic〉",
+   "category": "콘서트",
+   "start_date": "2026-12-25",
+   "end_date": "2026-12-25",
+   "hint": "서울 서초구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-disney-in-concert-beyond-the-magic-seoul",
+   "start_time": "17:00",
+   "time_exact": true,
+   "end_est": "19:00",
+   "geo": [
+    37.47931,
+    127.01175
+   ],
+   "times": {
+    "2026-12-25": [
+     "17:00",
+     "19:30"
+    ]
+   }
+  },
+  {
+   "id": "spotts:concert-2026-myth-and-roid-seoul",
+   "source": "Spotts",
+   "venue_key": "ktng-sangsang-madang-hongdae",
+   "venue": "KT&G 상상마당 라이브홀",
+   "spot": "hongdae",
+   "title": "MYTH & ROID 내한 콘서트 「I know your fire」",
+   "category": "콘서트",
+   "start_date": "2026-12-25",
+   "end_date": "2026-12-25",
+   "hint": "애니메이션 주제가로 사랑받는 일본 음악 유닛 MYTH & ROID가 투어 2026-2027의 서울 공연을 열어요. 공연시간은 100분이에요.",
+   "url": "https://spotts.kr/f/concert-2026-myth-and-roid-seoul",
+   "start_time": "17:30",
+   "time_exact": true,
+   "end_est": "19:10",
+   "geo": [
+    37.55101,
+    126.92107
+   ],
+   "times": {
+    "2026-12-25": [
+     "17:30",
+     "20:00"
+    ]
+   }
+  },
+  {
+   "id": "spotts:concert-2026-crush-seoul",
+   "source": "Spotts",
+   "venue_key": "ticketlink-live-arena",
+   "venue": "티켓링크 라이브 아레나",
+   "spot": "ticketlink",
+   "title": "2026 CRUSH CONCERT [CRUSH H♥UR]",
+   "category": "콘서트",
+   "start_date": "2026-12-25",
+   "end_date": "2026-12-27",
+   "hint": "CRUSH가 티켓링크 라이브 아레나에서 여는 단독 콘서트예요. 12월 25일과 26일 두 차례 공연해요.",
+   "url": "https://spotts.kr/f/concert-2026-crush-seoul",
+   "start_time": "18:00",
+   "time_exact": true,
+   "geo": [
+    37.51735,
+    127.1264
+   ],
+   "times": {
+    "2026-12-25": [
+     "18:00",
+     "20:30"
+    ],
+    "2026-12-26": [
+     "17:00",
+     "19:30"
+    ],
+    "2026-12-27": [
+     "16:00",
+     "18:30"
+    ]
+   },
+   "end_est": "20:30"
+  },
+  {
+   "id": "spotts:concert-2026-lim-han-byul-seoul",
+   "source": "Spotts",
+   "venue_key": "yes24-live-hall",
+   "venue": "YES24 LIVE HALL",
+   "spot": "kondae",
+   "title": "2026 임한별 연말 콘서트 〈크리스마스타(A Christmas' Star)〉",
+   "category": "콘서트",
+   "start_date": "2026-12-25",
+   "end_date": "2026-12-27",
+   "hint": "임한별이 크리스마스부터 사흘 동안 서울 광진구 YES24 LIVE HALL에서 여는 연말 단독 콘서트예요. 공연장에 주차장이 없어 대중교통으로 가야 해요.",
+   "url": "https://spotts.kr/f/concert-2026-lim-han-byul-seoul",
+   "start_time": "18:00",
+   "time_exact": true,
+   "geo": [
+    37.54573,
+    127.10797
+   ],
+   "times": {
+    "2026-12-25": [
+     "18:00",
+     "20:30"
+    ],
+    "2026-12-26": [
+     "17:00",
+     "19:30"
+    ],
+    "2026-12-27": [
+     "16:00",
+     "18:30"
+    ]
+   },
+   "end_est": "20:30"
+  },
+  {
+   "id": "spotts:concert-2026-kim-jung-min-seoul",
+   "source": "Spotts",
+   "venue_key": "sungam-art-hall",
+   "venue": "성암아트홀",
+   "spot": "seongsu",
+   "title": "2026 김정민 전국투어 : 정민이형 콘서트 - 서울",
+   "category": "콘서트",
+   "start_date": "2026-12-25",
+   "end_date": "2026-12-25",
+   "hint": "김정민 전국투어의 서울 공연으로, 크리스마스 오후 2시에 강남 성암아트홀에서 한 번 열려요.",
+   "url": "https://spotts.kr/f/concert-2026-kim-jung-min-seoul",
+   "start_time": "19:30",
+   "time_exact": true,
+   "end_est": "22:00",
+   "geo": [
+    37.51115,
+    127.04302
+   ],
+   "times": {
+    "2026-12-25": [
+     "19:30",
+     "22:00"
+    ]
+   }
   }
  ]
 }
