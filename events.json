@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T18:01:13+09:00",
+ "generated_at": "2026-12-24T06:05:17+09:00",
  "window": {
-  "from": "2026-12-23",
-  "to": "2026-12-25"
+  "from": "2026-12-24",
+  "to": "2026-12-26"
  },
  "sources": [
   {
@@ -19,8 +19,8 @@
   }
  ],
  "counts": {
-  "events": 21,
-  "performances": 21,
+  "events": 28,
+  "performances": 28,
   "games": 0
  },
  "events": [
@@ -52,12 +52,12 @@
      "21:50"
     ],
     "2026-12-19": [
-     "15:00",
-     "17:20"
+     "14:00",
+     "16:20"
     ],
     "2026-12-20": [
-     "15:00",
-     "17:20"
+     "14:00",
+     "16:20"
     ],
     "2026-12-22": [
      "19:30",
@@ -76,12 +76,12 @@
      "18:20"
     ],
     "2026-12-26": [
-     "15:00",
-     "17:20"
+     "14:00",
+     "16:20"
     ],
     "2026-12-27": [
-     "15:00",
-     "17:20"
+     "14:00",
+     "16:20"
     ],
     "2026-12-29": [
      "19:30",
@@ -93,32 +93,6 @@
     ]
    },
    "end_est": "21:50"
-  },
-  {
-   "id": "spotts:concert-2026-richard-yongjae-oneill-bach-society-seoul",
-   "source": "Spotts",
-   "venue_key": "seoul-arts-center",
-   "venue": "예술의전당 콘서트홀",
-   "spot": "gyodae",
-   "title": "리처드 용재 오닐 〈바흐 소사이어티〉",
-   "category": "콘서트",
-   "start_date": "2026-12-23",
-   "end_date": "2026-12-23",
-   "hint": "서울 서초구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-richard-yongjae-oneill-bach-society-seoul",
-   "start_time": "19:30",
-   "time_exact": true,
-   "end_est": "21:00",
-   "geo": [
-    37.47931,
-    127.01175
-   ],
-   "times": {
-    "2026-12-23": [
-     "19:30",
-     "22:00"
-    ]
-   }
   },
   {
    "id": "spotts:concert-2026-totalset-family-seoul",
@@ -327,8 +301,8 @@
      "22:00"
     ],
     "2026-12-25": [
-     "17:00",
-     "19:30"
+     "18:00",
+     "20:30"
     ]
    },
    "end_est": "22:00"
@@ -649,8 +623,8 @@
      "20:30"
     ],
     "2026-12-26": [
-     "17:00",
-     "19:30"
+     "16:00",
+     "18:30"
     ],
     "2026-12-27": [
      "16:00",
@@ -684,6 +658,230 @@
      "22:00"
     ]
    }
+  },
+  {
+   "id": "spotts:concert-2026-millennium-symphony-orchestra-seongnam",
+   "source": "Spotts",
+   "venue_key": "seongnam-arts-center",
+   "venue": "성남아트센터 콘서트홀",
+   "spot": "seongnam",
+   "title": "크리스마스 영화음악 OST 콘서트 디 오케스트라",
+   "category": "콘서트",
+   "start_date": "2026-12-26",
+   "end_date": "2026-12-26",
+   "hint": "밀레니엄심포니오케스트라가 크리스마스 시즌에 여는 영화음악 콘서트예요. 12월 26일 토요일 오후 2시에 성남아트센터 콘서트홀에서 열리고, 인터미션 15분을 포…",
+   "url": "https://spotts.kr/f/concert-2026-millennium-symphony-orchestra-seongnam",
+   "start_time": "14:00",
+   "time_exact": true,
+   "end_est": "16:00",
+   "geo": [
+    37.40294,
+    127.13054
+   ],
+   "times": {
+    "2026-12-26": [
+     "14:00",
+     "16:30"
+    ]
+   }
+  },
+  {
+   "id": "spotts:concert-2026-mcnd-seoul",
+   "source": "Spotts",
+   "venue_key": "yes24-wonderrock-hall",
+   "venue": "예스24 원더로크홀",
+   "spot": "hongdae",
+   "title": "DEVIL YOUTH CLUB MCND 2026 CONCERT IN SEOUL",
+   "category": "콘서트",
+   "start_date": "2026-12-26",
+   "end_date": "2026-12-26",
+   "hint": "MCND가 서울 예스24 원더로크홀에서 여는 단독 콘서트예요. 12월 26일 오후 6시와 9시 30분 두 차례 공연해요.",
+   "url": "https://spotts.kr/f/concert-2026-mcnd-seoul",
+   "start_time": "17:00",
+   "time_exact": true,
+   "geo": [
+    37.55657,
+    126.94031
+   ],
+   "times": {
+    "2026-12-26": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "19:30"
+  },
+  {
+   "id": "spotts:concert-2026-kim-gun-mo-goyang",
+   "source": "Spotts",
+   "venue_key": "kintex",
+   "venue": "킨텍스 제2전시장 9A홀",
+   "spot": "kintex",
+   "title": "[고양] 김건모. 35TH ANNIVERSARY LIVE TOUR",
+   "category": "콘서트",
+   "start_date": "2026-12-26",
+   "end_date": "2026-12-26",
+   "hint": "경기 고양시에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-kim-gun-mo-goyang",
+   "start_time": "17:00",
+   "time_exact": true,
+   "geo": [
+    37.66453,
+    126.7401
+   ],
+   "times": {
+    "2026-12-26": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "19:30"
+  },
+  {
+   "id": "spotts:concert-2026-opercussion-ensemble-seoul",
+   "source": "Spotts",
+   "venue_key": "seoul-arts-center",
+   "venue": "예술의전당 콘서트홀",
+   "spot": "gyodae",
+   "title": "오퍼커션 앙상블 10주년 기념 연주회: 타악기와 썸타다",
+   "category": "콘서트",
+   "start_date": "2026-12-26",
+   "end_date": "2026-12-26",
+   "hint": "서울 서초구에서 열리는 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-opercussion-ensemble-seoul",
+   "start_time": "17:00",
+   "time_exact": true,
+   "geo": [
+    37.47931,
+    127.01175
+   ],
+   "times": {
+    "2026-12-26": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "19:30"
+  },
+  {
+   "id": "spotts:concert-2026-cherryfilter-seoul",
+   "source": "Spotts",
+   "venue_key": "mapo-art-center",
+   "venue": "마포아트센터 아트홀맥",
+   "spot": "gongdeok",
+   "title": "체리필터 연말 콘서트〈COME TO THE CHERRYFILTER〉: 2026 Mapo Winter Edition",
+   "category": "콘서트",
+   "start_date": "2026-12-26",
+   "end_date": "2026-12-27",
+   "hint": "체리필터가 마포아트센터 아트홀맥에서 연말 콘서트를 엽니다.",
+   "url": "https://spotts.kr/f/concert-2026-cherryfilter-seoul",
+   "start_time": "17:00",
+   "time_exact": true,
+   "geo": [
+    37.54993,
+    126.9456
+   ],
+   "times": {
+    "2026-12-26": [
+     "17:00",
+     "19:30"
+    ],
+    "2026-12-27": [
+     "18:00",
+     "20:30"
+    ]
+   },
+   "end_est": "19:30"
+  },
+  {
+   "id": "spotts:concert-2026-dk-seoul",
+   "source": "Spotts",
+   "venue_key": "yonsei-centennial-hall",
+   "venue": "연세대학교 백주년기념관 콘서트홀",
+   "spot": "sinchon",
+   "title": "2026 DK 콘서트 “POLARIS”",
+   "category": "콘서트",
+   "start_date": "2026-12-26",
+   "end_date": "2026-12-27",
+   "hint": "디셈버 DK의 단독 콘서트예요. 연말 이틀 동안 신촌 연세대학교 백주년기념관 콘서트홀에서 열려요.",
+   "url": "https://spotts.kr/f/concert-2026-dk-seoul",
+   "start_time": "18:00",
+   "time_exact": true,
+   "geo": [
+    37.56196,
+    126.93793
+   ],
+   "times": {
+    "2026-12-26": [
+     "18:00",
+     "20:30"
+    ],
+    "2026-12-27": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "20:30"
+  },
+  {
+   "id": "spotts:concert-2026-na-yoon-kwon-seoul",
+   "source": "Spotts",
+   "venue_key": "xscala",
+   "venue": "XSCALA(엑스칼라)",
+   "spot": "seongsu",
+   "title": "2026 나윤권 콘서트 [SOUND TRACK] To You, With Love",
+   "category": "콘서트",
+   "start_date": "2026-12-26",
+   "end_date": "2026-12-27",
+   "hint": "나윤권이 SOUND TRACK 시리즈로 연말 이틀 동안 서울 회현역 앞 XSCALA에서 여는 단독 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-na-yoon-kwon-seoul",
+   "start_time": "18:00",
+   "time_exact": true,
+   "geo": [
+    37.56038,
+    126.97959
+   ],
+   "times": {
+    "2026-12-26": [
+     "18:00",
+     "20:30"
+    ],
+    "2026-12-27": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "20:30"
+  },
+  {
+   "id": "spotts:concert-2026-flare-u-seoul",
+   "source": "Spotts",
+   "venue_key": "jangchung-arena",
+   "venue": "장충체육관",
+   "spot": "ddp",
+   "title": "2026-27 FLARE U FANCON TOUR: Where U'RE in SEOUL",
+   "category": "콘서트",
+   "start_date": "2026-12-26",
+   "end_date": "2026-12-27",
+   "hint": "FLARE U가 데뷔 후 처음 여는 팬콘서트 투어의 서울 공연이에요.",
+   "url": "https://spotts.kr/f/concert-2026-flare-u-seoul",
+   "start_time": "18:00",
+   "time_exact": true,
+   "geo": [
+    37.55818,
+    127.00681
+   ],
+   "times": {
+    "2026-12-26": [
+     "18:00",
+     "20:30"
+    ],
+    "2026-12-27": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "20:30"
   }
  ]
 }
