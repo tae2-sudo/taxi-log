@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T06:05:17+09:00",
+ "generated_at": "2026-12-25T06:08:10+09:00",
  "window": {
-  "from": "2026-12-24",
-  "to": "2026-12-26"
+  "from": "2026-12-25",
+  "to": "2026-12-27"
  },
  "sources": [
   {
@@ -19,8 +19,8 @@
   }
  ],
  "counts": {
-  "events": 28,
-  "performances": 28,
+  "events": 30,
+  "performances": 30,
   "games": 0
  },
  "events": [
@@ -93,32 +93,6 @@
     ]
    },
    "end_est": "21:50"
-  },
-  {
-   "id": "spotts:concert-2026-totalset-family-seoul",
-   "source": "Spotts",
-   "venue_key": "kbs-arena",
-   "venue": "KBS아레나",
-   "spot": "kbsarena",
-   "title": "2026 토탈셋 패밀리 콘서트 Merry TROT-mas!",
-   "category": "콘서트",
-   "start_date": "2026-12-24",
-   "end_date": "2026-12-24",
-   "hint": "서울 강서구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-totalset-family-seoul",
-   "start_time": "18:00",
-   "time_exact": true,
-   "geo": [
-    37.55676,
-    126.84796
-   ],
-   "times": {
-    "2026-12-24": [
-     "18:00",
-     "20:30"
-    ]
-   },
-   "end_est": "20:30"
   },
   {
    "id": "spotts:concert-2026-urban-zakapa-christmas-seoul",
@@ -252,32 +226,6 @@
    "end_est": "22:00"
   },
   {
-   "id": "spotts:concert-2026-ha-dong-gyun-seoul",
-   "source": "Spotts",
-   "venue_key": "yes24-live-hall",
-   "venue": "YES24 LIVE HALL",
-   "spot": "kondae",
-   "title": "2026 하동균 단독 콘서트 〈AFTERGLOW〉",
-   "category": "콘서트",
-   "start_date": "2026-12-24",
-   "end_date": "2026-12-24",
-   "hint": "서울 광진구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-ha-dong-gyun-seoul",
-   "start_time": "19:30",
-   "time_exact": true,
-   "geo": [
-    37.54573,
-    127.10797
-   ],
-   "times": {
-    "2026-12-24": [
-     "19:30",
-     "22:00"
-    ]
-   },
-   "end_est": "22:00"
-  },
-  {
    "id": "spotts:concert-2026-forestella-ilsan",
    "source": "Spotts",
    "venue_key": "kintex",
@@ -301,8 +249,8 @@
      "22:00"
     ],
     "2026-12-25": [
-     "18:00",
-     "20:30"
+     "17:00",
+     "19:30"
     ]
    },
    "end_est": "22:00"
@@ -396,32 +344,6 @@
     ]
    },
    "end_est": "22:30"
-  },
-  {
-   "id": "spotts:concert-2026-kbs-symphony-70th-year-end-seoul",
-   "source": "Spotts",
-   "venue_key": "seoul-arts-center",
-   "venue": "예술의전당 콘서트홀",
-   "spot": "gyodae",
-   "title": "KBS교향악단 70주년 기념 송년음악회 〈합창〉",
-   "category": "콘서트",
-   "start_date": "2026-12-24",
-   "end_date": "2026-12-24",
-   "hint": "서울 서초구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-kbs-symphony-70th-year-end-seoul",
-   "start_time": "20:00",
-   "time_exact": true,
-   "end_est": "22:00",
-   "geo": [
-    37.47931,
-    127.01175
-   ],
-   "times": {
-    "2026-12-24": [
-     "20:00",
-     "22:30"
-    ]
-   }
   },
   {
    "id": "spotts:concert-2026-the-boyz-zeneration-3",
@@ -623,8 +545,8 @@
      "20:30"
     ],
     "2026-12-26": [
-     "16:00",
-     "18:30"
+     "17:00",
+     "19:30"
     ],
     "2026-12-27": [
      "16:00",
@@ -882,6 +804,136 @@
     ]
    },
    "end_est": "20:30"
+  },
+  {
+   "id": "spotts:concert-2026-kwon-in-ha-seoul",
+   "source": "Spotts",
+   "venue_key": "sungam-art-hall",
+   "venue": "성암아트홀",
+   "spot": "seongsu",
+   "title": "2026 권인하 N'SONZ 콘서트 : '추구미가 권인하'",
+   "category": "콘서트",
+   "start_date": "2026-12-27",
+   "end_date": "2026-12-27",
+   "hint": "권인하의 2026 N'SONZ 콘서트 “추구미가 권인하”예요. 12월 27일(일) 오후 3시와 7시 두 번 서울 강남구 성암아트홀에서 열리고, 공연시간은 12…",
+   "url": "https://spotts.kr/f/concert-2026-kwon-in-ha-seoul",
+   "start_time": "13:00",
+   "time_exact": true,
+   "geo": [
+    37.51115,
+    127.04302
+   ],
+   "times": {
+    "2026-12-27": [
+     "13:00",
+     "15:30"
+    ]
+   },
+   "end_est": "15:30"
+  },
+  {
+   "id": "spotts:concert-2026-binyeseo-seoul",
+   "source": "Spotts",
+   "venue_key": "coex-artium",
+   "venue": "코엑스아티움 우리은행홀",
+   "spot": "samseong",
+   "title": "선물 : 빈예서 연말 콘서트",
+   "category": "콘서트",
+   "start_date": "2026-12-27",
+   "end_date": "2026-12-27",
+   "hint": "빈예서의 연말 콘서트 “선물”이에요. 12월 27일(일) 오후 1시와 6시 두 번 코엑스아티움 우리은행홀에서 열리고, 공연시간은 120분이에요.",
+   "url": "https://spotts.kr/f/concert-2026-binyeseo-seoul",
+   "start_time": "13:00",
+   "time_exact": true,
+   "geo": [
+    37.50981,
+    127.06165
+   ],
+   "times": {
+    "2026-12-27": [
+     "13:00",
+     "15:30"
+    ]
+   },
+   "end_est": "15:30"
+  },
+  {
+   "id": "spotts:concert-2026-cellista-cello-ensemble-seoul",
+   "source": "Spotts",
+   "venue_key": "seoul-arts-center",
+   "venue": "예술의전당 콘서트홀",
+   "spot": "gyodae",
+   "title": "첼리스타 첼로 앙상블 정기연주회 〈GALA〉",
+   "category": "콘서트",
+   "start_date": "2026-12-27",
+   "end_date": "2026-12-27",
+   "hint": "12월 27일 일요일 오후 5시에 예술의전당 콘서트홀에서 열려요.",
+   "url": "https://spotts.kr/f/concert-2026-cellista-cello-ensemble-seoul",
+   "start_time": "17:00",
+   "time_exact": true,
+   "end_est": "18:20",
+   "geo": [
+    37.47931,
+    127.01175
+   ],
+   "times": {
+    "2026-12-27": [
+     "17:00",
+     "19:30"
+    ]
+   }
+  },
+  {
+   "id": "spotts:concert-2026-o-ji-eun-seoul",
+   "source": "Spotts",
+   "venue_key": "ktng-sangsang-madang-hongdae",
+   "venue": "KT&G 상상마당 홍대 라이브홀",
+   "spot": "hongdae",
+   "title": "2026 오지은 연말 콘서트 〈겨울의 빛〉",
+   "category": "콘서트",
+   "start_date": "2026-12-27",
+   "end_date": "2026-12-27",
+   "hint": "오지은이 12월 27일 홍대 KT&G 상상마당 라이브홀에서 여는 연말 단독 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2026-o-ji-eun-seoul",
+   "start_time": "18:00",
+   "time_exact": true,
+   "geo": [
+    37.55101,
+    126.92107
+   ],
+   "times": {
+    "2026-12-27": [
+     "18:00",
+     "20:30"
+    ]
+   },
+   "end_est": "20:30"
+  },
+  {
+   "id": "spotts:concert-2026-flute-carnival-5th-seongnam",
+   "source": "Spotts",
+   "venue_key": "seongnam-arts-center",
+   "venue": "성남아트센터 콘서트홀",
+   "spot": "seongnam",
+   "title": "제5회 플루트 대축제 - 성남",
+   "category": "콘서트",
+   "start_date": "2026-12-27",
+   "end_date": "2026-12-27",
+   "hint": "플루트 오케스트라와 함께하는 연말 공연이에요. 12월 27일 일요일 저녁 7시에 성남아트센터 콘서트홀에서 열려요.",
+   "url": "https://spotts.kr/f/concert-2026-flute-carnival-5th-seongnam",
+   "start_time": "19:00",
+   "time_exact": true,
+   "end_est": "20:30",
+   "geo": [
+    37.40335,
+    127.13208
+   ],
+   "times": {
+    "2026-12-27": [
+     "19:00",
+     "21:30"
+    ]
+   }
   }
  ]
 }
