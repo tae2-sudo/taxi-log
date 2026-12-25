@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T18:08:11+09:00",
+ "generated_at": "2026-12-26T06:07:47+09:00",
  "window": {
-  "from": "2026-12-25",
-  "to": "2026-12-27"
+  "from": "2026-12-26",
+  "to": "2026-12-28"
  },
  "sources": [
   {
@@ -19,8 +19,8 @@
   }
  ],
  "counts": {
-  "events": 30,
-  "performances": 30,
+  "events": 20,
+  "performances": 20,
   "games": 0
  },
  "events": [
@@ -72,8 +72,8 @@
      "21:50"
     ],
     "2026-12-25": [
-     "16:00",
-     "18:20"
+     "14:00",
+     "16:20"
     ],
     "2026-12-26": [
      "14:00",
@@ -127,35 +127,6 @@
     ]
    },
    "end_est": "21:30"
-  },
-  {
-   "id": "spotts:local-2026-sbs-gayo-daejeon-goyang",
-   "source": "Spotts",
-   "venue_key": "kintex",
-   "venue": "킨텍스",
-   "spot": "kintex",
-   "title": "2026 SBS 가요대전",
-   "category": "음악 축제",
-   "start_date": "2026-12-24",
-   "end_date": "2026-12-25",
-   "hint": "주요 프로그램은 2026 SBS 가요대전 1일차(크리스마스이브), 2026 SBS 가요대전 2일차(크리스마스), 30주년 특별 기획 무대·세대 협업 무대예요.",
-   "url": "https://spotts.kr/f/local-2026-sbs-gayo-daejeon-goyang",
-   "geo": [
-    37.66894,
-    126.74628
-   ],
-   "times": {
-    "2026-12-24": [
-     "19:30",
-     "21:50"
-    ],
-    "2026-12-25": [
-     "18:00",
-     "20:20"
-    ]
-   },
-   "start_time": "19:30",
-   "end_est": "21:50"
   },
   {
    "id": "spotts:concert-2026-jy-park-seoul",
@@ -226,126 +197,6 @@
    "end_est": "22:00"
   },
   {
-   "id": "spotts:concert-2026-forestella-ilsan",
-   "source": "Spotts",
-   "venue_key": "kintex",
-   "venue": "킨텍스 제2전시장 9B홀",
-   "spot": "kintex",
-   "title": "2026-27 포레스텔라 콘서트 〈BEYOND : EDGE OF LIGHT〉 일산",
-   "category": "콘서트",
-   "start_date": "2026-12-24",
-   "end_date": "2026-12-25",
-   "hint": "팝페라 그룹 포레스텔라가 킨텍스 제2전시장 9B홀에서 여는 연말 콘서트예요. 12월 24일과 25일 이틀 열리고, 한 번에 150분 동안 무대가 이어져요.",
-   "url": "https://spotts.kr/f/concert-2026-forestella-ilsan",
-   "start_time": "19:30",
-   "time_exact": true,
-   "geo": [
-    37.66505,
-    126.74047
-   ],
-   "times": {
-    "2026-12-24": [
-     "19:30",
-     "22:00"
-    ],
-    "2026-12-25": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "22:00"
-  },
-  {
-   "id": "spotts:concert-2026-millennium-symphony-ghibli-disney-seongnam",
-   "source": "Spotts",
-   "venue_key": "seongnam-arts-center",
-   "venue": "성남아트센터 콘서트홀",
-   "spot": "seongnam",
-   "title": "크리스마스 지브리 & 디즈니 OST 콘서트 성남",
-   "category": "콘서트",
-   "start_date": "2026-12-24",
-   "end_date": "2026-12-25",
-   "hint": "지브리와 디즈니 애니메이션 음악을 오케스트라 연주로 듣는 크리스마스 콘서트의 성남 공연이에요. 크리스마스 이브 저녁과 크리스마스 낮 공연이 있어요.",
-   "url": "https://spotts.kr/f/concert-2026-millennium-symphony-ghibli-disney-seongnam",
-   "start_time": "19:30",
-   "time_exact": true,
-   "geo": [
-    37.40335,
-    127.13208
-   ],
-   "times": {
-    "2026-12-24": [
-     "19:30",
-     "22:00"
-    ],
-    "2026-12-25": [
-     "14:00",
-     "16:30"
-    ]
-   },
-   "end_est": "22:00"
-  },
-  {
-   "id": "spotts:concert-2026-tei-christmas-seoul",
-   "source": "Spotts",
-   "venue_key": "coex-artium",
-   "venue": "코엑스아티움 우리은행홀",
-   "spot": "samseong",
-   "title": "2026 테이 크리스마스 콘서트 〈산테이 할아버지는 알고 계신대〉",
-   "category": "콘서트",
-   "start_date": "2026-12-24",
-   "end_date": "2026-12-25",
-   "hint": "서울 강남구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-tei-christmas-seoul",
-   "start_time": "20:00",
-   "time_exact": true,
-   "geo": [
-    37.50981,
-    127.06165
-   ],
-   "times": {
-    "2026-12-24": [
-     "20:00",
-     "22:30"
-    ],
-    "2026-12-25": [
-     "18:00",
-     "20:30"
-    ]
-   },
-   "end_est": "22:30"
-  },
-  {
-   "id": "spotts:concert-2026-lee-young-hyun-seoul",
-   "source": "Spotts",
-   "venue_key": "yonsei-centennial-hall",
-   "venue": "연세대학교 백주년기념관 콘서트홀",
-   "spot": "sinchon",
-   "title": "2026-2027 이영현 콘서트 \"나의 노래가 필요한 너에게\" - 울림 in 서울",
-   "category": "콘서트",
-   "start_date": "2026-12-24",
-   "end_date": "2026-12-25",
-   "hint": "이영현이 혼자 무대를 이끄는 단독 콘서트예요. 12월 24일 목요일 저녁 7시, 25일 금요일 저녁 6시에 연세대학교 백주년기념관 콘서트홀에서 열려요.",
-   "url": "https://spotts.kr/f/concert-2026-lee-young-hyun-seoul",
-   "start_time": "20:00",
-   "time_exact": true,
-   "geo": [
-    37.56196,
-    126.93793
-   ],
-   "times": {
-    "2026-12-24": [
-     "20:00",
-     "22:30"
-    ],
-    "2026-12-25": [
-     "18:00",
-     "20:30"
-    ]
-   },
-   "end_est": "22:30"
-  },
-  {
    "id": "spotts:concert-2026-the-boyz-zeneration-3",
    "source": "Spotts",
    "venue_key": "kspo-dome",
@@ -382,110 +233,6 @@
     ]
    },
    "end_est": "22:30"
-  },
-  {
-   "id": "spotts:concert-2026-hyun-jin-young-seoul",
-   "source": "Spotts",
-   "venue_key": "sungam-art-hall",
-   "venue": "성암아트홀",
-   "spot": "seongsu",
-   "title": "2026 현진영 성탄절 콘서트 : 빽 투 더 문나이트",
-   "category": "콘서트",
-   "start_date": "2026-12-25",
-   "end_date": "2026-12-25",
-   "hint": "현진영이 크리스마스 밤 강남 성암아트홀에서 여는 단독 콘서트예요. 전석 R석 한 등급이고 공연은 약 2시간이에요.",
-   "url": "https://spotts.kr/f/concert-2026-hyun-jin-young-seoul",
-   "start_time": "14:00",
-   "time_exact": true,
-   "end_est": "16:30",
-   "geo": [
-    37.51115,
-    127.04302
-   ],
-   "times": {
-    "2026-12-25": [
-     "14:00",
-     "16:30"
-    ]
-   }
-  },
-  {
-   "id": "spotts:concert-2026-ronn-branton-seoul",
-   "source": "Spotts",
-   "venue_key": "sejong-center",
-   "venue": "세종문화회관 체임버홀",
-   "spot": "gwanghwamun",
-   "title": "론 브랜튼의 재즈 크리스마스! - 25주년 기념 공연",
-   "category": "콘서트",
-   "start_date": "2026-12-25",
-   "end_date": "2026-12-25",
-   "hint": "25년째 이어지는 론 브랜튼 재즈그룹의 크리스마스 캐럴 재즈 공연이에요. 크리스마스 오후 4시와 7시 30분 두 번 열리고 공연은 약 90분이에요.",
-   "url": "https://spotts.kr/f/concert-2026-ronn-branton-seoul",
-   "start_time": "14:00",
-   "time_exact": true,
-   "end_est": "16:30",
-   "geo": [
-    37.57259,
-    126.97578
-   ],
-   "times": {
-    "2026-12-25": [
-     "14:00",
-     "16:30"
-    ]
-   }
-  },
-  {
-   "id": "spotts:concert-2026-disney-in-concert-beyond-the-magic-seoul",
-   "source": "Spotts",
-   "venue_key": "seoul-arts-center",
-   "venue": "예술의전당 콘서트홀",
-   "spot": "gyodae",
-   "title": "디즈니 인 콘서트 〈Beyond the Magic〉",
-   "category": "콘서트",
-   "start_date": "2026-12-25",
-   "end_date": "2026-12-25",
-   "hint": "서울 서초구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-disney-in-concert-beyond-the-magic-seoul",
-   "start_time": "17:00",
-   "time_exact": true,
-   "end_est": "19:00",
-   "geo": [
-    37.47931,
-    127.01175
-   ],
-   "times": {
-    "2026-12-25": [
-     "17:00",
-     "19:30"
-    ]
-   }
-  },
-  {
-   "id": "spotts:concert-2026-myth-and-roid-seoul",
-   "source": "Spotts",
-   "venue_key": "ktng-sangsang-madang-hongdae",
-   "venue": "KT&G 상상마당 라이브홀",
-   "spot": "hongdae",
-   "title": "MYTH & ROID 내한 콘서트 「I know your fire」",
-   "category": "콘서트",
-   "start_date": "2026-12-25",
-   "end_date": "2026-12-25",
-   "hint": "애니메이션 주제가로 사랑받는 일본 음악 유닛 MYTH & ROID가 투어 2026-2027의 서울 공연을 열어요. 공연시간은 100분이에요.",
-   "url": "https://spotts.kr/f/concert-2026-myth-and-roid-seoul",
-   "start_time": "17:30",
-   "time_exact": true,
-   "end_est": "19:10",
-   "geo": [
-    37.55101,
-    126.92107
-   ],
-   "times": {
-    "2026-12-25": [
-     "17:30",
-     "20:00"
-    ]
-   }
   },
   {
    "id": "spotts:concert-2026-crush-seoul",
@@ -554,32 +301,6 @@
     ]
    },
    "end_est": "20:30"
-  },
-  {
-   "id": "spotts:concert-2026-kim-jung-min-seoul",
-   "source": "Spotts",
-   "venue_key": "sungam-art-hall",
-   "venue": "성암아트홀",
-   "spot": "seongsu",
-   "title": "2026 김정민 전국투어 : 정민이형 콘서트 - 서울",
-   "category": "콘서트",
-   "start_date": "2026-12-25",
-   "end_date": "2026-12-25",
-   "hint": "김정민 전국투어의 서울 공연으로, 크리스마스 오후 2시에 강남 성암아트홀에서 한 번 열려요.",
-   "url": "https://spotts.kr/f/concert-2026-kim-jung-min-seoul",
-   "start_time": "19:30",
-   "time_exact": true,
-   "end_est": "22:00",
-   "geo": [
-    37.51115,
-    127.04302
-   ],
-   "times": {
-    "2026-12-25": [
-     "19:30",
-     "22:00"
-    ]
-   }
   },
   {
    "id": "spotts:concert-2026-millennium-symphony-orchestra-seongnam",
@@ -739,8 +460,8 @@
      "20:30"
     ],
     "2026-12-27": [
-     "17:00",
-     "19:30"
+     "18:00",
+     "20:30"
     ]
    },
    "end_est": "20:30"
