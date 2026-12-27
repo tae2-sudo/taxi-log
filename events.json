@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T18:09:36+09:00",
+ "generated_at": "2026-12-28T06:02:36+09:00",
  "window": {
-  "from": "2026-12-27",
-  "to": "2026-12-29"
+  "from": "2026-12-28",
+  "to": "2026-12-30"
  },
  "sources": [
   {
@@ -19,8 +19,8 @@
   }
  ],
  "counts": {
-  "events": 16,
-  "performances": 16,
+  "events": 6,
+  "performances": 6,
   "games": 0
  },
  "events": [
@@ -95,362 +95,6 @@
    "end_est": "21:50"
   },
   {
-   "id": "spotts:concert-2026-the-boyz-zeneration-3",
-   "source": "Spotts",
-   "venue_key": "kspo-dome",
-   "venue": "KSPO DOME",
-   "spot": "olympicpark",
-   "title": "THE BOYZ 2026 콘서트 〈ZENERATION Ⅲ〉",
-   "category": "콘서트",
-   "start_date": "2026-12-24",
-   "end_date": "2026-12-27",
-   "hint": "THE BOYZ가 KSPO DOME에서 2026년 12월 24일부터 27일까지 공연해요.",
-   "url": "https://spotts.kr/f/concert-2026-the-boyz-zeneration-3",
-   "start_time": "19:30",
-   "time_exact": true,
-   "geo": [
-    37.51923,
-    127.12747
-   ],
-   "times": {
-    "2026-12-24": [
-     "19:30",
-     "22:00"
-    ],
-    "2026-12-25": [
-     "18:30",
-     "21:00"
-    ],
-    "2026-12-26": [
-     "18:00",
-     "20:30"
-    ],
-    "2026-12-27": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "22:00"
-  },
-  {
-   "id": "spotts:concert-2026-crush-seoul",
-   "source": "Spotts",
-   "venue_key": "ticketlink-live-arena",
-   "venue": "티켓링크 라이브 아레나",
-   "spot": "ticketlink",
-   "title": "2026 CRUSH CONCERT [CRUSH H♥UR]",
-   "category": "콘서트",
-   "start_date": "2026-12-25",
-   "end_date": "2026-12-27",
-   "hint": "CRUSH가 티켓링크 라이브 아레나에서 여는 단독 콘서트예요. 12월 25일과 26일 두 차례 공연해요.",
-   "url": "https://spotts.kr/f/concert-2026-crush-seoul",
-   "start_time": "18:00",
-   "time_exact": true,
-   "geo": [
-    37.51735,
-    127.1264
-   ],
-   "times": {
-    "2026-12-25": [
-     "18:00",
-     "20:30"
-    ],
-    "2026-12-26": [
-     "17:00",
-     "19:30"
-    ],
-    "2026-12-27": [
-     "16:00",
-     "18:30"
-    ]
-   },
-   "end_est": "20:30"
-  },
-  {
-   "id": "spotts:concert-2026-lim-han-byul-seoul",
-   "source": "Spotts",
-   "venue_key": "yes24-live-hall",
-   "venue": "YES24 LIVE HALL",
-   "spot": "kondae",
-   "title": "2026 임한별 연말 콘서트 〈크리스마스타(A Christmas' Star)〉",
-   "category": "콘서트",
-   "start_date": "2026-12-25",
-   "end_date": "2026-12-27",
-   "hint": "임한별이 크리스마스부터 사흘 동안 서울 광진구 YES24 LIVE HALL에서 여는 연말 단독 콘서트예요. 공연장에 주차장이 없어 대중교통으로 가야 해요.",
-   "url": "https://spotts.kr/f/concert-2026-lim-han-byul-seoul",
-   "start_time": "18:00",
-   "time_exact": true,
-   "geo": [
-    37.54573,
-    127.10797
-   ],
-   "times": {
-    "2026-12-25": [
-     "18:00",
-     "20:30"
-    ],
-    "2026-12-26": [
-     "17:00",
-     "19:30"
-    ],
-    "2026-12-27": [
-     "16:00",
-     "18:30"
-    ]
-   },
-   "end_est": "20:30"
-  },
-  {
-   "id": "spotts:concert-2026-dk-seoul",
-   "source": "Spotts",
-   "venue_key": "yonsei-centennial-hall",
-   "venue": "연세대학교 백주년기념관 콘서트홀",
-   "spot": "sinchon",
-   "title": "2026 DK 콘서트 “POLARIS”",
-   "category": "콘서트",
-   "start_date": "2026-12-26",
-   "end_date": "2026-12-27",
-   "hint": "디셈버 DK의 단독 콘서트예요. 연말 이틀 동안 신촌 연세대학교 백주년기념관 콘서트홀에서 열려요.",
-   "url": "https://spotts.kr/f/concert-2026-dk-seoul",
-   "start_time": "17:00",
-   "time_exact": true,
-   "geo": [
-    37.56196,
-    126.93793
-   ],
-   "times": {
-    "2026-12-26": [
-     "17:00",
-     "19:30"
-    ],
-    "2026-12-27": [
-     "18:00",
-     "20:30"
-    ]
-   },
-   "end_est": "19:30"
-  },
-  {
-   "id": "spotts:concert-2026-cherryfilter-seoul",
-   "source": "Spotts",
-   "venue_key": "mapo-art-center",
-   "venue": "마포아트센터 아트홀맥",
-   "spot": "gongdeok",
-   "title": "체리필터 연말 콘서트〈COME TO THE CHERRYFILTER〉: 2026 Mapo Winter Edition",
-   "category": "콘서트",
-   "start_date": "2026-12-26",
-   "end_date": "2026-12-27",
-   "hint": "체리필터가 마포아트센터 아트홀맥에서 연말 콘서트를 엽니다.",
-   "url": "https://spotts.kr/f/concert-2026-cherryfilter-seoul",
-   "start_time": "17:00",
-   "time_exact": true,
-   "geo": [
-    37.54993,
-    126.9456
-   ],
-   "times": {
-    "2026-12-26": [
-     "17:00",
-     "19:30"
-    ],
-    "2026-12-27": [
-     "18:00",
-     "20:30"
-    ]
-   },
-   "end_est": "19:30"
-  },
-  {
-   "id": "spotts:concert-2026-na-yoon-kwon-seoul",
-   "source": "Spotts",
-   "venue_key": "xscala",
-   "venue": "XSCALA(엑스칼라)",
-   "spot": "seongsu",
-   "title": "2026 나윤권 콘서트 [SOUND TRACK] To You, With Love",
-   "category": "콘서트",
-   "start_date": "2026-12-26",
-   "end_date": "2026-12-27",
-   "hint": "나윤권이 SOUND TRACK 시리즈로 연말 이틀 동안 서울 회현역 앞 XSCALA에서 여는 단독 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-na-yoon-kwon-seoul",
-   "start_time": "18:00",
-   "time_exact": true,
-   "geo": [
-    37.56038,
-    126.97959
-   ],
-   "times": {
-    "2026-12-26": [
-     "18:00",
-     "20:30"
-    ],
-    "2026-12-27": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "20:30"
-  },
-  {
-   "id": "spotts:concert-2026-flare-u-seoul",
-   "source": "Spotts",
-   "venue_key": "jangchung-arena",
-   "venue": "장충체육관",
-   "spot": "ddp",
-   "title": "2026-27 FLARE U FANCON TOUR: Where U'RE in SEOUL",
-   "category": "콘서트",
-   "start_date": "2026-12-26",
-   "end_date": "2026-12-27",
-   "hint": "FLARE U가 데뷔 후 처음 여는 팬콘서트 투어의 서울 공연이에요.",
-   "url": "https://spotts.kr/f/concert-2026-flare-u-seoul",
-   "start_time": "18:00",
-   "time_exact": true,
-   "geo": [
-    37.55818,
-    127.00681
-   ],
-   "times": {
-    "2026-12-26": [
-     "18:00",
-     "20:30"
-    ],
-    "2026-12-27": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "20:30"
-  },
-  {
-   "id": "spotts:concert-2026-kwon-in-ha-seoul",
-   "source": "Spotts",
-   "venue_key": "sungam-art-hall",
-   "venue": "성암아트홀",
-   "spot": "seongsu",
-   "title": "2026 권인하 N'SONZ 콘서트 : '추구미가 권인하'",
-   "category": "콘서트",
-   "start_date": "2026-12-27",
-   "end_date": "2026-12-27",
-   "hint": "권인하의 2026 N'SONZ 콘서트 “추구미가 권인하”예요. 12월 27일(일) 오후 3시와 7시 두 번 서울 강남구 성암아트홀에서 열리고, 공연시간은 12…",
-   "url": "https://spotts.kr/f/concert-2026-kwon-in-ha-seoul",
-   "start_time": "13:00",
-   "time_exact": true,
-   "geo": [
-    37.51115,
-    127.04302
-   ],
-   "times": {
-    "2026-12-27": [
-     "13:00",
-     "15:30"
-    ]
-   },
-   "end_est": "15:30"
-  },
-  {
-   "id": "spotts:concert-2026-binyeseo-seoul",
-   "source": "Spotts",
-   "venue_key": "coex-artium",
-   "venue": "코엑스아티움 우리은행홀",
-   "spot": "samseong",
-   "title": "선물 : 빈예서 연말 콘서트",
-   "category": "콘서트",
-   "start_date": "2026-12-27",
-   "end_date": "2026-12-27",
-   "hint": "빈예서의 연말 콘서트 “선물”이에요. 12월 27일(일) 오후 1시와 6시 두 번 코엑스아티움 우리은행홀에서 열리고, 공연시간은 120분이에요.",
-   "url": "https://spotts.kr/f/concert-2026-binyeseo-seoul",
-   "start_time": "13:00",
-   "time_exact": true,
-   "geo": [
-    37.50981,
-    127.06165
-   ],
-   "times": {
-    "2026-12-27": [
-     "13:00",
-     "15:30"
-    ]
-   },
-   "end_est": "15:30"
-  },
-  {
-   "id": "spotts:concert-2026-cellista-cello-ensemble-seoul",
-   "source": "Spotts",
-   "venue_key": "seoul-arts-center",
-   "venue": "예술의전당 콘서트홀",
-   "spot": "gyodae",
-   "title": "첼리스타 첼로 앙상블 정기연주회 〈GALA〉",
-   "category": "콘서트",
-   "start_date": "2026-12-27",
-   "end_date": "2026-12-27",
-   "hint": "12월 27일 일요일 오후 5시에 예술의전당 콘서트홀에서 열려요.",
-   "url": "https://spotts.kr/f/concert-2026-cellista-cello-ensemble-seoul",
-   "start_time": "17:00",
-   "time_exact": true,
-   "end_est": "18:20",
-   "geo": [
-    37.47931,
-    127.01175
-   ],
-   "times": {
-    "2026-12-27": [
-     "17:00",
-     "19:30"
-    ]
-   }
-  },
-  {
-   "id": "spotts:concert-2026-o-ji-eun-seoul",
-   "source": "Spotts",
-   "venue_key": "ktng-sangsang-madang-hongdae",
-   "venue": "KT&G 상상마당 홍대 라이브홀",
-   "spot": "hongdae",
-   "title": "2026 오지은 연말 콘서트 〈겨울의 빛〉",
-   "category": "콘서트",
-   "start_date": "2026-12-27",
-   "end_date": "2026-12-27",
-   "hint": "오지은이 12월 27일 홍대 KT&G 상상마당 라이브홀에서 여는 연말 단독 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-o-ji-eun-seoul",
-   "start_time": "18:00",
-   "time_exact": true,
-   "geo": [
-    37.55101,
-    126.92107
-   ],
-   "times": {
-    "2026-12-27": [
-     "18:00",
-     "20:30"
-    ]
-   },
-   "end_est": "20:30"
-  },
-  {
-   "id": "spotts:concert-2026-flute-carnival-5th-seongnam",
-   "source": "Spotts",
-   "venue_key": "seongnam-arts-center",
-   "venue": "성남아트센터 콘서트홀",
-   "spot": "seongnam",
-   "title": "제5회 플루트 대축제 - 성남",
-   "category": "콘서트",
-   "start_date": "2026-12-27",
-   "end_date": "2026-12-27",
-   "hint": "플루트 오케스트라와 함께하는 연말 공연이에요. 12월 27일 일요일 저녁 7시에 성남아트센터 콘서트홀에서 열려요.",
-   "url": "https://spotts.kr/f/concert-2026-flute-carnival-5th-seongnam",
-   "start_time": "19:00",
-   "time_exact": true,
-   "end_est": "20:30",
-   "geo": [
-    37.40335,
-    127.13208
-   ],
-   "times": {
-    "2026-12-27": [
-     "19:00",
-     "21:30"
-    ]
-   }
-  },
-  {
    "id": "spotts:concert-2026-yoon-hang-ki-seoul",
    "source": "Spotts",
    "venue_key": "mapo-art-center",
@@ -510,7 +154,7 @@
    "url": "https://spotts.kr/f/concert-2026-symphony-song-year-end-choral",
    "start_time": "19:30",
    "time_exact": true,
-   "end_est": "21:10",
+   "end_est": "20:55",
    "geo": [
     37.47931,
     127.01175
@@ -521,6 +165,56 @@
      "22:00"
     ]
    }
+  },
+  {
+   "id": "spotts:concert-2026-jeong-eunji-seoul-encore",
+   "source": "Spotts",
+   "venue_key": "kbs-arena",
+   "venue": "KBS아레나",
+   "spot": "kbsarena",
+   "title": "2026 정은지 솔로 앙코르 콘서트 〈SUMMER, I : 다시, 여름〉",
+   "category": "콘서트",
+   "start_date": "2026-12-30",
+   "end_date": "2026-12-31",
+   "hint": "정은지가 솔로 콘서트 〈SUMMER, I〉의 앙코르 공연으로 서울 KBS아레나를 찾아요. 12월 30일 수요일과 31일 목요일, 두 밤 모두 저녁 8시에 시작…",
+   "url": "https://spotts.kr/f/concert-2026-jeong-eunji-seoul-encore",
+   "start_time": "20:00",
+   "time_exact": true,
+   "geo": [
+    37.55676,
+    126.84796
+   ],
+   "times": {
+    "2026-12-30": [
+     "20:00",
+     "22:30"
+    ],
+    "2026-12-31": [
+     "20:00",
+     "22:30"
+    ]
+   },
+   "end_est": "22:30"
+  },
+  {
+   "id": "spotts:concert-2026-kbs-symphony-833rd-seoul",
+   "source": "Spotts",
+   "venue_key": "seoul-arts-center",
+   "venue": "예술의전당 콘서트홀",
+   "spot": "gyodae",
+   "title": "KBS교향악단 제833회 정기연주회",
+   "category": "콘서트",
+   "start_date": "2026-12-30",
+   "end_date": "2026-12-30",
+   "hint": "12월 30일 수요일 저녁 8시에 예술의전당 콘서트홀에서 열려요.",
+   "url": "https://spotts.kr/f/concert-2026-kbs-symphony-833rd-seoul",
+   "start_time": "20:00",
+   "time_exact": true,
+   "end_est": "22:00",
+   "geo": [
+    37.47931,
+    127.01175
+   ]
   }
  ]
 }
