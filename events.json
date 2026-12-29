@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T18:07:31+09:00",
+ "generated_at": "2026-12-30T06:02:38+09:00",
  "window": {
-  "from": "2026-12-29",
-  "to": "2026-12-31"
+  "from": "2026-12-30",
+  "to": "2027-01-01"
  },
  "sources": [
   {
@@ -19,8 +19,8 @@
   }
  ],
  "counts": {
-  "events": 17,
-  "performances": 17,
+  "events": 16,
+  "performances": 16,
   "games": 0
  },
  "events": [
@@ -93,78 +93,6 @@
     ]
    },
    "end_est": "21:50"
-  },
-  {
-   "id": "spotts:concert-2026-yoon-hang-ki-seoul",
-   "source": "Spotts",
-   "venue_key": "mapo-art-center",
-   "venue": "마포아트센터 아트홀맥",
-   "spot": "gongdeok",
-   "title": "윤항기 65주년 기념 헌정 공연 여러분 덕분에 나는 행복합니다",
-   "category": "콘서트",
-   "start_date": "2026-12-29",
-   "end_date": "2026-12-29",
-   "hint": "가수 윤항기의 데뷔 65주년을 기념하는 헌정 공연이에요. 12월 29일(화) 오후 7시 마포아트센터 아트홀맥에서 장미화·최백호·김수희·인순이·전영록 등 여러 …",
-   "url": "https://spotts.kr/f/concert-2026-yoon-hang-ki-seoul",
-   "start_time": "19:00",
-   "time_exact": true,
-   "geo": [
-    37.54993,
-    126.9456
-   ],
-   "times": {
-    "2026-12-29": [
-     "19:00",
-     "21:30"
-    ]
-   },
-   "end_est": "21:30"
-  },
-  {
-   "id": "spotts:concert-2026-sono-philharmonic-orchestra-seongnam",
-   "source": "Spotts",
-   "venue_key": "seongnam-arts-center",
-   "venue": "성남아트센터 콘서트홀",
-   "spot": "seongnam",
-   "title": "제3회 소뇨필하모닉오케스트라 정기연주회 〈FROM THE NEW WORLD〉",
-   "category": "콘서트",
-   "start_date": "2026-12-29",
-   "end_date": "2026-12-29",
-   "hint": "소뇨필하모닉오케스트라가 해마다 여는 정기연주회의 세 번째 무대예요. 12월 29일 화요일 저녁 7시 30분에 성남아트센터 콘서트홀에서 열려요.",
-   "url": "https://spotts.kr/f/concert-2026-sono-philharmonic-orchestra-seongnam",
-   "start_time": "19:30",
-   "time_exact": true,
-   "end_est": "21:25",
-   "geo": [
-    37.40294,
-    127.13054
-   ]
-  },
-  {
-   "id": "spotts:concert-2026-symphony-song-year-end-choral",
-   "source": "Spotts",
-   "venue_key": "seoul-arts-center",
-   "venue": "예술의전당 콘서트홀",
-   "spot": "gyodae",
-   "title": "함신익과 심포니 송 송년음악회 〈합창교향곡〉",
-   "category": "콘서트",
-   "start_date": "2026-12-29",
-   "end_date": "2026-12-29",
-   "hint": "서울 서초구에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-symphony-song-year-end-choral",
-   "start_time": "19:30",
-   "time_exact": true,
-   "end_est": "20:55",
-   "geo": [
-    37.47931,
-    127.01175
-   ],
-   "times": {
-    "2026-12-29": [
-     "19:30",
-     "22:00"
-    ]
-   }
   },
   {
    "id": "spotts:concert-2026-jeong-eunji-seoul-encore",
@@ -299,32 +227,6 @@
    "end_est": "18:30"
   },
   {
-   "id": "spotts:concert-2026-pentagon-seoul-encore",
-   "source": "Spotts",
-   "venue_key": "blue-square",
-   "venue": "블루스퀘어 우리WON뱅킹홀",
-   "spot": "itaewon",
-   "title": "PENTAGON 10th Anniversary Tour Encore 〈101010:010101〉",
-   "category": "콘서트",
-   "start_date": "2026-12-31",
-   "end_date": "2026-12-31",
-   "hint": "펜타곤이 데뷔 10주년 투어의 앙코르로 12월 31일(목) 오후 6시 블루스퀘어 우리WON뱅킹홀 무대에 서요.",
-   "url": "https://spotts.kr/f/concert-2026-pentagon-seoul-encore",
-   "start_time": "18:00",
-   "time_exact": true,
-   "end_est": "20:00",
-   "geo": [
-    37.54061,
-    127.00264
-   ],
-   "times": {
-    "2026-12-31": [
-     "18:00",
-     "20:30"
-    ]
-   }
-  },
-  {
    "id": "spotts:concert-2026-seongnam-arts-center-year-end-seongnam",
    "source": "Spotts",
    "venue_key": "seongnam-arts-center",
@@ -342,6 +244,32 @@
    "geo": [
     37.40294,
     127.13054
+   ],
+   "times": {
+    "2026-12-31": [
+     "19:00",
+     "21:30"
+    ]
+   }
+  },
+  {
+   "id": "spotts:concert-2026-pentagon-seoul-encore",
+   "source": "Spotts",
+   "venue_key": "blue-square",
+   "venue": "블루스퀘어 우리WON뱅킹홀",
+   "spot": "itaewon",
+   "title": "PENTAGON 10th Anniversary Tour Encore 〈101010:010101〉",
+   "category": "콘서트",
+   "start_date": "2026-12-31",
+   "end_date": "2026-12-31",
+   "hint": "펜타곤이 데뷔 10주년 투어의 앙코르로 12월 31일(목) 오후 6시 블루스퀘어 우리WON뱅킹홀 무대에 서요.",
+   "url": "https://spotts.kr/f/concert-2026-pentagon-seoul-encore",
+   "start_time": "19:00",
+   "time_exact": true,
+   "end_est": "21:30",
+   "geo": [
+    37.54061,
+    127.00264
    ],
    "times": {
     "2026-12-31": [
@@ -533,6 +461,66 @@
     ]
    },
    "end_est": "00:30"
+  },
+  {
+   "id": "spotts:concert-2027-awesome-stage-sf9-seoul",
+   "source": "Spotts",
+   "venue_key": "kbs-arena",
+   "venue": "KBS아레나",
+   "spot": "kbsarena",
+   "title": "2027 Awesome Stage: SF9 - 서울",
+   "category": "콘서트",
+   "start_date": "2027-01-01",
+   "end_date": "2027-01-02",
+   "hint": "SF9의 Awesome Stage 공연이 새해 첫 이틀에 KBS아레나에서 열려요. 매표소는 공연 2시간 30분 전부터 열고, 입장은 1시간 전부터예요.",
+   "url": "https://spotts.kr/f/concert-2027-awesome-stage-sf9-seoul",
+   "start_time": "06:30",
+   "time_exact": true,
+   "geo": [
+    37.55676,
+    126.84796
+   ],
+   "times": {
+    "2027-01-01": [
+     "06:30",
+     "09:00"
+    ],
+    "2027-01-02": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "09:00"
+  },
+  {
+   "id": "spotts:concert-2027-stray-kids-run-it-seoul-special",
+   "source": "Spotts",
+   "venue_key": "gocheok-sky-dome",
+   "venue": "고척스카이돔",
+   "spot": "gaebong",
+   "title": "스트레이 키즈 RUN IT SEOUL SPECIAL",
+   "category": "콘서트",
+   "start_date": "2027-01-01",
+   "end_date": "2027-01-02",
+   "hint": "스트레이 키즈가 새해 첫날과 둘째 날 고척스카이돔에서 여는 스페셜 공연이에요.",
+   "url": "https://spotts.kr/f/concert-2027-stray-kids-run-it-seoul-special",
+   "start_time": "07:00",
+   "time_exact": true,
+   "geo": [
+    37.49821,
+    126.86709
+   ],
+   "times": {
+    "2027-01-01": [
+     "07:00",
+     "09:30"
+    ],
+    "2027-01-02": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "09:30"
   }
  ]
 }
