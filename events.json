@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T18:05:33+09:00",
+ "generated_at": "2026-12-31T06:01:57+09:00",
  "window": {
-  "from": "2026-12-30",
-  "to": "2027-01-01"
+  "from": "2026-12-31",
+  "to": "2027-01-02"
  },
  "sources": [
   {
@@ -19,81 +19,11 @@
   }
  ],
  "counts": {
-  "events": 16,
-  "performances": 16,
+  "events": 19,
+  "performances": 19,
   "games": 0
  },
  "events": [
-  {
-   "id": "spotts:performance-2026-universal-ballet-nutcracker-sejong",
-   "source": "Spotts",
-   "venue_key": "sejong-center",
-   "venue": "세종문화회관 대극장",
-   "spot": "gwanghwamun",
-   "title": "2026 유니버설발레단 호두까기인형",
-   "category": "공연 축제",
-   "start_date": "2026-12-17",
-   "end_date": "2026-12-30",
-   "hint": "서울 종로구에서 열리는 공연예술 행사예요.",
-   "url": "https://spotts.kr/f/performance-2026-universal-ballet-nutcracker-sejong",
-   "start_time": "19:30",
-   "time_exact": true,
-   "geo": [
-    37.57286,
-    126.97607
-   ],
-   "times": {
-    "2026-12-17": [
-     "19:30",
-     "21:50"
-    ],
-    "2026-12-18": [
-     "19:30",
-     "21:50"
-    ],
-    "2026-12-19": [
-     "14:00",
-     "16:20"
-    ],
-    "2026-12-20": [
-     "14:00",
-     "16:20"
-    ],
-    "2026-12-22": [
-     "19:30",
-     "21:50"
-    ],
-    "2026-12-23": [
-     "19:30",
-     "21:50"
-    ],
-    "2026-12-24": [
-     "19:30",
-     "21:50"
-    ],
-    "2026-12-25": [
-     "14:00",
-     "16:20"
-    ],
-    "2026-12-26": [
-     "14:00",
-     "16:20"
-    ],
-    "2026-12-27": [
-     "14:00",
-     "16:20"
-    ],
-    "2026-12-29": [
-     "19:30",
-     "21:50"
-    ],
-    "2026-12-30": [
-     "19:30",
-     "21:50"
-    ]
-   },
-   "end_est": "21:50"
-  },
   {
    "id": "spotts:concert-2026-jeong-eunji-seoul-encore",
    "source": "Spotts",
@@ -123,26 +53,6 @@
     ]
    },
    "end_est": "22:30"
-  },
-  {
-   "id": "spotts:concert-2026-kbs-symphony-833rd-seoul",
-   "source": "Spotts",
-   "venue_key": "seoul-arts-center",
-   "venue": "예술의전당 콘서트홀",
-   "spot": "gyodae",
-   "title": "KBS교향악단 제833회 정기연주회",
-   "category": "콘서트",
-   "start_date": "2026-12-30",
-   "end_date": "2026-12-30",
-   "hint": "12월 30일 수요일 저녁 8시에 예술의전당 콘서트홀에서 열려요.",
-   "url": "https://spotts.kr/f/concert-2026-kbs-symphony-833rd-seoul",
-   "start_time": "20:00",
-   "time_exact": true,
-   "end_est": "22:00",
-   "geo": [
-    37.47931,
-    127.01175
-   ]
   },
   {
    "id": "spotts:concert-2026-jung-dong-ha-x-ali-goyang",
@@ -521,6 +431,156 @@
     ]
    },
    "end_est": "09:30"
+  },
+  {
+   "id": "spotts:concert-2027-akmu-paradise-of-rumors-goyang-encore",
+   "source": "Spotts",
+   "venue_key": "kintex",
+   "venue": "킨텍스 제1전시장 3·4홀",
+   "spot": "kintex",
+   "title": "2026 AKMU CONCERT [소문의 낙원(Paradise of Rumors)] ENCORE",
+   "category": "콘서트",
+   "start_date": "2027-01-02",
+   "end_date": "2027-01-03",
+   "hint": "악뮤가 소문의 낙원 투어를 마무리하는 앙코르로, 새해 첫 주말 일산 킨텍스 제1전시장 3·4홀에서 이틀 동안 공연해요.",
+   "url": "https://spotts.kr/f/concert-2027-akmu-paradise-of-rumors-goyang-encore",
+   "start_time": "17:00",
+   "time_exact": true,
+   "geo": [
+    37.66831,
+    126.74602
+   ],
+   "times": {
+    "2027-01-02": [
+     "17:00",
+     "19:30"
+    ],
+    "2027-01-03": [
+     "16:00",
+     "18:30"
+    ]
+   },
+   "end_est": "19:30"
+  },
+  {
+   "id": "spotts:concert-2027-eunkwang-seo-lights-on-seoul",
+   "source": "Spotts",
+   "venue_key": "olympic-hall",
+   "venue": "올림픽공원 올림픽홀",
+   "spot": "olympicpark",
+   "title": "서은광 콘서트: LIGHTS ON [서울]",
+   "category": "콘서트",
+   "start_date": "2027-01-02",
+   "end_date": "2027-01-03",
+   "hint": "Eunkwang Seo Concert: LIGHTS ON 공연이에요.",
+   "url": "https://spotts.kr/f/concert-2027-eunkwang-seo-lights-on-seoul",
+   "start_time": "17:00",
+   "time_exact": true,
+   "geo": [
+    37.51474,
+    127.12759
+   ],
+   "times": {
+    "2027-01-02": [
+     "17:00",
+     "19:30"
+    ],
+    "2027-01-03": [
+     "16:00",
+     "18:30"
+    ]
+   },
+   "end_est": "19:30"
+  },
+  {
+   "id": "spotts:concert-2027-la-poem-symphony-seoul",
+   "source": "Spotts",
+   "venue_key": "sejong-center",
+   "venue": "세종문화회관 대극장",
+   "spot": "gwanghwamun",
+   "title": "라포엠 단독 콘서트 LA POEM SYMPHONY",
+   "category": "콘서트",
+   "start_date": "2027-01-02",
+   "end_date": "2027-01-03",
+   "hint": "라포엠이 밀레니엄 오케스트라와 함께 새해 첫 주말 세종문화회관 대극장에서 여는 심포니 콘서트예요.",
+   "url": "https://spotts.kr/f/concert-2027-la-poem-symphony-seoul",
+   "start_time": "18:00",
+   "time_exact": true,
+   "geo": [
+    37.57286,
+    126.97607
+   ],
+   "times": {
+    "2027-01-02": [
+     "18:00",
+     "20:30"
+    ],
+    "2027-01-03": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "20:30"
+  },
+  {
+   "id": "spotts:concert-2027-mamamoo-seoul",
+   "source": "Spotts",
+   "venue_key": "ticketlink-live-arena",
+   "venue": "티켓링크 라이브 아레나",
+   "spot": "ticketlink",
+   "title": "마마무(MAMAMOO) 2026 WORLD TOUR [4WARD] FINALE in SEOUL",
+   "category": "콘서트",
+   "start_date": "2027-01-02",
+   "end_date": "2027-01-03",
+   "hint": "마마무가 티켓링크 라이브 아레나에서 여는 2026 월드투어 서울 피날레 공연이에요.",
+   "url": "https://spotts.kr/f/concert-2027-mamamoo-seoul",
+   "start_time": "18:00",
+   "time_exact": true,
+   "geo": [
+    37.51735,
+    127.1264
+   ],
+   "times": {
+    "2027-01-02": [
+     "18:00",
+     "20:30"
+    ],
+    "2027-01-03": [
+     "18:00",
+     "20:30"
+    ]
+   },
+   "end_est": "20:30"
+  },
+  {
+   "id": "spotts:concert-2027-hanroro-incheon",
+   "source": "Spotts",
+   "venue_key": "inspire-arena",
+   "venue": "인스파이어 아레나",
+   "spot": "inspire",
+   "title": "한로로 5th 단독콘서트 〈물음표〉",
+   "category": "콘서트",
+   "start_date": "2027-01-02",
+   "end_date": "2027-01-03",
+   "hint": "한로로가 처음 아레나에서 여는 다섯 번째 단독 콘서트 〈물음표〉예요. 1월 2일(토) 저녁 6시, 3일(일) 저녁 5시 두 번 공연하고, 1층은 스탠딩, 2·…",
+   "url": "https://spotts.kr/f/concert-2027-hanroro-incheon",
+   "start_time": "18:00",
+   "time_exact": true,
+   "geo": [
+    37.46668,
+    126.39059
+   ],
+   "times": {
+    "2027-01-02": [
+     "18:00",
+     "20:30"
+    ],
+    "2027-01-03": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "20:30"
   }
  ]
 }
