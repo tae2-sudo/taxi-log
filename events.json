@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T18:01:45+09:00",
+ "generated_at": "2027-01-01T06:10:57+09:00",
  "window": {
-  "from": "2026-12-31",
-  "to": "2027-01-02"
+  "from": "2027-01-01",
+  "to": "2027-01-03"
  },
  "sources": [
   {
@@ -19,66 +19,36 @@
   }
  ],
  "counts": {
-  "events": 19,
-  "performances": 19,
+  "events": 12,
+  "performances": 12,
   "games": 0
  },
  "events": [
   {
-   "id": "spotts:concert-2026-jeong-eunji-seoul-encore",
+   "id": "spotts:music-2026-countdown-fantasy",
    "source": "Spotts",
-   "venue_key": "kbs-arena",
-   "venue": "KBS아레나",
-   "spot": "kbsarena",
-   "title": "2026 정은지 솔로 앙코르 콘서트 〈SUMMER, I : 다시, 여름〉",
-   "category": "콘서트",
-   "start_date": "2026-12-30",
-   "end_date": "2026-12-31",
-   "hint": "정은지가 솔로 콘서트 〈SUMMER, I〉의 앙코르 공연으로 서울 KBS아레나를 찾아요. 12월 30일 수요일과 31일 목요일, 두 밤 모두 저녁 8시에 시작…",
-   "url": "https://spotts.kr/f/concert-2026-jeong-eunji-seoul-encore",
-   "start_time": "20:00",
-   "time_exact": true,
-   "geo": [
-    37.55676,
-    126.84796
-   ],
-   "times": {
-    "2026-12-30": [
-     "20:00",
-     "22:30"
-    ],
-    "2026-12-31": [
-     "20:00",
-     "22:30"
-    ]
-   },
-   "end_est": "22:30"
-  },
-  {
-   "id": "spotts:concert-2026-jung-dong-ha-x-ali-goyang",
-   "source": "Spotts",
-   "venue_key": "goyang-oullim-nuri",
-   "venue": "고양어울림누리 어울림극장",
-   "spot": "goyang",
-   "title": "정동하 x 알리 < SONG : THE BATTLE OF LEGENDS > - 고양",
-   "category": "콘서트",
+   "venue_key": "kintex",
+   "venue": "킨텍스 제2전시장 6~10홀",
+   "spot": "kintex",
+   "title": "카운트다운 판타지 2026-2027",
+   "category": "음악 축제",
    "start_date": "2026-12-31",
-   "end_date": "2026-12-31",
-   "hint": "정동하와 알리가 듀엣 콘서트 〈SONG : THE BATTLE OF LEGENDS〉로 한 해의 마지막 날 고양을 찾아요.",
-   "url": "https://spotts.kr/f/concert-2026-jung-dong-ha-x-ali-goyang",
+   "end_date": "2027-01-01",
+   "hint": "12월 31일 낮부터 새해 새벽까지 킨텍스의 3개 스테이지에서 공연이 이어져요.",
+   "url": "https://spotts.kr/f/music-2026-countdown-fantasy",
    "start_time": "14:00",
    "time_exact": true,
-   "end_est": "16:30",
    "geo": [
-    37.65022,
-    126.83549
+    37.66426,
+    126.74334
    ],
    "times": {
     "2026-12-31": [
      "14:00",
-     "16:30"
+     "16:20"
     ]
-   }
+   },
+   "end_est": "16:20"
   },
   {
    "id": "spotts:concert-2026-kim-sa-wol-seoul",
@@ -92,7 +62,7 @@
    "end_date": "2027-01-01",
    "hint": "김사월의 연말 단독 공연이에요. 전체 관람가이고, 객석 입장은 공연 30분 전부터예요.",
    "url": "https://spotts.kr/f/concert-2026-kim-sa-wol-seoul",
-   "start_time": "16:00",
+   "start_time": "20:00",
    "time_exact": true,
    "geo": [
     37.55101,
@@ -100,119 +70,15 @@
    ],
    "times": {
     "2026-12-31": [
-     "16:00",
-     "18:30"
+     "20:00",
+     "22:30"
     ],
     "2027-01-01": [
      "17:00",
      "19:30"
     ]
    },
-   "end_est": "18:30"
-  },
-  {
-   "id": "spotts:concert-2026-boohwal-seoul",
-   "source": "Spotts",
-   "venue_key": "mapo-art-center",
-   "venue": "마포아트센터 아트홀맥",
-   "spot": "gongdeok",
-   "title": "2026 부활 연말 콘서트 〈Where Is Here〉",
-   "category": "콘서트",
-   "start_date": "2026-12-31",
-   "end_date": "2026-12-31",
-   "hint": "록밴드 부활의 2026 연말 콘서트 “Where Is Here” 서울 공연이에요. 12월 31일(목) 오후 7시 30분 마포아트센터 아트홀맥에서 한 번 열리고…",
-   "url": "https://spotts.kr/f/concert-2026-boohwal-seoul",
-   "start_time": "16:00",
-   "time_exact": true,
-   "geo": [
-    37.54993,
-    126.9456
-   ],
-   "times": {
-    "2026-12-31": [
-     "16:00",
-     "18:30"
-    ]
-   },
-   "end_est": "18:30"
-  },
-  {
-   "id": "spotts:concert-2026-seongnam-arts-center-year-end-seongnam",
-   "source": "Spotts",
-   "venue_key": "seongnam-arts-center",
-   "venue": "성남아트센터 오페라하우스",
-   "spot": "seongnam",
-   "title": "2026 성남아트센터 송년음악회 - 성남",
-   "category": "콘서트",
-   "start_date": "2026-12-31",
-   "end_date": "2026-12-31",
-   "hint": "경기 성남시에서 열리는 콘서트예요.",
-   "url": "https://spotts.kr/f/concert-2026-seongnam-arts-center-year-end-seongnam",
-   "start_time": "19:00",
-   "time_exact": true,
-   "end_est": "21:00",
-   "geo": [
-    37.40294,
-    127.13054
-   ],
-   "times": {
-    "2026-12-31": [
-     "19:00",
-     "21:30"
-    ]
-   }
-  },
-  {
-   "id": "spotts:concert-2026-pentagon-seoul-encore",
-   "source": "Spotts",
-   "venue_key": "blue-square",
-   "venue": "블루스퀘어 우리WON뱅킹홀",
-   "spot": "itaewon",
-   "title": "PENTAGON 10th Anniversary Tour Encore 〈101010:010101〉",
-   "category": "콘서트",
-   "start_date": "2026-12-31",
-   "end_date": "2026-12-31",
-   "hint": "펜타곤이 데뷔 10주년 투어의 앙코르로 12월 31일(목) 오후 6시 블루스퀘어 우리WON뱅킹홀 무대에 서요.",
-   "url": "https://spotts.kr/f/concert-2026-pentagon-seoul-encore",
-   "start_time": "19:00",
-   "time_exact": true,
-   "end_est": "21:30",
-   "geo": [
-    37.54061,
-    127.00264
-   ],
-   "times": {
-    "2026-12-31": [
-     "19:00",
-     "21:30"
-    ]
-   }
-  },
-  {
-   "id": "spotts:music-2026-countdown-fantasy",
-   "source": "Spotts",
-   "venue_key": "kintex",
-   "venue": "킨텍스 제2전시장 6~10홀",
-   "spot": "kintex",
-   "title": "카운트다운 판타지 2026-2027",
-   "category": "음악 축제",
-   "start_date": "2026-12-31",
-   "end_date": "2027-01-01",
-   "hint": "12월 31일 낮부터 새해 새벽까지 킨텍스의 3개 스테이지에서 공연이 이어져요.",
-   "url": "https://spotts.kr/f/music-2026-countdown-fantasy",
-   "start_time": "19:00",
-   "time_exact": true,
-   "geo": [
-    37.66426,
-    126.74334
-   ],
-   "times": {
-    "2026-12-31": [
-     "19:00",
-     "21:20"
-    ]
-   },
-   "end_est": "21:20"
+   "end_est": "22:30"
   },
   {
    "id": "spotts:concert-2026-nell-seoul",
@@ -226,7 +92,7 @@
    "end_date": "2027-01-02",
    "hint": "서울 송파구에서 열리는 콘서트예요.",
    "url": "https://spotts.kr/f/concert-2026-nell-seoul",
-   "start_time": "19:30",
+   "start_time": "20:00",
    "time_exact": true,
    "geo": [
     37.5122,
@@ -234,8 +100,8 @@
    ],
    "times": {
     "2026-12-31": [
-     "19:30",
-     "22:00"
+     "20:00",
+     "22:30"
     ],
     "2027-01-01": [
      "18:00",
@@ -246,33 +112,7 @@
      "20:30"
     ]
    },
-   "end_est": "22:00"
-  },
-  {
-   "id": "spotts:concert-2026-noa-ghibli-disney-seoul",
-   "source": "Spotts",
-   "venue_key": "coex-artium",
-   "venue": "코엑스아티움 우리은행홀",
-   "spot": "samseong",
-   "title": "지브리 & 디즈니 오케스트라 콘서트",
-   "category": "콘서트",
-   "start_date": "2026-12-31",
-   "end_date": "2026-12-31",
-   "hint": "지브리와 디즈니·픽사 영화 음악을 오케스트라 연주로 듣는 송년 공연이에요.",
-   "url": "https://spotts.kr/f/concert-2026-noa-ghibli-disney-seoul",
-   "start_time": "20:00",
-   "time_exact": true,
-   "end_est": "21:20",
-   "geo": [
-    37.50999,
-    127.06127
-   ],
-   "times": {
-    "2026-12-31": [
-     "20:00",
-     "22:30"
-    ]
-   }
+   "end_est": "22:30"
   },
   {
    "id": "spotts:concert-2026-sung-si-kyung-year-end-seoul",
@@ -341,32 +181,6 @@
     ]
    },
    "end_est": "23:30"
-  },
-  {
-   "id": "spotts:concert-2026-sac-new-years-eve",
-   "source": "Spotts",
-   "venue_key": "seoul-arts-center",
-   "venue": "예술의전당 콘서트홀",
-   "spot": "gyodae",
-   "title": "2026 예술의전당 제야음악회",
-   "category": "콘서트",
-   "start_date": "2026-12-31",
-   "end_date": "2026-12-31",
-   "hint": "한 해의 마지막 날 밤 10시에 예술의전당 콘서트홀에서 시작하는 제야음악회예요.",
-   "url": "https://spotts.kr/f/concert-2026-sac-new-years-eve",
-   "start_time": "22:00",
-   "time_exact": true,
-   "geo": [
-    37.47931,
-    127.01175
-   ],
-   "times": {
-    "2026-12-31": [
-     "22:00",
-     "00:30"
-    ]
-   },
-   "end_est": "00:30"
   },
   {
    "id": "spotts:concert-2027-awesome-stage-sf9-seoul",
