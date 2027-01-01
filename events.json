@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T06:10:57+09:00",
+ "generated_at": "2027-01-02T06:06:10+09:00",
  "window": {
-  "from": "2027-01-01",
-  "to": "2027-01-03"
+  "from": "2027-01-02",
+  "to": "2027-01-04"
  },
  "sources": [
   {
@@ -19,67 +19,11 @@
   }
  ],
  "counts": {
-  "events": 12,
-  "performances": 12,
+  "events": 9,
+  "performances": 9,
   "games": 0
  },
  "events": [
-  {
-   "id": "spotts:music-2026-countdown-fantasy",
-   "source": "Spotts",
-   "venue_key": "kintex",
-   "venue": "킨텍스 제2전시장 6~10홀",
-   "spot": "kintex",
-   "title": "카운트다운 판타지 2026-2027",
-   "category": "음악 축제",
-   "start_date": "2026-12-31",
-   "end_date": "2027-01-01",
-   "hint": "12월 31일 낮부터 새해 새벽까지 킨텍스의 3개 스테이지에서 공연이 이어져요.",
-   "url": "https://spotts.kr/f/music-2026-countdown-fantasy",
-   "start_time": "14:00",
-   "time_exact": true,
-   "geo": [
-    37.66426,
-    126.74334
-   ],
-   "times": {
-    "2026-12-31": [
-     "14:00",
-     "16:20"
-    ]
-   },
-   "end_est": "16:20"
-  },
-  {
-   "id": "spotts:concert-2026-kim-sa-wol-seoul",
-   "source": "Spotts",
-   "venue_key": "ktng-sangsang-madang-hongdae",
-   "venue": "KT&G 상상마당 홍대 라이브홀",
-   "spot": "hongdae",
-   "title": "2026 김사월 연말 단독 공연 〈밖은 너무 추워 나는〉",
-   "category": "콘서트",
-   "start_date": "2026-12-31",
-   "end_date": "2027-01-01",
-   "hint": "김사월의 연말 단독 공연이에요. 전체 관람가이고, 객석 입장은 공연 30분 전부터예요.",
-   "url": "https://spotts.kr/f/concert-2026-kim-sa-wol-seoul",
-   "start_time": "20:00",
-   "time_exact": true,
-   "geo": [
-    37.55101,
-    126.92107
-   ],
-   "times": {
-    "2026-12-31": [
-     "20:00",
-     "22:30"
-    ],
-    "2027-01-01": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "22:30"
-  },
   {
    "id": "spotts:concert-2026-nell-seoul",
    "source": "Spotts",
@@ -92,7 +36,7 @@
    "end_date": "2027-01-02",
    "hint": "서울 송파구에서 열리는 콘서트예요.",
    "url": "https://spotts.kr/f/concert-2026-nell-seoul",
-   "start_time": "20:00",
+   "start_time": "19:30",
    "time_exact": true,
    "geo": [
     37.5122,
@@ -100,8 +44,8 @@
    ],
    "times": {
     "2026-12-31": [
-     "20:00",
-     "22:30"
+     "19:30",
+     "22:00"
     ],
     "2027-01-01": [
      "18:00",
@@ -112,7 +56,7 @@
      "20:30"
     ]
    },
-   "end_est": "22:30"
+   "end_est": "22:00"
   },
   {
    "id": "spotts:concert-2026-sung-si-kyung-year-end-seoul",
@@ -138,8 +82,8 @@
      "23:30"
     ],
     "2027-01-01": [
-     "19:30",
-     "22:00"
+     "19:00",
+     "21:30"
     ],
     "2027-01-02": [
      "17:00",
@@ -151,66 +95,6 @@
     ]
    },
    "end_est": "23:30"
-  },
-  {
-   "id": "spotts:concert-2026-nerd-connection-seoul",
-   "source": "Spotts",
-   "venue_key": "yes24-live-hall",
-   "venue": "YES24 LIVE HALL",
-   "spot": "kondae",
-   "title": "너드커넥션 연말 콘서트 THE NERDCONNECTION 2026",
-   "category": "콘서트",
-   "start_date": "2026-12-31",
-   "end_date": "2027-01-01",
-   "hint": "너드커넥션이 연말과 새해에 걸쳐 YES24 LIVE HALL에서 단독 공연을 열어요.",
-   "url": "https://spotts.kr/f/concert-2026-nerd-connection-seoul",
-   "start_time": "21:00",
-   "time_exact": true,
-   "geo": [
-    37.54573,
-    127.10797
-   ],
-   "times": {
-    "2026-12-31": [
-     "21:00",
-     "23:30"
-    ],
-    "2027-01-01": [
-     "19:00",
-     "21:30"
-    ]
-   },
-   "end_est": "23:30"
-  },
-  {
-   "id": "spotts:concert-2027-awesome-stage-sf9-seoul",
-   "source": "Spotts",
-   "venue_key": "kbs-arena",
-   "venue": "KBS아레나",
-   "spot": "kbsarena",
-   "title": "2027 Awesome Stage: SF9 - 서울",
-   "category": "콘서트",
-   "start_date": "2027-01-01",
-   "end_date": "2027-01-02",
-   "hint": "SF9의 Awesome Stage 공연이 새해 첫 이틀에 KBS아레나에서 열려요. 매표소는 공연 2시간 30분 전부터 열고, 입장은 1시간 전부터예요.",
-   "url": "https://spotts.kr/f/concert-2027-awesome-stage-sf9-seoul",
-   "start_time": "06:30",
-   "time_exact": true,
-   "geo": [
-    37.55676,
-    126.84796
-   ],
-   "times": {
-    "2027-01-01": [
-     "06:30",
-     "09:00"
-    ],
-    "2027-01-02": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "09:00"
   },
   {
    "id": "spotts:concert-2027-stray-kids-run-it-seoul-special",
@@ -241,6 +125,36 @@
     ]
    },
    "end_est": "20:30"
+  },
+  {
+   "id": "spotts:concert-2027-awesome-stage-sf9-seoul",
+   "source": "Spotts",
+   "venue_key": "kbs-arena",
+   "venue": "KBS아레나",
+   "spot": "kbsarena",
+   "title": "2027 Awesome Stage: SF9 - 서울",
+   "category": "콘서트",
+   "start_date": "2027-01-01",
+   "end_date": "2027-01-02",
+   "hint": "SF9의 Awesome Stage 공연이 새해 첫 이틀에 KBS아레나에서 열려요. 매표소는 공연 2시간 30분 전부터 열고, 입장은 1시간 전부터예요.",
+   "url": "https://spotts.kr/f/concert-2027-awesome-stage-sf9-seoul",
+   "start_time": "19:00",
+   "time_exact": true,
+   "geo": [
+    37.55676,
+    126.84796
+   ],
+   "times": {
+    "2027-01-01": [
+     "19:00",
+     "21:30"
+    ],
+    "2027-01-02": [
+     "17:00",
+     "19:30"
+    ]
+   },
+   "end_est": "21:30"
   },
   {
    "id": "spotts:concert-2027-akmu-paradise-of-rumors-goyang-encore",
