@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-02T18:05:38+09:00",
+ "generated_at": "2027-01-03T06:02:51+09:00",
  "window": {
-  "from": "2027-01-02",
-  "to": "2027-01-04"
+  "from": "2027-01-03",
+  "to": "2027-01-05"
  },
  "sources": [
   {
@@ -19,45 +19,11 @@
   }
  ],
  "counts": {
-  "events": 9,
-  "performances": 9,
+  "events": 6,
+  "performances": 6,
   "games": 0
  },
  "events": [
-  {
-   "id": "spotts:concert-2026-nell-seoul",
-   "source": "Spotts",
-   "venue_key": "jamsil-students-gymnasium",
-   "venue": "잠실학생체육관",
-   "spot": "jamsil",
-   "title": "Goodbye, Hello in NELL’S ROOM 2026",
-   "category": "콘서트",
-   "start_date": "2026-12-31",
-   "end_date": "2027-01-02",
-   "hint": "",
-   "url": "https://spotts.kr/f/concert-2026-nell-seoul",
-   "start_time": "19:30",
-   "time_exact": true,
-   "geo": [
-    37.5122,
-    127.07538
-   ],
-   "times": {
-    "2026-12-31": [
-     "19:30",
-     "22:00"
-    ],
-    "2027-01-01": [
-     "18:00",
-     "20:30"
-    ],
-    "2027-01-02": [
-     "18:00",
-     "20:30"
-    ]
-   },
-   "end_est": "22:00"
-  },
   {
    "id": "spotts:concert-2026-sung-si-kyung-year-end-seoul",
    "source": "Spotts",
@@ -95,66 +61,6 @@
     ]
    },
    "end_est": "23:30"
-  },
-  {
-   "id": "spotts:concert-2027-stray-kids-run-it-seoul-special",
-   "source": "Spotts",
-   "venue_key": "gocheok-sky-dome",
-   "venue": "고척스카이돔",
-   "spot": "gaebong",
-   "title": "스트레이 키즈 RUN IT SEOUL SPECIAL",
-   "category": "콘서트",
-   "start_date": "2027-01-01",
-   "end_date": "2027-01-02",
-   "hint": "스트레이 키즈가 새해 첫날과 둘째 날 고척스카이돔에서 여는 스페셜 공연이에요.",
-   "url": "https://spotts.kr/f/concert-2027-stray-kids-run-it-seoul-special",
-   "start_time": "18:00",
-   "time_exact": true,
-   "geo": [
-    37.49821,
-    126.86709
-   ],
-   "times": {
-    "2027-01-01": [
-     "18:00",
-     "20:30"
-    ],
-    "2027-01-02": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "20:30"
-  },
-  {
-   "id": "spotts:concert-2027-awesome-stage-sf9-seoul",
-   "source": "Spotts",
-   "venue_key": "kbs-arena",
-   "venue": "KBS아레나",
-   "spot": "kbsarena",
-   "title": "2027 Awesome Stage: SF9 - 서울",
-   "category": "콘서트",
-   "start_date": "2027-01-01",
-   "end_date": "2027-01-02",
-   "hint": "SF9의 Awesome Stage 공연이 새해 첫 이틀에 KBS아레나에서 열려요. 매표소는 공연 2시간 30분 전부터 열고, 입장은 1시간 전부터예요.",
-   "url": "https://spotts.kr/f/concert-2027-awesome-stage-sf9-seoul",
-   "start_time": "19:00",
-   "time_exact": true,
-   "geo": [
-    37.55676,
-    126.84796
-   ],
-   "times": {
-    "2027-01-01": [
-     "19:00",
-     "21:30"
-    ],
-    "2027-01-02": [
-     "17:00",
-     "19:30"
-    ]
-   },
-   "end_est": "21:30"
   },
   {
    "id": "spotts:concert-2027-akmu-paradise-of-rumors-goyang-encore",
