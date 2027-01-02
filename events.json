@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:06:10+09:00",
+ "generated_at": "2027-01-02T18:05:38+09:00",
  "window": {
   "from": "2027-01-02",
   "to": "2027-01-04"
@@ -34,7 +34,7 @@
    "category": "콘서트",
    "start_date": "2026-12-31",
    "end_date": "2027-01-02",
-   "hint": "서울 송파구에서 열리는 콘서트예요.",
+   "hint": "",
    "url": "https://spotts.kr/f/concert-2026-nell-seoul",
    "start_time": "19:30",
    "time_exact": true,
